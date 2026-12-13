@@ -1,6 +1,7 @@
 """
 Settings in one place. Change a value here instead of searching the code.
-Each model is pretrained and used as-is (no training); licences are on their model pages.
+The models here are pretrained and used as-is; the only model we fine-tune is the DistilBERT
+intent classifier (src/nlu/intent.py). Licences are on the model pages.
 """
 
 # Answer writer (requirement G: model size and backend are resource experiments).

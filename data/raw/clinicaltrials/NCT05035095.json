@@ -1,0 +1,5410 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05035095",
+   "orgStudyIdInfo": {
+    "id": "NN9932-4737"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "U1111-1253-1670",
+     "type": "OTHER",
+     "domain": "World Health Organization (WHO)"
+    },
+    {
+     "id": "2020-002953-11",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in People Who Are Overweight or Living With Obesity (OASIS 1)",
+   "officialTitle": "Efficacy and Safety of Oral Semaglutide 50 mg Once Daily in Subjects With Overweight or Obesity (OASIS 1)",
+   "acronym": "OASIS 1"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-09-13",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-03-24",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2023-05-12",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-08-30",
+   "studyFirstSubmitQcDate": "2021-08-30",
+   "studyFirstPostDateStruct": {
+    "date": "2021-09-05",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-03-13",
+   "resultsFirstSubmitQcDate": "2026-04-16",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-05-07",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2024-03-14",
+   "dispFirstPostDateStruct": {
+    "date": "2026-05-07",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-04-16",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-05-07",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study is being conducted to see if semaglutide tablets can be used as a treatment to help people living with overweight or obesity lose weight.\n\nThis study will look at the change in participants body weight. Participants will either get semaglutide tablets (new medicine) or placebo tablets ('dummy' medicine that looks like semaglutide but has no effect on the body). For a fair comparison, people are divided into two groups at random by a computer. This process is called randomisation.\n\nSemaglutide tablets are new medicine being tested to treat overweight and obesity. Doctors in many countries can already prescribe semaglutide tablets at lower doses to treat type 2 diabetes.\n\nParticipants will get semaglutide or placebo tablets for 68 weeks and will need to take 1 tablet every morning\n\nIn addition to taking the medicine, participants will have talks with study staff about:\n\n* healthy food choices\n* how to be more physically active\n* what participants can do to lose weight The study will last for about 1\u00bd year.Participants will have 14 clinic visits and 7 phone calls with the study doctor. Blood samples will be taken at 10 visits.\n\nParticipants will have a test to check their heart done at 3 visits. Women cannot take part if pregnant, breast-feeding or plan to get pregnant during the study period. If participant is a woman and is able to become pregnant, participant will be checked for pregnancy via urine tests."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Obesity",
+    "Overweight"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 667,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Oral semaglutide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive once daily semaglutide tables in a dose escalating manner for 68 weeks: 3 mg (week 1-4), 7 mg (week 5-8), 14 mg (week 9-12), 25 mg (week 13-16) and 50 mg (week 17-68)",
+     "interventionNames": [
+      "Drug: Oral semaglutide"
+     ]
+    },
+    {
+     "label": "Oral semaglutide placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "All participants are given once daily dose for 68 weeks",
+     "interventionNames": [
+      "Drug: Placebo (semaglutide)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Oral semaglutide",
+     "description": "Participants will receive a daily dose of oral semaglutide.",
+     "armGroupLabels": [
+      "Oral semaglutide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo (semaglutide)",
+     "description": "Oral placebo (semaglutide) once daily. Planned treatment duration will be 68 weeks.",
+     "armGroupLabels": [
+      "Oral semaglutide placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage Change in Body Weight",
+     "description": "Percentage change in body weight from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 5% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal to 5% of their baseline body weight (yes/no) at end-of-treatment (week 68) is presented.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 10% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal \u226510% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 15% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal (\u2265) 15% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 20% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal (\u2265) 20% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Waist Circumference",
+     "description": "Change in waist circumference from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Body Mass Index (BMI)",
+     "description": "Change in BMI from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Impact of Weight on Quality of Life-Lite-Clinical Trials Version (IWQOL-Lite-CT) Physical Function",
+     "description": "The IWQOL-Lite-CT is a 20-item, obesity-specific patient-reported outcome (PRO) instrument developed for use in obesity clinical trials. It assesses 2 primary domains of obesity-related health-related quality of life (HRQoL): physical (7 items), and psychosocial (13 items). A 5-item subset of the physical domain, the physical-function composite is also supported. Items in the physical-function composite describe physical impacts related to general and specific physical activities. All items in the physical domain are rated on either a 5-point frequency (\"never\" to \"always\") scale or a 5-point truth (\"not at all true\" to \"completely true\") scale. Total score of IWQOL-Lite-CT composite ranges from 0 to 100, with higher scores reflecting better quality of life.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Short Form 36 v2.0 Acute (SF-36) Physical Functioning Domain",
+     "description": "Change in SF-36 v2.0 physical functioning domain from baseline (week 0) to end of treatment (week 68) is presented. The SF-36 form, assesses participants' health-related quality of life (HRQoL) on eight domains of functional health and well-being as well as two component summary scores (physical component summary and mental component summary). The scores for SF-36v2 Acute (SF-36) are norm-based scores, i.e., scores transformed to a scale where the 2009 US general population has a mean of 50 (indicates population mean) with a SD of 10. The range of possible scores for the SF-36 Physical Functioning score is 19.03-57.60. Higher scores indicate better physical functioning. A positive change score indicates an improvement since baseline.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Systolic Blood Pressure",
+     "description": "Change in systolic blood pressure from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Diastolic Blood Pressure",
+     "description": "Change in diastolic blood pressure from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Glycosylated Haemoglobin (HbA1c)",
+     "description": "Change in HbA1c from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Fasting Plasma Glucose (FPG)",
+     "description": "Change in FPG from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Fasting Serum Insulin (Pmol/L) - Ratio to Baseline",
+     "description": "Change in fasting serum insulin (measured in picomoles per liter (pmol/L)) from baseline (week 0) to end-of-treatment (week 68) is presented as ratio to baseline.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Total Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in total cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in High Density Lipoprotein (HDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in high density lipoprotein (HDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Low Density Lipoprotein (LDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in low density lipoprotein (LDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Very Low Density Lipoprotein (VLDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in very low density lipoprotein (VLDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Triglycerides (mg/dL) - Ratio to Baseline",
+     "description": "Change in triglycerides (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Free Fatty Acids (mg/dL) - Ratio to Baseline",
+     "description": "Change in free fatty acids (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in High Sensitivity C-reactive Protein (hsCRP) (mg/L) - Ratio to Baseline",
+     "description": "Change in high sensitivity C-reactive protein (measured in Milligrams per liter (mg/L)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Treatment Emergent Adverse Events",
+     "description": "Number of treatment emergent adverse events from baseline (week 0) to end-of-study (week 75) is presented. An adverse event is any untoward medical occurrence in a clinical trial participant that is temporally associated with the use of an investigational medicinal product (IMP), whether or not considered related to the IMP. Treatment emergent adverse events (TEAEs): events that had onset date during on-treatment period. It is the time period in which participant was considered exposed to trial product.",
+     "timeFrame": "From baseline (week 0) to end-of-study (week 75)"
+    },
+    {
+     "measure": "Number of Serious Adverse Events",
+     "description": "Number of serious adverse events from baseline (week 0) to end-of-study (week 75) is presented. A serious adverse event (SAE) was defined as any event that resulted in any of the following: death, life-threatening experience, in-patient hospitalisation or prolongation of existing hospitalisation, persistent or significant disability or incapacity, congenital anomaly or birth defect or important medical event.",
+     "timeFrame": "From baseline (week 0) to end-of-study (week 75)"
+    },
+    {
+     "measure": "Change in Body Weight - Kilogram (Kg)",
+     "description": "Change in body weight from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants With Body Mass Index (BMI) Greater Than or Equal (\u2265) 30 at Baseline and BMI Lesser Than (<) 30 at Week 68 (Yes/no)",
+     "description": "Number of participants who's body mass index (BMI) greater than or equal (\u2265) 30 at baseline and BMI lesser than (\\<) 30 at week 68 (yes/no) from (week 0) to end-of-treatment (week 68) is presented.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Change in Pulse",
+     "description": "Change in pulse from baseline (week 0) to end-of-study (week 68) is presented.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants at Baseline and End of Treatment in Glycaemic Category (Normo-glycaemia, Pre-diabetes, Type 2 Diabetes)",
+     "description": "Number of participants in glycaemic categories, \"normo-glycaemia, pre-diabetes and type 2 diabetes\" at baseline (week 0) and end-of-treatment (week 68) are presented. These categories were set as per the following criteria: 1) Normo-glycaemia: glycated haemoglobin (HbA1c) less than (\\<) 5.7%; 2) Pre-diabetes: HbA1c 5.7 - 6.4% (both inclusive); 3) Type 2 diabetes: HbA1c greater than or equal to (\\>=) 6.5%.",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants With Change in Impact of Weight on Quality of Life-Lite-Clinical Trials Version (IWQOL-Lite-CT) Physical Function Domain (PFD) Greater Than or Equal (\u2265) 14.6 (Yes/No)",
+     "description": "The IWQOL-Lite-CT (measured as score on a scale) is a 20-item, obesity-specific PRO instrument developed for use in obesity clinical trials. It assesses 2 primary domains of obesity-related health-related quality of life (HRQoL): physical (7 items), and psychosocial (13 items). A 5-item subset of the physical domain, the physical-function composite is also supported. Items in the physical-function composite describe physical impacts related to general and specific physical activities. All items in the physical domain are rated on either a 5-point frequency (\"never\" to \"always\") scale or a 5-point truth (\"not at all true\" to \"completely true\") scale. Total score of IWQOL-Lite-CT composite ranges from 0 to 100, with higher scores reflecting better quality of life.",
+     "timeFrame": "At end-of-treatment (week 68)"
+    },
+    {
+     "measure": "Number of Participants With Change in Short Form 36 v2.0 Acute (SF-36) Physical Functioning Score Greater Than or Equal (\u2265) 3.7 (Yes/No)",
+     "description": "Number of participants with change in SF-36 v2.0 physical functioning score \u2265 3.7 (yes/no) is presented. The SF-36 form, assesses participants' health-related quality of life (HRQoL) on eight domains of functional health and well-being as well as two component summary scores (physical component summary and mental component summary). A positive change score indicates an improvement since baseline. The scores for SF-36v2 Acute (SF-36) are norm-based scores, i.e., scores transformed to a scale where the 2009 US general population has a mean of 50 and an SD of 10. The range of possible scores for the SF-36 Physical Functioning score is 19.03-57.60. Higher scores indicate better physical functioning.",
+     "timeFrame": "From baseline (week 0) to end-of-treatment (week 68)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age greater than or equal to 18 years at the time of signing informed consent\n* Body mass index (BMI):\n\ngreater than or equal to 27.0 kg/m\\^2 with the presence of at least one of the following weight-related complications (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease OR greater than or equal to 30.0 kg/m\\^2\n\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* HbA1c greater than or equal to 6.5% (48 mmol/mol) as measured by the central laboratory at screening\n* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Clinical Transparency (dept. 1452)",
+     "affiliation": "Novo Nordisk A/S",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Univ of Alabama Birmingham",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35233",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Velocity Clin Res Los Angeles",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90017",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "The Chappel Group Research",
+     "city": "Kissimmee",
+     "state": "Florida",
+     "zip": "34744",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.30468,
+      "lon": -81.41667
+     }
+    },
+    {
+     "facility": "Clinical Trial Res Assoc,Inc",
+     "city": "Plantation",
+     "state": "Florida",
+     "zip": "33324",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.13421,
+      "lon": -80.23184
+     }
+    },
+    {
+     "facility": "East West Med Res Inst",
+     "city": "Honolulu",
+     "state": "Hawaii",
+     "zip": "96814",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 21.30694,
+      "lon": -157.85833
+     }
+    },
+    {
+     "facility": "Midwest Inst For Clin Res",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46260",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Rochester Clinical Research, Inc.",
+     "city": "Rochester",
+     "state": "New York",
+     "zip": "14609",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.15478,
+      "lon": -77.61556
+     }
+    },
+    {
+     "facility": "Accellacare",
+     "city": "Wilmington",
+     "state": "North Carolina",
+     "zip": "28401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.23556,
+      "lon": -77.94604
+     }
+    },
+    {
+     "facility": "The University of Penn Center",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104-3317",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Velocity Clinical Res-Dallas",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Washington Cntr Weight Mgmt",
+     "city": "Arlington",
+     "state": "Virginia",
+     "zip": "22206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88101,
+      "lon": -77.10428
+     }
+    },
+    {
+     "facility": "Selma Medical Associates",
+     "city": "Winchester",
+     "state": "Virginia",
+     "zip": "22601-3834",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.18566,
+      "lon": -78.16333
+     }
+    },
+    {
+     "facility": "Capital Clin Res Ctr,LLC",
+     "city": "Olympia",
+     "state": "Washington",
+     "zip": "98502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.04491,
+      "lon": -122.90169
+     }
+    },
+    {
+     "facility": "Ocean West Research Clinic",
+     "city": "Surrey",
+     "state": "British Columbia",
+     "zip": "V3Z 2N6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.10635,
+      "lon": -122.82509
+     }
+    },
+    {
+     "facility": "G.A. Research Associates Ltd.",
+     "city": "Moncton",
+     "state": "New Brunswick",
+     "zip": "E1G 1A7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.09454,
+      "lon": -64.7965
+     }
+    },
+    {
+     "facility": "Nova Scotia Health Authority",
+     "city": "Halifax",
+     "state": "Nova Scotia",
+     "zip": "B3H 1V7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.64269,
+      "lon": -63.57688
+     }
+    },
+    {
+     "facility": "Wharton Medical Clinic Clinical Trials (Hamilton)",
+     "city": "Hamilton",
+     "state": "Ontario",
+     "zip": "L8L 5G8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.25011,
+      "lon": -79.84963
+     }
+    },
+    {
+     "facility": "Premier Clinical Trial Research Network (PCTRN)",
+     "city": "Hamilton",
+     "state": "Ontario",
+     "zip": "L8M 1K7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.25011,
+      "lon": -79.84963
+     }
+    },
+    {
+     "facility": "Sj\u00e6llands Universitetshospital, K\u00f8ge - Medicinsk Afdeling",
+     "city": "K\u00f8ge",
+     "state": "Region Sj\u00e6lland",
+     "zip": "4600",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.45802,
+      "lon": 12.18214
+     }
+    },
+    {
+     "facility": "Gentofte Hospital - Center for Klinisk Metabolisk Forskning",
+     "city": "Hellerup",
+     "zip": "2900",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.73204,
+      "lon": 12.57093
+     }
+    },
+    {
+     "facility": "Hvidovre Hospital Endokrinologisk forsknings afsnit 159",
+     "city": "Hvidovre",
+     "zip": "2650",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.64297,
+      "lon": 12.47708
+     }
+    },
+    {
+     "facility": "Slagelse Sygehus Ambulatorium for hjertesygdomme",
+     "city": "Slagelse",
+     "zip": "4200",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.40276,
+      "lon": 11.35459
+     }
+    },
+    {
+     "facility": "Obesity Research Unit",
+     "city": "Helsinki",
+     "zip": "00014",
+     "country": "Finland",
+     "geoPoint": {
+      "lat": 60.16952,
+      "lon": 24.93545
+     }
+    },
+    {
+     "facility": "StudyCor",
+     "city": "Jyv\u00e4skyl\u00e4",
+     "zip": "40620",
+     "country": "Finland",
+     "geoPoint": {
+      "lat": 62.24147,
+      "lon": 25.72088
+     }
+    },
+    {
+     "facility": "Sein\u00e4joen keskussairaala",
+     "city": "Sein\u00e4joki",
+     "zip": "60220",
+     "country": "Finland",
+     "geoPoint": {
+      "lat": 62.79446,
+      "lon": 22.82822
+     }
+    },
+    {
+     "facility": "Les Hopitaux de Chartres-Hopital Louis Pasteur",
+     "city": "Le Coudray",
+     "zip": "28630",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.42115,
+      "lon": 1.50057
+     }
+    },
+    {
+     "facility": "Fondation H\u00f4tel-Dieu",
+     "city": "Le Creusot",
+     "zip": "71200",
+     "country": "France",
+     "geoPoint": {
+      "lat": 46.80714,
+      "lon": 4.41632
+     }
+    },
+    {
+     "facility": "Groupe Sos Sante-Hopital Le Creusot-Hotel Dieu-2",
+     "city": "Le Creusot",
+     "zip": "71200",
+     "country": "France",
+     "geoPoint": {
+      "lat": 46.80714,
+      "lon": 4.41632
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Bordeaux-Hopital Haut Leveque-2",
+     "city": "Pessac",
+     "zip": "33600",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.80565,
+      "lon": -0.6324
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Nantes-Hopital Nord Laennec",
+     "city": "Saint-Herblain",
+     "zip": "44800",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.21154,
+      "lon": -1.651
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Toulouse-Hopital Rangueil-2",
+     "city": "Toulouse",
+     "zip": "31054",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Centre de Recherche Clinique Portes Du Sud",
+     "city": "V\u00e9nissieux",
+     "zip": "69200",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.69706,
+      "lon": 4.88593
+     }
+    },
+    {
+     "facility": "InnoDiab Forschung GmbH",
+     "city": "Essen",
+     "zip": "45136",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Praxis Dr. med. M. Esser",
+     "city": "Essen",
+     "zip": "45219",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Diabetes Zentrum Wandsbek Berufsausuebungsgemeinschaft GbR",
+     "city": "Hamburg",
+     "zip": "22041",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "Dr. Milek medikum",
+     "city": "Hohenm\u00f6lsen",
+     "zip": "06679",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.15769,
+      "lon": 12.1
+     }
+    },
+    {
+     "facility": "RED-Institut f\u00fcr medizinische Forschung und Fortbildung GmbH",
+     "city": "Oldenburg in Holstein",
+     "zip": "23758",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 54.29498,
+      "lon": 10.89043
+     }
+    },
+    {
+     "facility": "Praxis Dr. med. Wenzl-Bauer",
+     "city": "Rehlingen-Siersburg",
+     "zip": "66780",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.37565,
+      "lon": 6.68439
+     }
+    },
+    {
+     "facility": "MZM Praxis Drs. Erlinger",
+     "city": "Stuttgart",
+     "zip": "70378",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.78232,
+      "lon": 9.17702
+     }
+    },
+    {
+     "facility": "Zentrum f\u00fcr klinische Studien Allg\u00e4u Oberschwaben",
+     "city": "Wangen",
+     "zip": "88239",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 47.6895,
+      "lon": 9.83247
+     }
+    },
+    {
+     "facility": "Chiba University Hospital_Diabetes, Metabolism and Endocrinology",
+     "city": "Chiba-shi, Chiba",
+     "zip": "260-8677",
+     "country": "Japan"
+    },
+    {
+     "facility": "Suidoubashi Medical Clinic_Internal Medicine",
+     "city": "Chiyoda-ku, Tokyo",
+     "zip": "101-0065",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Higashi-shinjuku clinic",
+     "city": "Tokyo",
+     "zip": "169-0072",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "NZOZ Przychodnia Specjalistyczna Medica",
+     "city": "Lublin",
+     "state": "Lubelski",
+     "zip": "20-538",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Gabinet Leczenia Otylosci i Chorob Dietozaleznych",
+     "city": "Bialystok",
+     "state": "Podlaskie Voivodeship",
+     "zip": "15-281",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.13333,
+      "lon": 23.16433
+     }
+    },
+    {
+     "facility": "Centrum Medyczne Pratia Gdynia",
+     "city": "Gdynia",
+     "state": "Pomeranian Voivodeship",
+     "zip": "81-338",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 54.51889,
+      "lon": 18.53188
+     }
+    },
+    {
+     "facility": "Centrum Zdrowia Metabolicznego Pawe\u0142 Bogda\u0144ski",
+     "city": "Poznan",
+     "state": "Wielkopolskie Voivodeship",
+     "zip": "60-589",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.40692,
+      "lon": 16.92993
+     }
+    },
+    {
+     "facility": "Centrum Terapii Wspolczesnej J.M. Jasnorzewska S.K.A.",
+     "city": "Lodz",
+     "zip": "90-338",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.77058,
+      "lon": 19.47395
+     }
+    },
+    {
+     "facility": "Tumen State Medical University",
+     "city": "Tyumen",
+     "state": "Russia",
+     "zip": "625023",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 57.15222,
+      "lon": 65.52722
+     }
+    },
+    {
+     "facility": "LLC \"Clinic of new technologies in Medicine\"",
+     "city": "Dzerzhinskiy",
+     "zip": "140091",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.62868,
+      "lon": 37.8443
+     }
+    },
+    {
+     "facility": "FSBI 'I.I. Dedov National Medical Research Center of Endocrinology' of the MH of Russia",
+     "city": "Moscow",
+     "zip": "117292",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Endocrinological Dispensary of Department of healthcare ser.",
+     "city": "Moscow",
+     "zip": "119034",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Federal Bureau for Medical and Social Expertise",
+     "city": "Moscow",
+     "zip": "127486",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Joint Stock Company \"Polyclinic Complex\"",
+     "city": "Saint Petersburg",
+     "zip": "190013",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Leningrad Regional Clinical Hospital",
+     "city": "Saint Petersburg",
+     "zip": "194291",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Joint Stock Company \"Medical technologies\"",
+     "city": "Yekaterinburg",
+     "zip": "620075",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 56.85733,
+      "lon": 60.61529
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "37385278",
+     "type": "BACKGROUND",
+     "citation": "Knop FK, Aroda VR, do Vale RD, Holst-Hansen T, Laursen PN, Rosenstock J, Rubino DM, Garvey WT; OASIS 1 Investigators. Oral semaglutide 50 mg taken once per day in adults with overweight or obesity (OASIS 1): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet. 2023 Aug 26;402(10403):705-719. doi: 10.1016/S0140-6736(23)01185-6. Epub 2023 Jun 26."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "\"According to the Novo Nordisk disclosure commitment on novonordisk-trials.com\"",
+   "url": "http://novonordisk-trials.com"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "The trial included an initial 16-week dose-escalation period and a 52-week dose maintenance period. Participants were randomized in 1:1 ratio either to receive oral semaglutide 50 mg or placebo. The treatment is an adjunct to reduced-calorie diet and increased physical activity.",
+   "recruitmentDetails": "The trial was conducted at 50 sites in 9 countries as follows: Canada (5 sites), Denmark (3 sites), Finland (3 sites), France (5 sites), Germany (7 sites), Japan (3 sites), Poland (5 sites), Russia (8 sites) and United States (11 sites).",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Oral Semaglutide 50 mg",
+     "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+    },
+    {
+     "id": "FG001",
+     "title": "Placebo",
+     "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "334"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "333"
+        }
+       ]
+      },
+      {
+       "type": "Full Analysis Set",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "334"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "333"
+        }
+       ]
+      },
+      {
+       "type": "Safety Analysis Set",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "334"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "333"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "320"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "307"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "14"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "26"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "11"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "14"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Full analysis set (FAS): All participants randomised according to the randomised treatment.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Oral Semaglutide 50 mg",
+     "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+    },
+    {
+     "id": "BG001",
+     "title": "Placebo",
+     "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "334"
+      },
+      {
+       "groupId": "BG001",
+       "value": "333"
+      },
+      {
+       "groupId": "BG002",
+       "value": "667"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "Years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "49",
+           "spread": "13"
+          },
+          {
+           "groupId": "BG001",
+           "value": "50",
+           "spread": "12"
+          },
+          {
+           "groupId": "BG002",
+           "value": "50",
+           "spread": "13"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "247"
+          },
+          {
+           "groupId": "BG001",
+           "value": "238"
+          },
+          {
+           "groupId": "BG002",
+           "value": "485"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "87"
+          },
+          {
+           "groupId": "BG001",
+           "value": "95"
+          },
+          {
+           "groupId": "BG002",
+           "value": "182"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "14"
+          },
+          {
+           "groupId": "BG001",
+           "value": "13"
+          },
+          {
+           "groupId": "BG002",
+           "value": "27"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "288"
+          },
+          {
+           "groupId": "BG001",
+           "value": "296"
+          },
+          {
+           "groupId": "BG002",
+           "value": "584"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "32"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "56"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "246"
+          },
+          {
+           "groupId": "BG001",
+           "value": "248"
+          },
+          {
+           "groupId": "BG002",
+           "value": "494"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "21"
+          },
+          {
+           "groupId": "BG001",
+           "value": "22"
+          },
+          {
+           "groupId": "BG002",
+           "value": "43"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "36"
+          },
+          {
+           "groupId": "BG001",
+           "value": "36"
+          },
+          {
+           "groupId": "BG002",
+           "value": "72"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "title": "Other",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": "Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "28"
+          },
+          {
+           "groupId": "BG001",
+           "value": "23"
+          },
+          {
+           "groupId": "BG002",
+           "value": "51"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Percentage Change in Body Weight",
+     "description": "Percentage change in body weight from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "Full analysis set (FAS) included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage (%) change in body weight",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-15.8",
+           "spread": "10.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.2",
+           "spread": "7.2"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Treatment policy estimand",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Week 68 responses were analysed using an analysis of covariance model (ANCOVA) with randomised treatment as factor and baseline body weight as covariate.",
+       "pValue": "<0.0001",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "Treatment difference",
+       "paramValue": "-12.74",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-14.15",
+       "ciUpperLimit": "-11.33"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Hypothetical estimand",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "All responses prior to first discontinuation of treatment (or initiation of other anti-obesity medication or bariatric surgery) were included in a mixed model for repeated measurements with randomised treatment as factor and baseline body weight as covariate, all nested within visit.",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Mixed Models Analysis",
+       "paramType": "Treatment difference",
+       "paramValue": "-15.63",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-17.07",
+       "ciUpperLimit": "-14.18"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 5% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal to 5% of their baseline body weight (yes/no) at end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Yes",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "269"
+          },
+          {
+           "groupId": "OG001",
+           "value": "76"
+          }
+         ]
+        },
+        {
+         "title": "No",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "48"
+          },
+          {
+           "groupId": "OG001",
+           "value": "219"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Treatment policy estimand",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Week 68 responses were analysed using a binary logistic regression model with randomised treatment as factor and baseline body weight as covariate.",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Regression, Logistic",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "12.62",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "8.50",
+       "ciUpperLimit": "18.74"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Hypothetical estimand",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Week 68 responses were analysed using a binary logistic regression model with randomised treatment as factor and baseline body weight as covariate.",
+       "pValue": "<0.0001",
+       "statisticalMethod": "Regression, Logistic",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "55.21",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "32.98",
+       "ciUpperLimit": "92.41"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 10% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal \u226510% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "220"
+          },
+          {
+           "groupId": "OG001",
+           "value": "35"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "97"
+          },
+          {
+           "groupId": "OG001",
+           "value": "260"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 15% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal (\u2265) 15% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "170"
+          },
+          {
+           "groupId": "OG001",
+           "value": "17"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "147"
+          },
+          {
+           "groupId": "OG001",
+           "value": "278"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Achieved Weight Loss Greater Than or Equal (\u2265) 20% (Yes/No)",
+     "description": "Number of participants who achieved weight loss greater than or equal (\u2265) 20% (Yes/No) at end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "107"
+          },
+          {
+           "groupId": "OG001",
+           "value": "8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "210"
+          },
+          {
+           "groupId": "OG001",
+           "value": "287"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Waist Circumference",
+     "description": "Change in waist circumference from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "centimeter (cm)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-13.4",
+           "spread": "10.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.8",
+           "spread": "7.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Body Mass Index (BMI)",
+     "description": "Change in BMI from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Kilogram per meter square (kg/m^2)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-5.9",
+           "spread": "4.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.9",
+           "spread": "2.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Impact of Weight on Quality of Life-Lite-Clinical Trials Version (IWQOL-Lite-CT) Physical Function",
+     "description": "The IWQOL-Lite-CT is a 20-item, obesity-specific patient-reported outcome (PRO) instrument developed for use in obesity clinical trials. It assesses 2 primary domains of obesity-related health-related quality of life (HRQoL): physical (7 items), and psychosocial (13 items). A 5-item subset of the physical domain, the physical-function composite is also supported. Items in the physical-function composite describe physical impacts related to general and specific physical activities. All items in the physical domain are rated on either a 5-point frequency (\"never\" to \"always\") scale or a 5-point truth (\"not at all true\" to \"completely true\") scale. Total score of IWQOL-Lite-CT composite ranges from 0 to 100, with higher scores reflecting better quality of life.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Score on a scale",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "298"
+        },
+        {
+         "groupId": "OG001",
+         "value": "278"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "14.5",
+           "spread": "20.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5.0",
+           "spread": "19.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Short Form 36 v2.0 Acute (SF-36) Physical Functioning Domain",
+     "description": "Change in SF-36 v2.0 physical functioning domain from baseline (week 0) to end of treatment (week 68) is presented. The SF-36 form, assesses participants' health-related quality of life (HRQoL) on eight domains of functional health and well-being as well as two component summary scores (physical component summary and mental component summary). The scores for SF-36v2 Acute (SF-36) are norm-based scores, i.e., scores transformed to a scale where the 2009 US general population has a mean of 50 (indicates population mean) with a SD of 10. The range of possible scores for the SF-36 Physical Functioning score is 19.03-57.60. Higher scores indicate better physical functioning. A positive change score indicates an improvement since baseline.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Score on a scale",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "303"
+        },
+        {
+         "groupId": "OG001",
+         "value": "280"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.4",
+           "spread": "5.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.0",
+           "spread": "5.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Systolic Blood Pressure",
+     "description": "Change in systolic blood pressure from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Millimeter of mercury (mmHg)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7",
+           "spread": "14"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1",
+           "spread": "14"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Diastolic Blood Pressure",
+     "description": "Change in diastolic blood pressure from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Millimeter of mercury (mmHg)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2",
+           "spread": "9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1",
+           "spread": "10"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Glycosylated Haemoglobin (HbA1c)",
+     "description": "Change in HbA1c from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage of HbA1c",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "311"
+        },
+        {
+         "groupId": "OG001",
+         "value": "286"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.2",
+           "spread": "0.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.1",
+           "spread": "0.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Fasting Plasma Glucose (FPG)",
+     "description": "Change in FPG from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Milligrams per deciliter (mg/dL)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "313"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-10.3",
+           "spread": "12.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.8",
+           "spread": "10.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Fasting Serum Insulin (Pmol/L) - Ratio to Baseline",
+     "description": "Change in fasting serum insulin (measured in picomoles per liter (pmol/L)) from baseline (week 0) to end-of-treatment (week 68) is presented as ratio to baseline.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of fasting serum insulin",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "275"
+        },
+        {
+         "groupId": "OG001",
+         "value": "260"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.67",
+           "spread": "71.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.94",
+           "spread": "55.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Total Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in total cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of total cholesterol",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "313"
+        },
+        {
+         "groupId": "OG001",
+         "value": "288"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.97",
+           "spread": "17.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.01",
+           "spread": "16.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in High Density Lipoprotein (HDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in high density lipoprotein (HDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of HDL cholesterol",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "311"
+        },
+        {
+         "groupId": "OG001",
+         "value": "286"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.05",
+           "spread": "16.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.01",
+           "spread": "15.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Low Density Lipoprotein (LDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in low density lipoprotein (LDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of LDL cholesterol",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "311"
+        },
+        {
+         "groupId": "OG001",
+         "value": "286"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.98",
+           "spread": "25.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.03",
+           "spread": "26.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Very Low Density Lipoprotein (VLDL) Cholesterol (mg/dL) - Ratio to Baseline",
+     "description": "Change in very low density lipoprotein (VLDL) cholesterol (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of VLDL cholesterol",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "312"
+        },
+        {
+         "groupId": "OG001",
+         "value": "288"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.77",
+           "spread": "38.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.96",
+           "spread": "37.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Triglycerides (mg/dL) - Ratio to Baseline",
+     "description": "Change in triglycerides (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of triglycerides",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "312"
+        },
+        {
+         "groupId": "OG001",
+         "value": "288"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.77",
+           "spread": "38.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.96",
+           "spread": "37.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Free Fatty Acids (mg/dL) - Ratio to Baseline",
+     "description": "Change in free fatty acids (measured in milligrams per deciliter (mg/dL)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of free fatty acids",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "275"
+        },
+        {
+         "groupId": "OG001",
+         "value": "260"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.87",
+           "spread": "71.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.00",
+           "spread": "80.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in High Sensitivity C-reactive Protein (hsCRP) (mg/L) - Ratio to Baseline",
+     "description": "Change in high sensitivity C-reactive protein (measured in Milligrams per liter (mg/L)) from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of hsCRP",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "314"
+        },
+        {
+         "groupId": "OG001",
+         "value": "288"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.42",
+           "spread": "129.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.85",
+           "spread": "117.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Treatment Emergent Adverse Events",
+     "description": "Number of treatment emergent adverse events from baseline (week 0) to end-of-study (week 75) is presented. An adverse event is any untoward medical occurrence in a clinical trial participant that is temporally associated with the use of an investigational medicinal product (IMP), whether or not considered related to the IMP. Treatment emergent adverse events (TEAEs): events that had onset date during on-treatment period. It is the time period in which participant was considered exposed to trial product.",
+     "populationDescription": "SAS included All participants randomly assigned to study treatment and who took at least 1 dose of trial product. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "From baseline (week 0) to end-of-study (week 75)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "334"
+        },
+        {
+         "groupId": "OG001",
+         "value": "333"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2500"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1577"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Serious Adverse Events",
+     "description": "Number of serious adverse events from baseline (week 0) to end-of-study (week 75) is presented. A serious adverse event (SAE) was defined as any event that resulted in any of the following: death, life-threatening experience, in-patient hospitalisation or prolongation of existing hospitalisation, persistent or significant disability or incapacity, congenital anomaly or birth defect or important medical event.",
+     "populationDescription": "SAS included All participants randomly assigned to study treatment and who took at least 1 dose of trial product.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "From baseline (week 0) to end-of-study (week 75)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "334"
+        },
+        {
+         "groupId": "OG001",
+         "value": "333"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "44"
+          },
+          {
+           "groupId": "OG001",
+           "value": "48"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Body Weight - Kilogram (Kg)",
+     "description": "Change in body weight from baseline (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Kilogram (kg)",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "317"
+        },
+        {
+         "groupId": "OG001",
+         "value": "295"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-16.1",
+           "spread": "10.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.4",
+           "spread": "7.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Body Mass Index (BMI) Greater Than or Equal (\u2265) 30 at Baseline and BMI Lesser Than (<) 30 at Week 68 (Yes/no)",
+     "description": "Number of participants who's body mass index (BMI) greater than or equal (\u2265) 30 at baseline and BMI lesser than (\\<) 30 at week 68 (yes/no) from (week 0) to end-of-treatment (week 68) is presented.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "294"
+        },
+        {
+         "groupId": "OG001",
+         "value": "268"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "129"
+          },
+          {
+           "groupId": "OG001",
+           "value": "19"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "165"
+          },
+          {
+           "groupId": "OG001",
+           "value": "249"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Pulse",
+     "description": "Change in pulse from baseline (week 0) to end-of-study (week 68) is presented.",
+     "populationDescription": "SAS included All participants randomly assigned to study treatment and who took at least 1 dose of trial product. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Beats/min",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "277"
+        },
+        {
+         "groupId": "OG001",
+         "value": "245"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4",
+           "spread": "9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0",
+           "spread": "8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants at Baseline and End of Treatment in Glycaemic Category (Normo-glycaemia, Pre-diabetes, Type 2 Diabetes)",
+     "description": "Number of participants in glycaemic categories, \"normo-glycaemia, pre-diabetes and type 2 diabetes\" at baseline (week 0) and end-of-treatment (week 68) are presented. These categories were set as per the following criteria: 1) Normo-glycaemia: glycated haemoglobin (HbA1c) less than (\\<) 5.7%; 2) Pre-diabetes: HbA1c 5.7 - 6.4% (both inclusive); 3) Type 2 diabetes: HbA1c greater than or equal to (\\>=) 6.5%.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "Baseline (week 0), end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "334"
+        },
+        {
+         "groupId": "OG001",
+         "value": "333"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Baseline (week 0)",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "334"
+          },
+          {
+           "groupId": "OG001",
+           "value": "333"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "normo-glycaemia",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "200"
+          },
+          {
+           "groupId": "OG001",
+           "value": "200"
+          }
+         ]
+        },
+        {
+         "title": "pre-diabetes",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "132"
+          },
+          {
+           "groupId": "OG001",
+           "value": "130"
+          }
+         ]
+        },
+        {
+         "title": "type 2 diabetes",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "week 68",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "311"
+          },
+          {
+           "groupId": "OG001",
+           "value": "286"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "normo-glycaemia",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "274"
+          },
+          {
+           "groupId": "OG001",
+           "value": "139"
+          }
+         ]
+        },
+        {
+         "title": "pre-diabetes",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "36"
+          },
+          {
+           "groupId": "OG001",
+           "value": "143"
+          }
+         ]
+        },
+        {
+         "title": "type 2 diabetes",
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Change in Impact of Weight on Quality of Life-Lite-Clinical Trials Version (IWQOL-Lite-CT) Physical Function Domain (PFD) Greater Than or Equal (\u2265) 14.6 (Yes/No)",
+     "description": "The IWQOL-Lite-CT (measured as score on a scale) is a 20-item, obesity-specific PRO instrument developed for use in obesity clinical trials. It assesses 2 primary domains of obesity-related health-related quality of life (HRQoL): physical (7 items), and psychosocial (13 items). A 5-item subset of the physical domain, the physical-function composite is also supported. Items in the physical-function composite describe physical impacts related to general and specific physical activities. All items in the physical domain are rated on either a 5-point frequency (\"never\" to \"always\") scale or a 5-point truth (\"not at all true\" to \"completely true\") scale. Total score of IWQOL-Lite-CT composite ranges from 0 to 100, with higher scores reflecting better quality of life.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "298"
+        },
+        {
+         "groupId": "OG001",
+         "value": "278"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "149"
+          },
+          {
+           "groupId": "OG001",
+           "value": "87"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "149"
+          },
+          {
+           "groupId": "OG001",
+           "value": "191"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Change in Short Form 36 v2.0 Acute (SF-36) Physical Functioning Score Greater Than or Equal (\u2265) 3.7 (Yes/No)",
+     "description": "Number of participants with change in SF-36 v2.0 physical functioning score \u2265 3.7 (yes/no) is presented. The SF-36 form, assesses participants' health-related quality of life (HRQoL) on eight domains of functional health and well-being as well as two component summary scores (physical component summary and mental component summary). A positive change score indicates an improvement since baseline. The scores for SF-36v2 Acute (SF-36) are norm-based scores, i.e., scores transformed to a scale where the 2009 US general population has a mean of 50 and an SD of 10. The range of possible scores for the SF-36 Physical Functioning score is 19.03-57.60. Higher scores indicate better physical functioning.",
+     "populationDescription": "FAS included all randomised participants. 'Overall Number of Participants Analysed' = participants with available data.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From baseline (week 0) to end-of-treatment (week 68)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Oral Semaglutide 50 mg",
+       "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "303"
+        },
+        {
+         "groupId": "OG001",
+         "value": "280"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "113"
+          },
+          {
+           "groupId": "OG001",
+           "value": "56"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "190"
+          },
+          {
+           "groupId": "OG001",
+           "value": "224"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From baseline (week 0) to end-of-study (week 75)",
+   "description": "All the presented adverse events (AEs) are treatment emergent adverse events (TEAEs). Treatment emergent adverse events (TEAEs): events that had onset date during on-treatment period, time period in which participants was considered exposed to trial product. Safety analysis set (SAS) included all participants randomly assigned to study treatment and who took at least 1 dose of trial product. Participants were analysed according to the treatment they actually received.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Oral Semaglutide 50 mg",
+     "description": "Participants received oral dose of semaglutide tablet once daily for 68 weeks. Participants initially received 3 milligrams (mg) of semaglutide and the dose was then escalated once in 4 weeks until the target dose of 50 mg was reached: 3 mg (week 1 to week 4); 7 mg (week 5 to week 8); 14 mg (week 9 to week 12); 25 mg (week 13 to week 16) and 50 mg (week 17 to week 68).",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 334,
+     "seriousNumAffected": 32,
+     "seriousNumAtRisk": 334,
+     "otherNumAffected": 292,
+     "otherNumAtRisk": 334
+    },
+    {
+     "id": "EG001",
+     "title": "Placebo",
+     "description": "Participants received oral dose of placebo matched to semaglutide tablet once daily for 68 weeks.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 333,
+     "seriousNumAffected": 29,
+     "seriousNumAtRisk": 333,
+     "otherNumAffected": 242,
+     "otherNumAtRisk": 333
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Abdominal pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain upper",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Abscess limb",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Acute myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Adenocarcinoma of colon",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Adjustment disorder with depressed mood",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Alanine aminotransferase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Angina pectoris",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Angioedema",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Aortic dissection",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Appendicitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Arthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Atrial fibrillation",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Calculus urinary",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Cerebrovascular accident",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Chest pain",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Cholelithiasis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Chronic sinusitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Dehydration",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Depression",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Device dislocation",
+     "organSystem": "Product Issues",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Diverticulitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Diverticulum intestinal",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Drug hypersensitivity",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Electrocardiogram T wave inversion",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Foot fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Foreign body sensation in eyes",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastric bypass",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastric ulcer",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastritis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastrointestinal angiodysplasia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Haematochezia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Hypersensitivity",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Incarcerated umbilical hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Intermenstrual bleeding",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Invasive ductal breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Invasive lobular breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Large intestine polyp",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Ligament rupture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Ligament sprain",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Melaena",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Meniscus injury",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Meniscus operation",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Mesenteric panniculitis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Osteoarthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Peptic ulcer",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Periarthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Peritonitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Pneumothorax",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Post-acute COVID-19 syndrome",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Prostate cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Radius fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Road traffic accident",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Sinusitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Spinal compression fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Subdural haematoma",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Supraventricular tachycardia",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Syncope",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Synovitis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Umbilical hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Urticaria",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vascular stent stenosis",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vertigo positional",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vision blurred",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vulval abscess",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 333
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Abdominal distension",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 25,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 22,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain upper",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 44,
+       "numAffected": 31,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 16,
+       "numAffected": 12,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Alopecia",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 25,
+       "numAffected": 23,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Arthralgia",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 22,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 42,
+       "numAffected": 38,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 24,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 127,
+       "numAffected": 119,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 121,
+       "numAffected": 115,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 123,
+       "numAffected": 92,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 71,
+       "numAffected": 50,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 61,
+       "numAffected": 56,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 26,
+       "numAffected": 24,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 169,
+       "numAffected": 89,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 70,
+       "numAffected": 56,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 33,
+       "numAffected": 27,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 15,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 64,
+       "numAffected": 47,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 17,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Eructation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 42,
+       "numAffected": 32,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Fatigue",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 28,
+       "numAffected": 24,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 23,
+       "numAffected": 20,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Flatulence",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 22,
+       "numAffected": 19,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 15,
+       "numAffected": 13,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastroenteritis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 22,
+       "numAffected": 18,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Gastrooesophageal reflux disease",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 35,
+       "numAffected": 29,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 11,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 80,
+       "numAffected": 46,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 36,
+       "numAffected": 29,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Hypertension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 24,
+       "numAffected": 22,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 37,
+       "numAffected": 26,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 21,
+       "numAffected": 18,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Nasopharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 54,
+       "numAffected": 38,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 73,
+       "numAffected": 49,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 331,
+       "numAffected": 173,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 64,
+       "numAffected": 51,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Sinusitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 12,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 24,
+       "numAffected": 18,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Upper respiratory tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 26,
+       "numAffected": 19,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 29,
+       "numAffected": 20,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 19,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 333
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 25",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 154,
+       "numAffected": 80,
+       "numAtRisk": 334
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 12,
+       "numAtRisk": 333
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "At the end of the trial, one or more scientific publications may be prepared collaboratively by the investigator(s) and Novo Nordisk. Novo Nordisk reserves the right to postpone publication and/or communication for up to 60 days to protect intellectual property."
+   },
+   "pointOfContact": {
+    "title": "Clinical Reporting Anchor and Disclosure (1452)",
+    "organization": "Novo Nordisk A/S",
+    "email": "clinicaltrials@novonordisk.com",
+    "phone": "(+1) 866-867-7178"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2021-11-25",
+     "uploadDate": "2026-03-13T07:36",
+     "filename": "Prot_000.pdf",
+     "size": 904027
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-03-24",
+     "uploadDate": "2026-03-13T07:36",
+     "filename": "SAP_001.pdf",
+     "size": 458976
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-10",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-04-03",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D009765",
+     "term": "Obesity"
+    },
+    {
+     "id": "D050177",
+     "term": "Overweight"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D044343",
+     "term": "Overnutrition"
+    },
+    {
+     "id": "D009748",
+     "term": "Nutrition Disorders"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D001835",
+     "term": "Body Weight"
+    },
+    {
+     "id": "D012816",
+     "term": "Signs and Symptoms"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000591245",
+     "term": "semaglutide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

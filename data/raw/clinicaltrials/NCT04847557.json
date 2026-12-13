@@ -1,0 +1,7455 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04847557",
+   "orgStudyIdInfo": {
+    "id": "17757"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "I8F-MC-GPID",
+     "type": "OTHER",
+     "domain": "Eli Lilly and Company"
+    }
+   ],
+   "organization": {
+    "fullName": "Eli Lilly and Company",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Heart Failure With Preserved Ejection Fraction (HFpEF) and Obesity: The SUMMIT Trial",
+   "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study Comparing the Efficacy and Safety of Tirzepatide Versus Placebo in Patients With Heart Failure With Preserved Ejection Fraction and Obesity (SUMMIT)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-08",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-04-20",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-07-02",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-07-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-02-26",
+   "studyFirstSubmitQcDate": "2021-04-13",
+   "studyFirstPostDateStruct": {
+    "date": "2021-04-19",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-07-02",
+   "resultsFirstSubmitQcDate": "2025-08-15",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-08-20",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-08-15",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-08-20",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Eli Lilly and Company",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The main purpose of this study is to assess the efficacy and safety of Tirzepatide (LY3298176) in participants with heart failure with preserved ejection fraction and obesity.",
+   "detailedDescription": "The study will continue until approximately 52 weeks after the last participant is randomized. The maximum duration of an individual's participation is estimated to be \\~120 weeks and will depend on duration of study enrollment."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Obesity",
+    "Heart Failure With Preserved Ejection Fraction (HFpEF)"
+   ],
+   "keywords": [
+    "Heart Failure with Preserved Ejection Fraction (HFpEF)"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 731,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Tirzepatide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants received a starting dose of 2.5 milligrams (mg) tirzepatide administered subcutaneously (SC) once weekly (QW) and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or maximum tolerated dose (MTD) tolerated by the participant (5 mg QW or 10 mg QW).",
+     "interventionNames": [
+      "Drug: Tirzepatide"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants received placebo administered SC QW.",
+     "interventionNames": [
+      "Other: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Tirzepatide",
+     "description": "Administered SC",
+     "armGroupLabels": [
+      "Tirzepatide"
+     ],
+     "otherNames": [
+      "LY3298176"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo",
+     "description": "Administered SC",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline in the Kansas City Cardiomyopathy Questionnaire (KCCQ) Clinical Summary Score (CSS)",
+     "description": "The KCCQ is a 23-item, participant self-administered questionnaire that assesses impacts of heart failure \"over the past 2 weeks\" on the following 7 domains:\n\n* Physical Limitation (6)\n* Symptom Stability (1)\n* Symptom Frequency (4)\n* Symptom Burden (3)\n* Self-Efficacy (2)\n* Quality of Life (3)\n* Social Limitation (4)\n\nEach of the 23 individual items are answered on Likert scales of varying lengths (5, 6, or 7-point scales).\n\nKCCQ-CSS includes the symptom and physical limitation domains of the KCCQ. Scores are obtained by averaging the associated individual items and transforming the score to a 0 to 100 range. Higher scores indicate better health status.\n\nLeast Square (LS) mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables .",
+     "timeFrame": "Baseline, Week 52"
+    },
+    {
+     "measure": "First Occurrence of the Composite Endpoint of Heart Failure (HF) Outcomes",
+     "description": "Clinical Endpoint Committe confirmed Occurrences of CV outcomes were reported here. HF outcomes consisted of cardiovascular death and HF events.\n\nThe HF events were defined as worsening clinical symptoms or signs related to HF, which are meaningful to the participant and require intensification of treatment characterized by 1 or more of the following:\n\n* hospitalization for heart failure regardless of duration or treatment received\n* use of intravenous drug, usually an intravenous diuretic, but may include intravenous vasodilators or positive inotropic drugs, or\n* augmentation or increase in oral diuretic therapy.",
+     "timeFrame": "Baseline Up To 160 weeks"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Exercise Capacity as Measured by 6-Minute Walk Distance (6MWD)",
+     "description": "Participants performed an exercise capacity assessment using the 6-Minute Walk Test (6MWT) and the distance covered (6MWD) was assessed in meters. The 6MWT was performed indoors on a straight, flat, hard surface that is at least 30 meters in length. The greater distance walked meant better physical capacity.\n\nLS Mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "timeFrame": "Baseline, Week 52"
+    },
+    {
+     "measure": "Percent Change From Baseline in Body Weight",
+     "description": "Percent change in bodyweight was reported. LS mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "timeFrame": "Baseline, Week 52"
+    },
+    {
+     "measure": "Percent Change From Baseline in High-Sensitivity C-Reactive Protein (hsCRP)",
+     "description": "Percent change from baseline in hsCRP was reported. LS Mean was determined using ANCOVA model with log (actual measurement/baseline) = log (baseline) + HF decompensation within 12 months of screening + T2DM status + baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "timeFrame": "Baseline, Week 52"
+    },
+    {
+     "measure": "Win Percentage of the Hierarchical Composite Endpoint",
+     "description": "Hierarchical Composite Endpoint included time to all-cause death, number of HF events, time to first HF events, KCCQ-CSS, 6MWD.\n\nThe winner was determined in each pair-wise comparison in the following order:\n\n* A delayed first occurrence of all-cause death\n* If the pair cannot be differentiated based on death, winner has fewer HF events\n* If the pair cannot be differentiated by number of HF events, winner has delayed time to occurrence of first HF event\n* If the pair still cannot be differentiated, winner has a more favorable category for change from baseline in 6MWD\n* If the pair still cannot be differentiated, winner has a more favorable category for change from baseline in KCCQ-CSS\n* Otherwise the pair will be recorded as tied.\n\nReported unit is the total percent of \"wins\" for each treatment group from performing such a hierarchical comparison across stratification factors in the study.",
+     "timeFrame": "Baseline Up To 160 Weeks"
+    },
+    {
+     "measure": "Percentage of Participants With New York Heart Association (NYHA) Class Change",
+     "description": "Percentage of participants with NYHA class change at Week 52 was reported.",
+     "timeFrame": "Week 52"
+    },
+    {
+     "measure": "Number of Participants With Time to All-Cause Death",
+     "description": "All-cause mortality is death due to any cause. Number of participants with time to all-cause mortality are presented.",
+     "timeFrame": "Baseline Up To 160 Weeks"
+    },
+    {
+     "measure": "Number of Participants With Time to First Occurrence of HF Events",
+     "description": "Number of participants with time to first occurrence of HF events are reported.",
+     "timeFrame": "Baseline Up To 160 Weeks"
+    },
+    {
+     "measure": "Number of HF Events and All-Cause Death",
+     "description": "Number of HF events and all-cause death are reported.",
+     "timeFrame": "Baseline Up To 160 Weeks."
+    },
+    {
+     "measure": "Number of Recurrent HF Events",
+     "description": "Number of recurrent HF events were reported.",
+     "timeFrame": "Baseline Up To 160 Weeks."
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a diagnosis of stable heart failure (NYHA class II-IV) and left ventricular ejection fraction (LVEF) \u226550%\n* Elevated NT-proBNP (N-terminal pro B-type natriuretic peptide) \\> 200 picogram/milliliter (pg/ml) for participants without atrial fibrillation (AF), or \\>600 pg/ml for participants with AF, Structural heart disease (Left atrial enlargement) or Elevated left ventricular filling pressure\n* Estimated glomerular filtration rate (eGFR) \\<70 milliliter (ml)/minute (min)/1.73m\u00b2 at screening, or HF decompensation within 12 months of screening,\n* Stable dose of heart failure medications within 4 weeks of screening\n* Body mass index (BMI) \u226530 kilograms per meter squared (kg/m\u00b2)\n* 6MWD 100-425 meters\n* KCCQ CSS \u226480\n\nExclusion Criteria:\n\n* Have had a major cardiovascular event within the last 90 days of screening\n* Have had acute decompensated heart failure within 4 weeks of screening\n* Have non cardiac causes of functional impairment such as pulmonary arterial hypertension (PAH), severe chronic obstructive pulmonary disease (COPD), anemia, thyroid disease, musculoskeletal disease or orthopedic conditions\n* Presence of cardiac amyloidosis, cardiac accumulation disease, cardiomyopathy and severe valvular heart disease\n* HbA1c \u22659.5% or uncontrolled diabetes\n* History of proliferative diabetic retinopathy or diabetic maculopathy\n* Have a history of pancreatitis\n* eGFR \\<15 mL/min/1.73 m\u00b2 or requiring dialysis at screening",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "40 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 9 AM - 5 PM Eastern time (UTC/GMT - 5 hours, EST)",
+     "affiliation": "Eli Lilly and Company",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Heart Center Research",
+     "city": "Huntsville",
+     "state": "Alabama",
+     "zip": "35801",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.7304,
+      "lon": -86.58594
+     }
+    },
+    {
+     "facility": "Westside Medical Associates of Los Angeles",
+     "city": "Beverly Hills",
+     "state": "California",
+     "zip": "90211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.07362,
+      "lon": -118.40036
+     }
+    },
+    {
+     "facility": "Valley Clinical Trials, Inc.",
+     "city": "Covina",
+     "state": "California",
+     "zip": "91723",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.09001,
+      "lon": -117.89034
+     }
+    },
+    {
+     "facility": "Amicis Research Center",
+     "city": "Granada Hills",
+     "state": "California",
+     "zip": "91344",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.26472,
+      "lon": -118.52314
+     }
+    },
+    {
+     "facility": "University of California San Diego - La Jolla",
+     "city": "La Jolla",
+     "state": "California",
+     "zip": "92037",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84727,
+      "lon": -117.2742
+     }
+    },
+    {
+     "facility": "Valley Clinical Trials, Inc.",
+     "city": "Northridge",
+     "state": "California",
+     "zip": "91325",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.22834,
+      "lon": -118.53675
+     }
+    },
+    {
+     "facility": "The Lundquist Institute",
+     "city": "Torrance",
+     "state": "California",
+     "zip": "90502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83585,
+      "lon": -118.34063
+     }
+    },
+    {
+     "facility": "South Denver Cardiology Associates",
+     "city": "Littleton",
+     "state": "Colorado",
+     "zip": "80120",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.61332,
+      "lon": -105.01665
+     }
+    },
+    {
+     "facility": "Cardiology Associates of Fairfield County, P.C.",
+     "city": "Stamford",
+     "state": "Connecticut",
+     "zip": "06905",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.05343,
+      "lon": -73.53873
+     }
+    },
+    {
+     "facility": "Excel Medical Clinical Trials",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33434",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Clearwater Cardiovascular & Interventional Consultants M.D., P.A.",
+     "city": "Clearwater",
+     "state": "Florida",
+     "zip": "33756",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.96585,
+      "lon": -82.8001
+     }
+    },
+    {
+     "facility": "Clearwater Cardiovascular & Interventional Consultants M.D., P.A.",
+     "city": "Largo",
+     "state": "Florida",
+     "zip": "33777",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.90979,
+      "lon": -82.78842
+     }
+    },
+    {
+     "facility": "Infinite Clinical Research",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33133",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Ocala Caridovascular Research",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34471",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "Clearwater Cardiovascular & Interventional Consultants M.D., P.A.",
+     "city": "Safety Harbor",
+     "state": "Florida",
+     "zip": "34695",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.99085,
+      "lon": -82.69316
+     }
+    },
+    {
+     "facility": "East Coast Institute for Research - St. Augustine",
+     "city": "Saint Augustine",
+     "state": "Florida",
+     "zip": "32086",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.89469,
+      "lon": -81.31452
+     }
+    },
+    {
+     "facility": "Morehouse School Of Medicine",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30310",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "St. Luke's Boise Medical Center",
+     "city": "Boise",
+     "state": "Idaho",
+     "zip": "83712",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.6135,
+      "lon": -116.20345
+     }
+    },
+    {
+     "facility": "Northwest Heart Clinical Research",
+     "city": "Arlington Heights",
+     "state": "Illinois",
+     "zip": "60005",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.08836,
+      "lon": -87.98063
+     }
+    },
+    {
+     "facility": "Methodist Medical Center of Illinois",
+     "city": "Peoria",
+     "state": "Illinois",
+     "zip": "61636",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.69365,
+      "lon": -89.58899
+     }
+    },
+    {
+     "facility": "Cardiovascular Research of Northwest Indiana",
+     "city": "Munster",
+     "state": "Indiana",
+     "zip": "46321",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.56448,
+      "lon": -87.51254
+     }
+    },
+    {
+     "facility": "Midwest Heart & Vascular Specialists",
+     "city": "Overland Park",
+     "state": "Kansas",
+     "zip": "66211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.98223,
+      "lon": -94.67079
+     }
+    },
+    {
+     "facility": "Grace Research - Bossier",
+     "city": "Bossier City",
+     "state": "Louisiana",
+     "zip": "71111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.51599,
+      "lon": -93.73212
+     }
+    },
+    {
+     "facility": "The Heart Clinic - Hammond",
+     "city": "Hammond",
+     "state": "Louisiana",
+     "zip": "70403",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.50463,
+      "lon": -90.46293
+     }
+    },
+    {
+     "facility": "Grace Research - Shreveport",
+     "city": "Shreveport",
+     "state": "Louisiana",
+     "zip": "71105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.52515,
+      "lon": -93.75018
+     }
+    },
+    {
+     "facility": "Maryland Cardiovascular Specialists",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "McLaren Bay Region",
+     "city": "Bay City",
+     "state": "Michigan",
+     "zip": "48708",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.59447,
+      "lon": -83.88886
+     }
+    },
+    {
+     "facility": "St. Louis Heart and Vascular, P.C.",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63136",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Palm Research Center Tenaya",
+     "city": "Las Vegas",
+     "state": "Nevada",
+     "zip": "89128",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.17497,
+      "lon": -115.13722
+     }
+    },
+    {
+     "facility": "The Heart House",
+     "city": "Haddon Heights",
+     "state": "New Jersey",
+     "zip": "08035",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.87734,
+      "lon": -75.06462
+     }
+    },
+    {
+     "facility": "Lovelace Medical Center",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87102",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Erie County Medical Center",
+     "city": "Buffalo",
+     "state": "New York",
+     "zip": "14215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.88645,
+      "lon": -78.87837
+     }
+    },
+    {
+     "facility": "Rochester General Hospital",
+     "city": "Rochester",
+     "state": "New York",
+     "zip": "14621",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.15478,
+      "lon": -77.61556
+     }
+    },
+    {
+     "facility": "Saratoga Cardiology Associates",
+     "city": "Saratoga Springs",
+     "state": "New York",
+     "zip": "12866",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.08313,
+      "lon": -73.78457
+     }
+    },
+    {
+     "facility": "Stony Brook University",
+     "city": "Stony Brook",
+     "state": "New York",
+     "zip": "11794",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.92565,
+      "lon": -73.14094
+     }
+    },
+    {
+     "facility": "OnSite Clinical Solutions",
+     "city": "Charlotte",
+     "state": "North Carolina",
+     "zip": "28277",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.22709,
+      "lon": -80.84313
+     }
+    },
+    {
+     "facility": "Aultman Hospital Research",
+     "city": "Canton",
+     "state": "Ohio",
+     "zip": "44710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.79895,
+      "lon": -81.37845
+     }
+    },
+    {
+     "facility": "Rama Research",
+     "city": "Marion",
+     "state": "Ohio",
+     "zip": "43302",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.58867,
+      "lon": -83.12852
+     }
+    },
+    {
+     "facility": "Hightower Clinical Trial Services",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73102",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Hillsboro Cardiology",
+     "city": "Hillsboro",
+     "state": "Oregon",
+     "zip": "97123",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52289,
+      "lon": -122.98983
+     }
+    },
+    {
+     "facility": "Capital Area Research, LLC",
+     "city": "Camp Hill",
+     "state": "Pennsylvania",
+     "zip": "17011",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.23981,
+      "lon": -76.91997
+     }
+    },
+    {
+     "facility": "Doylestown Hospital",
+     "city": "Doylestown",
+     "state": "Pennsylvania",
+     "zip": "18901",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.31011,
+      "lon": -75.12989
+     }
+    },
+    {
+     "facility": "UPMC Clinical Trials",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15213",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Medical University of South Carolina",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Monument Health Rapid City Hospital",
+     "city": "Rapid City",
+     "state": "South Dakota",
+     "zip": "57701",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.08054,
+      "lon": -103.23101
+     }
+    },
+    {
+     "facility": "The Stern Cardiovascular Foundation",
+     "city": "Germantown",
+     "state": "Tennessee",
+     "zip": "38138",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08676,
+      "lon": -89.81009
+     }
+    },
+    {
+     "facility": "Apex Research Foundation",
+     "city": "Jackson",
+     "state": "Tennessee",
+     "zip": "38301",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61452,
+      "lon": -88.81395
+     }
+    },
+    {
+     "facility": "DiscoveResearch",
+     "city": "Beaumont",
+     "state": "Texas",
+     "zip": "77701",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.08605,
+      "lon": -94.10185
+     }
+    },
+    {
+     "facility": "UT Southwestern Medical Center",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "North Dallas Research Associates",
+     "city": "McKinney",
+     "state": "Texas",
+     "zip": "75069",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.19762,
+      "lon": -96.61527
+     }
+    },
+    {
+     "facility": "Sherman Clinical Research",
+     "city": "Sherman",
+     "state": "Texas",
+     "zip": "75092",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.63566,
+      "lon": -96.60888
+     }
+    },
+    {
+     "facility": "Northwest Houston Heart Center",
+     "city": "Tomball",
+     "state": "Texas",
+     "zip": "77375",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.09716,
+      "lon": -95.61605
+     }
+    },
+    {
+     "facility": "Intermountain Medical Center",
+     "city": "Murray",
+     "state": "Utah",
+     "zip": "84107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.66689,
+      "lon": -111.88799
+     }
+    },
+    {
+     "facility": "MultiCare Good Samaritan Hospital",
+     "city": "Puyallup",
+     "state": "Washington",
+     "zip": "98372",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.18538,
+      "lon": -122.2929
+     }
+    },
+    {
+     "facility": "DIM Cl\u00ednica Privada",
+     "city": "Ramos Mej\u00eda",
+     "state": "Buenos Aires",
+     "zip": "1704",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.6551,
+      "lon": -58.55318
+     }
+    },
+    {
+     "facility": "Go Centro Medico San Nicol\u00e1s",
+     "city": "San Nicol\u00e1s de los Arroyos",
+     "state": "Buenos Aires",
+     "zip": "2900",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -33.33425,
+      "lon": -60.2108
+     }
+    },
+    {
+     "facility": "Instituto M\u00e9dico Especializado (IME)",
+     "city": "Buenos Aires",
+     "state": "Buenos Aires F.D.",
+     "zip": "1405",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Mautalen Salud e Investigaci\u00f3n",
+     "city": "Buenos Aires",
+     "state": "Buenos Aires F.D.",
+     "zip": "C1128AAF",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Centro Medico Dra. Laura Maffei- Investigacion Clinica Aplicada",
+     "city": "Buenos Aires",
+     "state": "Buenos Aires F.D.",
+     "zip": "C1425AGC",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Centro de Investigaciones Metab\u00f3licas (CINME)",
+     "city": "Ciudad Aut\u00f3noma de Buenos Aire",
+     "state": "Buenos Air",
+     "zip": "C1027AAP",
+     "country": "Argentina"
+    },
+    {
+     "facility": "CIPREC",
+     "city": "Buenos Aires",
+     "state": "Ciudad Aut\u00f3noma de Buenos Aire",
+     "zip": "C1061AAS",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Instituto M\u00e9dico R\u00edo Cuarto",
+     "city": "R\u00edo Cuarto",
+     "state": "C\u00f3rdoba Province",
+     "zip": "5800",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -33.13044,
+      "lon": -64.35272
+     }
+    },
+    {
+     "facility": "Instituto de Investigaciones Clinicas Rosario",
+     "city": "Rosario",
+     "state": "Santa Fe Province",
+     "zip": "S2000CVD",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.94682,
+      "lon": -60.63932
+     }
+    },
+    {
+     "facility": "CEMEDIC",
+     "city": "Buenos Aires",
+     "zip": "1407",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Fundaci\u00f3n Respirar",
+     "city": "Buenos Aires",
+     "zip": "1426",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Instituto de Cardiolog\u00eda \"Juana F. Cabral\"",
+     "city": "Corrientes",
+     "zip": "3400",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -27.46784,
+      "lon": -58.8344
+     }
+    },
+    {
+     "facility": "Centro de Investigaciones Clinicas Instituto del Corazon (CICIC)",
+     "city": "C\u00f3rdoba",
+     "zip": "X5002HWE",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -31.40648,
+      "lon": -64.18853
+     }
+    },
+    {
+     "facility": "Hospital de Alta Complejidad \"Pte. Juan Domingo Per\u00f3n\"",
+     "city": "Formosa",
+     "zip": "3600",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -26.18489,
+      "lon": -58.17313
+     }
+    },
+    {
+     "facility": "Centro Cardiovascular Salta",
+     "city": "Salta",
+     "zip": "4406",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -24.80645,
+      "lon": -65.41999
+     }
+    },
+    {
+     "facility": "Instituto Cardiovascular San Luis",
+     "city": "San Luis",
+     "zip": "5700",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -33.2914,
+      "lon": -66.32467
+     }
+    },
+    {
+     "facility": "Centro de Investigaciones Clinicas del Litoral",
+     "city": "Santa Fe",
+     "zip": "3000",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -31.64881,
+      "lon": -60.70868
+     }
+    },
+    {
+     "facility": "Universidade Federal de Goias",
+     "city": "Goi\u00e2nia",
+     "state": "Goi\u00e1s",
+     "zip": "74605-020",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -16.67861,
+      "lon": -49.25389
+     }
+    },
+    {
+     "facility": "Hospital Angelina Caron",
+     "city": "Campina Grande do Sul",
+     "state": "Paran\u00e1",
+     "zip": "83430-000",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -25.30556,
+      "lon": -49.05528
+     }
+    },
+    {
+     "facility": "Centro de Pesquisa Clinica do Coracao",
+     "city": "Aracaju",
+     "state": "Sergipe",
+     "zip": "49055-530",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -10.91111,
+      "lon": -37.07167
+     }
+    },
+    {
+     "facility": "Centro de Pesquisa Sao Lucas",
+     "city": "Campinas",
+     "state": "S\u00e3o Paulo",
+     "zip": "13034-685",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90556,
+      "lon": -47.06083
+     }
+    },
+    {
+     "facility": "Instituto de Pesquisa clinica de Campinas",
+     "city": "Campinas",
+     "state": "S\u00e3o Paulo",
+     "zip": "13060-080",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90556,
+      "lon": -47.06083
+     }
+    },
+    {
+     "facility": "Loema Instituto de Pesquisa Clinica",
+     "city": "Campinas",
+     "state": "S\u00e3o Paulo",
+     "zip": "13092133",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90556,
+      "lon": -47.06083
+     }
+    },
+    {
+     "facility": "CAPED Centro Avancado Pesquisa e Diagnostica",
+     "city": "Ribeir\u00e3o Preto",
+     "state": "S\u00e3o Paulo",
+     "zip": "14026-900",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -21.1775,
+      "lon": -47.81028
+     }
+    },
+    {
+     "facility": "Pesquisare Saude",
+     "city": "Santo Andr\u00e9",
+     "state": "S\u00e3o Paulo",
+     "zip": "09080-110",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.66389,
+      "lon": -46.53833
+     }
+    },
+    {
+     "facility": "Funda\u00e7\u00e3o Faculdade Regional de Medicina de S\u00e3o Jos\u00e9 do Rio Preto",
+     "city": "S\u00e3o Jos\u00e9 do Rio Preto",
+     "state": "S\u00e3o Paulo",
+     "zip": "15090000",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -20.81972,
+      "lon": -49.37944
+     }
+    },
+    {
+     "facility": "IBPClin - Instituto Brasil de Pesquisa Cl\u00ednica",
+     "city": "Rio de Janeiro",
+     "zip": "22241-180",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90642,
+      "lon": -43.18223
+     }
+    },
+    {
+     "facility": "CEPIC - Centro Paulista de Investiga\u00e7\u00e3o Cl\u00ednica",
+     "city": "S\u00e3o Paulo",
+     "zip": "04266-010",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "Peking University First Hospital",
+     "city": "Beijing",
+     "state": "Beijing Municipality",
+     "zip": "100034",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Beijing Friendship Hospital",
+     "city": "Beijing",
+     "state": "Beijing Municipality",
+     "zip": "100050",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Lanzhou university second hospital",
+     "city": "Lanzhou",
+     "state": "Gansu",
+     "zip": "730030",
+     "country": "China",
+     "geoPoint": {
+      "lat": 36.05701,
+      "lon": 103.83987
+     }
+    },
+    {
+     "facility": "The First Hospital of Harbin Medical University",
+     "city": "Harbin",
+     "state": "Heilongjiang",
+     "zip": "150001",
+     "country": "China",
+     "geoPoint": {
+      "lat": 45.75,
+      "lon": 126.65
+     }
+    },
+    {
+     "facility": "Wuhan University Medical College - Hubei Zhongshan Hospital",
+     "city": "Wuhan",
+     "state": "Hubei",
+     "zip": "430000",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.58333,
+      "lon": 114.26667
+     }
+    },
+    {
+     "facility": "The Third Xiangya Hospital of Central South University",
+     "city": "Changsha",
+     "state": "Hunan",
+     "zip": "410013",
+     "country": "China",
+     "geoPoint": {
+      "lat": 28.19874,
+      "lon": 112.97087
+     }
+    },
+    {
+     "facility": "1st Hospital affiliate to Baotou medical college",
+     "city": "Baotou",
+     "state": "Inner Mongolia",
+     "zip": "014010",
+     "country": "China",
+     "geoPoint": {
+      "lat": 40.6516,
+      "lon": 109.84389
+     }
+    },
+    {
+     "facility": "Nanjing Drum Tower Hospital The Affiliated Hospital of Nanjing University Medical School",
+     "city": "Nanjing",
+     "state": "Jiangsu",
+     "zip": "210000",
+     "country": "China",
+     "geoPoint": {
+      "lat": 32.06167,
+      "lon": 118.77778
+     }
+    },
+    {
+     "facility": "The Second Affiliated Hospital of Nanjing Medical University",
+     "city": "Nanjing",
+     "state": "Jiangsu",
+     "zip": "210011",
+     "country": "China",
+     "geoPoint": {
+      "lat": 32.06167,
+      "lon": 118.77778
+     }
+    },
+    {
+     "facility": "The Second Affiliated Hospital of Nanchang University",
+     "city": "Nanchang",
+     "state": "Jiangxi",
+     "zip": "330006",
+     "country": "China",
+     "geoPoint": {
+      "lat": 28.68396,
+      "lon": 115.85306
+     }
+    },
+    {
+     "facility": "Jiangxi Pingxiang People's Hospital",
+     "city": "Pingxiang",
+     "state": "Jiangxi",
+     "zip": "337055",
+     "country": "China",
+     "geoPoint": {
+      "lat": 27.61672,
+      "lon": 113.85353
+     }
+    },
+    {
+     "facility": "Jilin Province People's Hospital",
+     "city": "Changchun",
+     "state": "Jilin",
+     "zip": "130021",
+     "country": "China",
+     "geoPoint": {
+      "lat": 43.88,
+      "lon": 125.32278
+     }
+    },
+    {
+     "facility": "China-Japan Union Hospital",
+     "city": "Changchun",
+     "state": "Jilin",
+     "zip": "130033",
+     "country": "China",
+     "geoPoint": {
+      "lat": 43.88,
+      "lon": 125.32278
+     }
+    },
+    {
+     "facility": "The first affiliated hospital of dalian medical university",
+     "city": "Dalian",
+     "state": "Liaoning",
+     "zip": "116000",
+     "country": "China",
+     "geoPoint": {
+      "lat": 38.91222,
+      "lon": 121.60222
+     }
+    },
+    {
+     "facility": "The People's Hospital of Liaoning Province",
+     "city": "Shenyang",
+     "state": "Liaoning",
+     "zip": "110000",
+     "country": "China",
+     "geoPoint": {
+      "lat": 41.79222,
+      "lon": 123.43278
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital of Xi'an Jiaotong University",
+     "city": "Xi'an",
+     "state": "Shaanxi",
+     "zip": "710061",
+     "country": "China",
+     "geoPoint": {
+      "lat": 34.25833,
+      "lon": 108.92861
+     }
+    },
+    {
+     "facility": "Jinan Central Hospital",
+     "city": "Jinan",
+     "state": "Shandong",
+     "zip": "250013",
+     "country": "China",
+     "geoPoint": {
+      "lat": 36.66833,
+      "lon": 116.99722
+     }
+    },
+    {
+     "facility": "Zhongshan Hospital,Fudan University",
+     "city": "Shanghai",
+     "state": "Shanghai Municipality",
+     "zip": "200032",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "Huashan Hospital Affiliated Fudan University",
+     "city": "Shanghai",
+     "state": "Shanghai Municipality",
+     "zip": "200040",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "West China Hospital, Sichuan University",
+     "city": "Chengdu",
+     "state": "Sichuan",
+     "zip": "610041",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.66667,
+      "lon": 104.06667
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital of Xinjiang Medical University",
+     "city": "\u00dcr\u00fcmqi",
+     "state": "Xinjiang",
+     "zip": "830054",
+     "country": "China",
+     "geoPoint": {
+      "lat": 43.80096,
+      "lon": 87.60046
+     }
+    },
+    {
+     "facility": "CIMS Hospital - Care Institute of Medical Sciences",
+     "city": "Ahmedabad",
+     "state": "Gujarat",
+     "zip": "380060",
+     "country": "India",
+     "geoPoint": {
+      "lat": 23.02579,
+      "lon": 72.58727
+     }
+    },
+    {
+     "facility": "Medanta The Medicity",
+     "city": "Gurugramam",
+     "state": "Haryana",
+     "zip": "122018",
+     "country": "India"
+    },
+    {
+     "facility": "Narayana Institute of Cardiac Sciences",
+     "city": "Bangalore",
+     "state": "Karnataka",
+     "zip": "560099",
+     "country": "India",
+     "geoPoint": {
+      "lat": 12.97194,
+      "lon": 77.59369
+     }
+    },
+    {
+     "facility": "King Edward Memorial Hospital & Seth Gordhandas Sunderdas Medical College",
+     "city": "Mumbai",
+     "state": "Maharashtra",
+     "zip": "400012",
+     "country": "India",
+     "geoPoint": {
+      "lat": 19.07283,
+      "lon": 72.88261
+     }
+    },
+    {
+     "facility": "Government Medical College And Hospital - Nagpur",
+     "city": "Nagpur",
+     "state": "Maharashtra",
+     "zip": "440009",
+     "country": "India",
+     "geoPoint": {
+      "lat": 21.14631,
+      "lon": 79.08491
+     }
+    },
+    {
+     "facility": "Central India Cardiology and Research Institute",
+     "city": "Nagpur",
+     "state": "Maharashtra",
+     "zip": "440015",
+     "country": "India",
+     "geoPoint": {
+      "lat": 21.14631,
+      "lon": 79.08491
+     }
+    },
+    {
+     "facility": "Vijan Hospital & Research Centre",
+     "city": "Nashik",
+     "state": "Maharashtra",
+     "zip": "422005",
+     "country": "India",
+     "geoPoint": {
+      "lat": 19.99727,
+      "lon": 73.79096
+     }
+    },
+    {
+     "facility": "G.B. Pant Institute of Postgraduate Medical Education & Research",
+     "city": "New Delhi",
+     "state": "National Capital Territory of Delhi",
+     "zip": "110002",
+     "country": "India",
+     "geoPoint": {
+      "lat": 28.62137,
+      "lon": 77.2148
+     }
+    },
+    {
+     "facility": "Batra Hospital and Medical Research Centre",
+     "city": "New Delhi",
+     "state": "National Capital Territory of Delhi",
+     "zip": "110062",
+     "country": "India",
+     "geoPoint": {
+      "lat": 28.62137,
+      "lon": 77.2148
+     }
+    },
+    {
+     "facility": "AIG Hospitals",
+     "city": "Hyderabad",
+     "state": "Telangana",
+     "zip": "500032",
+     "country": "India",
+     "geoPoint": {
+      "lat": 17.38405,
+      "lon": 78.45636
+     }
+    },
+    {
+     "facility": "Meir Medical Center",
+     "city": "Kfar Saba",
+     "state": "Central District",
+     "zip": "4428164",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.175,
+      "lon": 34.90694
+     }
+    },
+    {
+     "facility": "Rabin Medical Center",
+     "city": "Petah Tikva",
+     "state": "Central District",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.0888,
+      "lon": 34.88666
+     }
+    },
+    {
+     "facility": "Sheba Medical Center",
+     "city": "Ramat Gan",
+     "state": "Central District",
+     "zip": "5262100",
+     "country": "Israel"
+    },
+    {
+     "facility": "Kaplan Medical Center",
+     "city": "Rehovot",
+     "state": "Central District",
+     "zip": "7610001",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.89415,
+      "lon": 34.8095
+     }
+    },
+    {
+     "facility": "Shaare Zedek Medical Center",
+     "city": "Jerusalem",
+     "state": "Jerusalem",
+     "zip": "9013102",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Hadassah Medical Center",
+     "city": "Jerusalem",
+     "state": "Jerusalem",
+     "zip": "9112001",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Hillel Yaffe Medical Center",
+     "city": "Hadera",
+     "state": "Northern District",
+     "zip": "3810101",
+     "country": "Israel"
+    },
+    {
+     "facility": "Rambam Health Care Campus",
+     "city": "Haifa",
+     "state": "Northern District",
+     "zip": "3109601",
+     "country": "Israel"
+    },
+    {
+     "facility": "Galilee Medical Center",
+     "city": "Nahariya",
+     "state": "Northern District",
+     "zip": "2210001",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 33.00892,
+      "lon": 35.09814
+     }
+    },
+    {
+     "facility": "Barzilai Medical Center",
+     "city": "Ashkelon",
+     "state": "Southern District",
+     "zip": "7830604",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.66926,
+      "lon": 34.57149
+     }
+    },
+    {
+     "facility": "Sourasky Medical Center",
+     "city": "Tel Aviv",
+     "state": "Tell Ab\u012bb",
+     "zip": "6423906",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.08088,
+      "lon": 34.78057
+     }
+    },
+    {
+     "facility": "CIMAB SA de CV",
+     "city": "Torre\u00f3n",
+     "state": "Coahuila",
+     "zip": "27000",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 25.54389,
+      "lon": -103.41898
+     }
+    },
+    {
+     "facility": "Virgen Cardiovascular Research SC",
+     "city": "Guadalajara",
+     "state": "Jalisco",
+     "zip": "44670",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 20.67738,
+      "lon": -103.34749
+     }
+    },
+    {
+     "facility": "Cardiolink Clin Trials",
+     "city": "Monterrey",
+     "state": "Nuevo Le\u00f3n",
+     "zip": "64060",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 25.68435,
+      "lon": -100.31721
+     }
+    },
+    {
+     "facility": "Hospital Universitario \"Dr. Jose Eleuterio Gonzalez\"",
+     "city": "Monterrey",
+     "state": "Nuevo Le\u00f3n",
+     "zip": "66460",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 25.68435,
+      "lon": -100.31721
+     }
+    },
+    {
+     "facility": "Fundaci\u00f3n Cardiovascular de Aguascalientes A.C.",
+     "city": "Aguascalientes",
+     "zip": "20230",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 21.88262,
+      "lon": -102.2843
+     }
+    },
+    {
+     "facility": "Hospital Cardiologica Aguescalientes",
+     "city": "Aguascalientes",
+     "zip": "20230",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 21.88262,
+      "lon": -102.2843
+     }
+    },
+    {
+     "facility": "Centro de Estudios Cl\u00ednicos de Quer\u00e9taro (CECLIQ)",
+     "city": "Quer\u00e9taro",
+     "zip": "76000",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 15.83791,
+      "lon": -92.75854
+     }
+    },
+    {
+     "facility": "Clinical Research Center - Universidad Central del Caribe (CRC - UCC)",
+     "city": "Bayam\u00f3n",
+     "zip": "00956",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.39856,
+      "lon": -66.15572
+     }
+    },
+    {
+     "facility": "Research and Cardiovascular Corp.",
+     "city": "Ponce",
+     "zip": "00717",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.01031,
+      "lon": -66.62398
+     }
+    },
+    {
+     "facility": "Ivanovo Regional Healthcare Institution Cardiology Dispensary",
+     "city": "Ivanovo",
+     "state": "Ivanovo Oblast",
+     "zip": "153012",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 56.99988,
+      "lon": 40.97257
+     }
+    },
+    {
+     "facility": "Russian Cardiology Research and Production Complex",
+     "city": "Moscow",
+     "state": "Moscow",
+     "zip": "121552",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Russian Medical Academy of Postgraduate Education",
+     "city": "Moscow",
+     "state": "Moscow",
+     "zip": "125993",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.75204,
+      "lon": 37.61781
+     }
+    },
+    {
+     "facility": "Ryazan Regional Clinical Cardiological Dispensary",
+     "city": "Ryazan",
+     "state": "Ryazan Oblast",
+     "zip": "390026",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 54.62696,
+      "lon": 39.70415
+     }
+    },
+    {
+     "facility": "Astarta Clinic",
+     "city": "Saint Petersburg",
+     "state": "Sankt-Peterburg",
+     "zip": "199226",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Izhevsk City Clinical Hospital Number 9",
+     "city": "Izhevsk",
+     "state": "Udmurtiya Republic",
+     "zip": "426063",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 56.85225,
+      "lon": 53.19862
+     }
+    },
+    {
+     "facility": "Chung Shan Medical University Hospital",
+     "city": "Taichung",
+     "state": "Taichung",
+     "zip": "402",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 24.1469,
+      "lon": 120.6839
+     }
+    },
+    {
+     "facility": "Mackay Memorial Hospital-Hsinchu",
+     "city": "Hsinchu",
+     "zip": "300",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 24.80361,
+      "lon": 120.96861
+     }
+    },
+    {
+     "facility": "Kaohsiung Medical University Hospital",
+     "city": "Kaohsiung City",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 22.61626,
+      "lon": 120.31333
+     }
+    },
+    {
+     "facility": "National Taiwan University Hospital",
+     "city": "Taipei",
+     "zip": "10002",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Taipei Medical University Hospital",
+     "city": "Taipei",
+     "zip": "110",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Taipei Veterans General Hospital",
+     "city": "Taipei",
+     "zip": "11217",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Chang Gung Medical Foundation-Linkou Branch",
+     "city": "Taoyuan",
+     "zip": "333",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 24.99368,
+      "lon": 121.29696
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "40903131",
+     "type": "DERIVED",
+     "citation": "Packer M, Zile MR, Kramer CM, DiMaria JM, Baum SJ, Litwin SE, Murakami M, Zhou C, Ou Y, Koeneman L, Borlaug BA; SUMMIT Trial Study Group. Influence of Type 2 Diabetes on the Effects of Tirzepatide in Patients With Heart Failure and a Preserved Ejection Fraction With Obesity: A Prespecified Stratification-Based Analysis. J Am Coll Cardiol. 2025 Sep 9;86(10):696-707. doi: 10.1016/j.jacc.2025.06.058."
+    },
+    {
+     "pmid": "40701669",
+     "type": "DERIVED",
+     "citation": "Borlaug BA, Zile MR, Kramer CM, Ye W, Ou Y, Hurt K, Murakami M, Packer M; SUMMIT Trial Study Group. Impact of Body Mass Index, Central Adiposity, and Weight Loss on the Benefits of Tirzepatide in HFpEF: The SUMMIT Trial. J Am Coll Cardiol. 2025 Jul 29;86(4):242-255. doi: 10.1016/j.jacc.2025.04.059."
+    },
+    {
+     "pmid": "40162940",
+     "type": "DERIVED",
+     "citation": "Packer M, Zile MR, Kramer CM, Murakami M, Ou Y, Borlaug BA; SUMMIT Trial Study Group. Interplay of Chronic Kidney Disease and the Effects of Tirzepatide in Patients With Heart Failure, Preserved Ejection Fraction, and Obesity: The SUMMIT Trial. J Am Coll Cardiol. 2025 May 13;85(18):1721-1735. doi: 10.1016/j.jacc.2025.03.009. Epub 2025 Mar 31."
+    },
+    {
+     "pmid": "39566869",
+     "type": "DERIVED",
+     "citation": "Kramer CM, Borlaug BA, Zile MR, Ruff D, DiMaria JM, Menon V, Ou Y, Zarante AM, Hurt KC, Murakami M, Packer M; SUMMIT Trial Study Group. Tirzepatide Reduces LV Mass and Paracardiac Adipose Tissue in Obesity-Related Heart Failure: SUMMIT CMR Substudy. J Am Coll Cardiol. 2025 Feb 25;85(7):699-706. doi: 10.1016/j.jacc.2024.11.001. Epub 2024 Nov 18."
+    },
+    {
+     "pmid": "39556714",
+     "type": "DERIVED",
+     "citation": "Zile MR, Borlaug BA, Kramer CM, Baum SJ, Litwin SE, Menon V, Ou Y, Weerakkody GJ, Hurt KC, Kanu C, Murakami M, Packer M; SUMMIT Trial Study Group. Effects of Tirzepatide on the Clinical Trajectory of Patients With Heart Failure, Preserved Ejection Fraction, and Obesity. Circulation. 2025 Mar 11;151(10):656-668. doi: 10.1161/CIRCULATIONAHA.124.072679. Epub 2024 Nov 18."
+    },
+    {
+     "pmid": "39555826",
+     "type": "DERIVED",
+     "citation": "Packer M, Zile MR, Kramer CM, Baum SJ, Litwin SE, Menon V, Ge J, Weerakkody GJ, Ou Y, Bunck MC, Hurt KC, Murakami M, Borlaug BA; SUMMIT Trial Study Group. Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity. N Engl J Med. 2025 Jan 30;392(5):427-437. doi: 10.1056/NEJMoa2410027. Epub 2024 Nov 16."
+    },
+    {
+     "pmid": "39551891",
+     "type": "DERIVED",
+     "citation": "Borlaug BA, Zile MR, Kramer CM, Baum SJ, Hurt K, Litwin SE, Murakami M, Ou Y, Upadhyay N, Packer M. Effects of tirzepatide on circulatory overload and end-organ damage in heart failure with preserved ejection fraction and obesity: a secondary analysis of the SUMMIT trial. Nat Med. 2025 Feb;31(2):544-551. doi: 10.1038/s41591-024-03374-z. Epub 2024 Nov 17."
+    },
+    {
+     "pmid": "38699780",
+     "type": "DERIVED",
+     "citation": "Reese-Petersen AL, Holm Nielsen S, Bulow Sand JM, Schattenberg JM, Bugianesi E, Karsdal MA. The sclerotic component of metabolic syndrome: Fibroblast activities may be the central common denominator driving organ function loss and death. Diabetes Obes Metab. 2024 Jul;26(7):2554-2566. doi: 10.1111/dom.15615. Epub 2024 May 3."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "A Study of Tirzepatide (LY3298176) in Participants With Heart Failure With Preserved Ejection Fraction and Obesity (SUMMIT)",
+     "url": "https://trials.lillytrialguide.com/en-US/trial/4deAJHqkMfFYm9JjtgeqTl"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "Data are available 6 months after the primary publication and approval of the indication studied in the US and European (EU), whichever is later. Data will be indefinitely available for requesting.",
+   "accessCriteria": "A research proposal must be approved by an independent review panel and researchers must sign a data sharing agreement.",
+   "url": "http://vivli.org/"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Tirzepatide - MTD",
+     "description": "Participants received a starting dose of 2.5 milligrams (mg) tirzepatide administered subcutaneously (SC) once weekly (QW) and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or maximum tolerated dose (MTD) tolerated by the participant (5 mg QW or 10 mg QW)."
+    },
+    {
+     "id": "FG001",
+     "title": "Placebo",
+     "description": "Participants received placebo administered SC QW."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "364"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "367"
+        }
+       ]
+      },
+      {
+       "type": "Received At Least One Dose of Study Drug",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "364"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "367"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "332"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "331"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "32"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "36"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "19"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "15"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "All participants who received at least one dose of study drug.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Tirzepatide - MTD",
+     "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+    },
+    {
+     "id": "BG001",
+     "title": "Placebo",
+     "description": "Participants received placebo administered SC QW."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "364"
+      },
+      {
+       "groupId": "BG001",
+       "value": "367"
+      },
+      {
+       "groupId": "BG002",
+       "value": "731"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "65.50",
+           "spread": "10.53"
+          },
+          {
+           "groupId": "BG001",
+           "value": "65.00",
+           "spread": "10.87"
+          },
+          {
+           "groupId": "BG002",
+           "value": "65.20",
+           "spread": "10.70"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "200"
+          },
+          {
+           "groupId": "BG001",
+           "value": "193"
+          },
+          {
+           "groupId": "BG002",
+           "value": "393"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "164"
+          },
+          {
+           "groupId": "BG001",
+           "value": "174"
+          },
+          {
+           "groupId": "BG002",
+           "value": "338"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "195"
+          },
+          {
+           "groupId": "BG001",
+           "value": "205"
+          },
+          {
+           "groupId": "BG002",
+           "value": "400"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "164"
+          },
+          {
+           "groupId": "BG001",
+           "value": "159"
+          },
+          {
+           "groupId": "BG002",
+           "value": "323"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "24"
+          },
+          {
+           "groupId": "BG001",
+           "value": "23"
+          },
+          {
+           "groupId": "BG002",
+           "value": "47"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "58"
+          },
+          {
+           "groupId": "BG001",
+           "value": "73"
+          },
+          {
+           "groupId": "BG002",
+           "value": "131"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "22"
+          },
+          {
+           "groupId": "BG001",
+           "value": "14"
+          },
+          {
+           "groupId": "BG002",
+           "value": "36"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "256"
+          },
+          {
+           "groupId": "BG001",
+           "value": "256"
+          },
+          {
+           "groupId": "BG002",
+           "value": "512"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Region of Enrollment",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "classes": [
+      {
+       "title": "Argentina",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "101"
+          },
+          {
+           "groupId": "BG001",
+           "value": "103"
+          },
+          {
+           "groupId": "BG002",
+           "value": "204"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Brazil",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "51"
+          },
+          {
+           "groupId": "BG001",
+           "value": "54"
+          },
+          {
+           "groupId": "BG002",
+           "value": "105"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "China",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "25"
+          },
+          {
+           "groupId": "BG001",
+           "value": "30"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "India",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "9"
+          },
+          {
+           "groupId": "BG001",
+           "value": "11"
+          },
+          {
+           "groupId": "BG002",
+           "value": "20"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Israel",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "17"
+          },
+          {
+           "groupId": "BG001",
+           "value": "21"
+          },
+          {
+           "groupId": "BG002",
+           "value": "38"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Mexico",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "41"
+          },
+          {
+           "groupId": "BG001",
+           "value": "40"
+          },
+          {
+           "groupId": "BG002",
+           "value": "81"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Russia",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "13"
+          },
+          {
+           "groupId": "BG001",
+           "value": "8"
+          },
+          {
+           "groupId": "BG002",
+           "value": "21"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Taiwan",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "24"
+          },
+          {
+           "groupId": "BG001",
+           "value": "32"
+          },
+          {
+           "groupId": "BG002",
+           "value": "56"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "United States",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "83"
+          },
+          {
+           "groupId": "BG001",
+           "value": "68"
+          },
+          {
+           "groupId": "BG002",
+           "value": "151"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline in the Kansas City Cardiomyopathy Questionnaire (KCCQ) Clinical Summary Score (CSS)",
+     "description": "The KCCQ is a 23-item, participant self-administered questionnaire that assesses impacts of heart failure \"over the past 2 weeks\" on the following 7 domains:\n\n* Physical Limitation (6)\n* Symptom Stability (1)\n* Symptom Frequency (4)\n* Symptom Burden (3)\n* Self-Efficacy (2)\n* Quality of Life (3)\n* Social Limitation (4)\n\nEach of the 23 individual items are answered on Likert scales of varying lengths (5, 6, or 7-point scales).\n\nKCCQ-CSS includes the symptom and physical limitation domains of the KCCQ. Scores are obtained by averaging the associated individual items and transforming the score to a 0 to 100 range. Higher scores indicate better health status.\n\nLeast Square (LS) mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables .",
+     "populationDescription": "All participants who received at least one dose of study drug and had evaluable data for this outcome.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Score on a scale",
+     "timeFrame": "Baseline, Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "301"
+        },
+        {
+         "groupId": "OG001",
+         "value": "313"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "19.51",
+           "spread": "1.24"
+          },
+          {
+           "groupId": "OG001",
+           "value": "12.68",
+           "spread": "1.25"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Stratified Wilcoxon",
+       "statisticalComment": "Stratified Wilcoxon test used to control for stratification factors of HF decompensation within 12 months of screening,diagnosed T2DM \\& baseline BMI",
+       "paramType": "Median Difference (Net)",
+       "paramValue": "6.9",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "3.3",
+       "ciUpperLimit": "10.6",
+       "estimateComment": "The Hodges-Lehmann estimate for the median difference and 95% CIs was reported."
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "First Occurrence of the Composite Endpoint of Heart Failure (HF) Outcomes",
+     "description": "Clinical Endpoint Committe confirmed Occurrences of CV outcomes were reported here. HF outcomes consisted of cardiovascular death and HF events.\n\nThe HF events were defined as worsening clinical symptoms or signs related to HF, which are meaningful to the participant and require intensification of treatment characterized by 1 or more of the following:\n\n* hospitalization for heart failure regardless of duration or treatment received\n* use of intravenous drug, usually an intravenous diuretic, but may include intravenous vasodilators or positive inotropic drugs, or\n* augmentation or increase in oral diuretic therapy.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Number of events",
+     "timeFrame": "Baseline Up To 160 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "36"
+          },
+          {
+           "groupId": "OG001",
+           "value": "56"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Heart Failure Outcomes",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.026",
+       "statisticalMethod": "Regression, Cox",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.62",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.41",
+       "ciUpperLimit": "0.95"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Exercise Capacity as Measured by 6-Minute Walk Distance (6MWD)",
+     "description": "Participants performed an exercise capacity assessment using the 6-Minute Walk Test (6MWT) and the distance covered (6MWD) was assessed in meters. The 6MWT was performed indoors on a straight, flat, hard surface that is at least 30 meters in length. The greater distance walked meant better physical capacity.\n\nLS Mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "populationDescription": "All participants who received at least one dose of study drug and had evaluable data for this outcome,",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "meters",
+     "timeFrame": "Baseline, Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "326"
+        },
+        {
+         "groupId": "OG001",
+         "value": "314"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "26.04",
+           "spread": "3.81"
+          },
+          {
+           "groupId": "OG001",
+           "value": "10.10",
+           "spread": "3.94"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "Stratified Wilcoxon",
+       "statisticalComment": "Stratified Wilcoxon test used to control for stratification factors of HF decompensation within 12 months of screening,diagnosed T2DM \\& baseline BMI",
+       "paramType": "Median Difference (Net)",
+       "paramValue": "18.3",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "9.9",
+       "ciUpperLimit": "26.7",
+       "estimateComment": "The Hodges-Lehmann estimate for the median difference and 95% CIs was reported."
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percent Change From Baseline in Body Weight",
+     "description": "Percent change in bodyweight was reported. LS mean was determined using ANCOVA model with Baseline + HF Decompensation Within 12 Months of Screening + T2DM Status + Baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "populationDescription": "All participants who received at least one dose of study drug and had evaluable data for this outcome.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Percent change",
+     "timeFrame": "Baseline, Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "331"
+        },
+        {
+         "groupId": "OG001",
+         "value": "333"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-13.85",
+           "spread": "0.43"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.24",
+           "spread": "0.46"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-11.62",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-12.85",
+       "ciUpperLimit": "-10.38"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percent Change From Baseline in High-Sensitivity C-Reactive Protein (hsCRP)",
+     "description": "Percent change from baseline in hsCRP was reported. LS Mean was determined using ANCOVA model with log (actual measurement/baseline) = log (baseline) + HF decompensation within 12 months of screening + T2DM status + baseline BMI group (\\<35, \\>=35 kg/m2) + Treatment (Type III sum of squares) as variables.",
+     "populationDescription": "All participants who received at least one dose of study drug and had evaluable data for this outcome.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Percent change",
+     "timeFrame": "Baseline, Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "305"
+        },
+        {
+         "groupId": "OG001",
+         "value": "298"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-38.76",
+           "spread": "4.47"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-5.88",
+           "spread": "5.25"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "LS Mean Difference",
+       "paramValue": "-34.91",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-45.60",
+       "ciUpperLimit": "-22.17"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Win Percentage of the Hierarchical Composite Endpoint",
+     "description": "Hierarchical Composite Endpoint included time to all-cause death, number of HF events, time to first HF events, KCCQ-CSS, 6MWD.\n\nThe winner was determined in each pair-wise comparison in the following order:\n\n* A delayed first occurrence of all-cause death\n* If the pair cannot be differentiated based on death, winner has fewer HF events\n* If the pair cannot be differentiated by number of HF events, winner has delayed time to occurrence of first HF event\n* If the pair still cannot be differentiated, winner has a more favorable category for change from baseline in 6MWD\n* If the pair still cannot be differentiated, winner has a more favorable category for change from baseline in KCCQ-CSS\n* Otherwise the pair will be recorded as tied.\n\nReported unit is the total percent of \"wins\" for each treatment group from performing such a hierarchical comparison across stratification factors in the study.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Win percentage",
+     "timeFrame": "Baseline Up To 160 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "57.90"
+          },
+          {
+           "groupId": "OG001",
+           "value": "35.43"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Win Ratio",
+       "paramValue": "1.63",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.17",
+       "ciUpperLimit": "2.28",
+       "estimateComment": "The win ratio was reported as the measure of treatment effect based on the principle that each participant is compared with every other participant within each stratum in a pair-wise manner that proceeds in a hierarchical fashion."
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage of Participants With New York Heart Association (NYHA) Class Change",
+     "description": "Percentage of participants with NYHA class change at Week 52 was reported.",
+     "populationDescription": "All participant who received at least one dose of study drug and had evaluable data for this outcome.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Percentage of participants",
+     "timeFrame": "Week 52",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "328"
+        },
+        {
+         "groupId": "OG001",
+         "value": "327"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "33.27"
+          },
+          {
+           "groupId": "OG001",
+           "value": "20.39"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Odds Ratio (OR)",
+       "paramValue": "2.28",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "1.53",
+       "ciUpperLimit": "3.40"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Time to All-Cause Death",
+     "description": "All-cause mortality is death due to any cause. Number of participants with time to all-cause mortality are presented.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "timeFrame": "Baseline Up To 160 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "19"
+          },
+          {
+           "groupId": "OG001",
+           "value": "15"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.245",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.633",
+       "ciUpperLimit": "2.452"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Time to First Occurrence of HF Events",
+     "description": "Number of participants with time to first occurrence of HF events are reported.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "calculatePct": false,
+     "timeFrame": "Baseline Up To 160 Weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "29"
+          },
+          {
+           "groupId": "OG001",
+           "value": "52"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.539",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.342",
+       "ciUpperLimit": "0.850"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of HF Events and All-Cause Death",
+     "description": "Number of HF events and all-cause death are reported.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "Baseline Up To 160 Weeks.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "61"
+          },
+          {
+           "groupId": "OG001",
+           "value": "82"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Rate Ratio",
+       "paramValue": "0.72",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.46",
+       "ciUpperLimit": "1.14"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Recurrent HF Events",
+     "description": "Number of recurrent HF events were reported.",
+     "populationDescription": "All participants who received at least one dose of study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "Baseline Up To 160 Weeks.",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Tirzepatide - MTD",
+       "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW)."
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo",
+       "description": "Participants received placebo administered SC QW."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "364"
+        },
+        {
+         "groupId": "OG001",
+         "value": "367"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "44"
+          },
+          {
+           "groupId": "OG001",
+           "value": "68"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Rate Ratio",
+       "paramValue": "0.62",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.37",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "Baseline Up To 162 Weeks",
+   "description": "All participants who received at least one dose of study drug. Gender specific events occurring only in male or female participants have had the number of participants at risk adjusted accordingly. Based on the planned safety analysis, adverse event analysis was planned as per the treatment regimen received.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Tirzepatide - MTD",
+     "description": "Participants received a starting dose of 2.5 mg tirzepatide administered SC QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW).",
+     "deathsNumAffected": 19,
+     "deathsNumAtRisk": 364,
+     "seriousNumAffected": 96,
+     "seriousNumAtRisk": 364,
+     "otherNumAffected": 221,
+     "otherNumAtRisk": 364
+    },
+    {
+     "id": "EG001",
+     "title": "Placebo",
+     "description": "Participants received placebo administered SC QW.",
+     "deathsNumAffected": 15,
+     "deathsNumAtRisk": 367,
+     "seriousNumAffected": 94,
+     "seriousNumAtRisk": 367,
+     "otherNumAffected": 137,
+     "otherNumAtRisk": 367
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Anaemia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute coronary syndrome",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Angina pectoris",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Angina unstable",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Atrial fibrillation",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Atrial flutter",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Atrioventricular block complete",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Bradycardia",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac arrest",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 12,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 27,
+       "numAffected": 18,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure acute",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure chronic",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure congestive",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 12,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac valve disease",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardio-respiratory arrest",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiogenic shock",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Coronary artery disease",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Heart failure with preserved ejection fraction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Myocarditis",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Paroxysmal atrioventricular block",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Sinus node dysfunction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Stress cardiomyopathy",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ventricular extrasystoles",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ventricular tachycardia",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Myocardial bridging",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Vertigo",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hyperthyroidism",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain upper",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute abdomen",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ascites",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Colitis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Colitis ischaemic",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Diabetic gastroparesis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Gastrointestinal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Haematochezia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Incarcerated inguinal hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Inguinal hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Intestinal ischaemia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Intestinal obstruction",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Large intestine polyp",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Lower gastrointestinal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Melaena",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Obstructive pancreatitis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Oesophageal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pancreatitis acute",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Peptic ulcer haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pneumoperitoneum",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Rectal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Umbilical hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Upper gastrointestinal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Varices oesophageal",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Chest pain",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pacemaker syndrome",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pyrexia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Sudden cardiac death",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Sudden death",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Swelling face",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Systemic inflammatory response syndrome",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute hepatic failure",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis acute",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis chronic",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cholelithiasis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hepatitis acute",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Anaphylactic shock",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Abdominal abscess",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Abdominal sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Appendicitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Aspergillus infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cellulitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Covid-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Covid-19 pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cystitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Dengue fever",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Device related infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Diverticulitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Erysipelas",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Gastroenteritis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hepatitis b",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Osteomyelitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia viral",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Postoperative wound infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pyelonephritis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Pyelonephritis acute",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Septic encephalopathy",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Septic shock",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Soft tissue infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Tooth abscess",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Urosepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cervical vertebral fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Concussion",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Contusion",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Craniocerebral injury",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Femoral neck fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Humerus fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Postoperative respiratory failure",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Rib fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Skin laceration",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Spinal fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Subdural haemorrhage",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Toxicity to various agents",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Dehydration",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hyperglycaemic hyperosmolar nonketotic syndrome",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hyperkalaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypoglycaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hyponatraemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Foot deformity",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Intervertebral disc protrusion",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Osteoarthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute myeloid leukaemia",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Basal cell carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Biliary neoplasm",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cholangiocarcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Gastrointestinal carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Intraductal proliferative breast lesion",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Invasive breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Invasive ductal breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Lung adenocarcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Lung cancer metastatic",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Lung neoplasm malignant",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Metastases to bone",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ovarian adenoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 200
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 193
+      }
+     ]
+    },
+    {
+     "term": "Papillary renal cell carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Plasmacytoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Prostate cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 174
+      }
+     ]
+    },
+    {
+     "term": "Prostatic adenoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 164
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 174
+      }
+     ]
+    },
+    {
+     "term": "Tonsil cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Uterine leiomyoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 200
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 193
+      }
+     ]
+    },
+    {
+     "term": "Altered state of consciousness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Basal ganglia haemorrhage",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cerebrovascular accident",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Epilepsy",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Generalised tonic-clonic seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Intracranial aneurysm",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ischaemic stroke",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Presyncope",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Subarachnoid haemorrhage",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Syncope",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Thrombotic cerebral infarction",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Transient ischaemic attack",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Abortion spontaneous",
+     "organSystem": "Pregnancy, puerperium and perinatal conditions",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Prosthetic cardiac valve malfunction",
+     "organSystem": "Product Issues",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute kidney injury",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Bladder stenosis",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Calculus bladder",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Calculus urinary",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Chronic kidney disease",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypertensive nephropathy",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypertonic bladder",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Renal failure",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Renal impairment",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Ureterolithiasis",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Urinary bladder haemorrhage",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Urinary retention",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute pulmonary oedema",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute respiratory distress syndrome",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Acute respiratory failure",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Chronic obstructive pulmonary disease",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Dyspnoea",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Malignant pleural effusion",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Respiratory failure",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Tracheomalacia",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Cardiac device implantation",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Coronary angioplasty",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Percutaneous coronary intervention",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Aortic aneurysm",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Aortic stenosis",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Bleeding varicose vein",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Deep vein thrombosis",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Distributive shock",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypertension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypotension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypovolaemic shock",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Orthostatic hypotension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Peripheral arterial occlusive disease",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Peripheral ischaemia",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 367
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Cardiac failure",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 11,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 24,
+       "numAffected": 20,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain upper",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 24,
+       "numAffected": 19,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 78,
+       "numAffected": 54,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 27,
+       "numAffected": 22,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 185,
+       "numAffected": 65,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 33,
+       "numAffected": 23,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 30,
+       "numAffected": 23,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 8,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 214,
+       "numAffected": 62,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 32,
+       "numAffected": 23,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 71,
+       "numAffected": 38,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Covid-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 35,
+       "numAffected": 33,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 45,
+       "numAffected": 41,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 42,
+       "numAffected": 31,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 25,
+       "numAffected": 22,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 42,
+       "numAffected": 38,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 81,
+       "numAffected": 34,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 367
+      }
+     ]
+    },
+    {
+     "term": "Hypotension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 25,
+       "numAffected": 22,
+       "numAtRisk": 364
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 367
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "GT60",
+    "restrictiveAgreement": true
+   },
+   "pointOfContact": {
+    "title": "Chief Medical Officer",
+    "organization": "Eli Lilly and Company",
+    "email": "ClinicalTrials.gov@lilly.com",
+    "phone": "800-545-5979"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-02-14",
+     "uploadDate": "2025-06-11T09:05",
+     "filename": "Prot_000.pdf",
+     "size": 1282694
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-06-26",
+     "uploadDate": "2025-06-11T09:06",
+     "filename": "SAP_001.pdf",
+     "size": 934610
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-10",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2025-07-23",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D009765",
+     "term": "Obesity"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D050177",
+     "term": "Overweight"
+    },
+    {
+     "id": "D044343",
+     "term": "Overnutrition"
+    },
+    {
+     "id": "D009748",
+     "term": "Nutrition Disorders"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D001835",
+     "term": "Body Weight"
+    },
+    {
+     "id": "D012816",
+     "term": "Signs and Symptoms"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D000098860",
+     "term": "Tirzepatide"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D000067757",
+     "term": "Glucagon-Like Peptide-1 Receptor"
+    },
+    {
+     "id": "D000067756",
+     "term": "Glucagon-Like Peptide Receptors"
+    },
+    {
+     "id": "D043562",
+     "term": "Receptors, G-Protein-Coupled"
+    },
+    {
+     "id": "D011956",
+     "term": "Receptors, Cell Surface"
+    },
+    {
+     "id": "D008565",
+     "term": "Membrane Proteins"
+    },
+    {
+     "id": "D011506",
+     "term": "Proteins"
+    },
+    {
+     "id": "D000602",
+     "term": "Amino Acids, Peptides, and Proteins"
+    },
+    {
+     "id": "D011964",
+     "term": "Receptors, Gastrointestinal Hormone"
+    },
+    {
+     "id": "D018000",
+     "term": "Receptors, Peptide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

@@ -1,6 +1,15 @@
-data/raw/
-data/processed/
+# Python and notebook leftovers
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 .venv/
+
+# Fine-tuned intent model: 257 MB, one file above GitHub's 100 MB limit.
+# Recreate it with notebooks/05_intent_classifier.ipynb (a few minutes on a CPU).
 models/
+
+# Old code kept on the laptop only (before the class-style rewrite)
+backup_src_before_simplify/
+
+# The data IS included on purpose (data/raw, data/processed): it is the dataset deliverable,
+# and the online sources change over time.

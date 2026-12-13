@@ -1,0 +1,5147 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05514535",
+   "orgStudyIdInfo": {
+    "id": "NN9535-4801"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "U1111-1267-0312",
+     "type": "OTHER",
+     "domain": "World Health Organization (WHO)"
+    },
+    {
+     "id": "2021-004392-13",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Research Study to Look Into How Semaglutide, Together With a Lower Dose of Insulin Glargine, Compares to a Higher Dose of Insulin Glargine Alone in People With Type 2 Diabetes (SUSTAIN OPTIMIZE)",
+   "officialTitle": "Efficacy and Safety of Once-weekly Semaglutide S.C. 2.0 mg as Add-on to Dose-reduced Insulin Glargine vs Titrated Insulin Glargine in Participants With Type 2 Diabetes and Overweight"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-12",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2022-08-29",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-03-05",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-04-09",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-08-22",
+   "studyFirstSubmitQcDate": "2022-08-22",
+   "studyFirstPostDateStruct": {
+    "date": "2022-08-24",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2026-03-05",
+   "resultsFirstSubmitQcDate": "2026-04-17",
+   "resultsFirstPostDateStruct": {
+    "date": "2026-05-11",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-12-01",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-02",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study compares semaglutide, together with a lower dose of insulin glargine, to a higher dose of insulin glargine in participants with type 2 diabetes. The study looks at how well the study medicines control blood glucose levels. Participants will either get semaglutide together with a lower dose of insulin glargine or a higher dose of insulin glargine. The study will last for about 47 weeks (approximately 11 months). Participants will have 9 clinic visits, 15 phone/video calls and 1 home visit. Participants will be asked to wear a sensor that measures their blood sugar all the time in 2 periods of 10 days during the study."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Diabetes Mellitus, Type 2",
+    "Obesity"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 573,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Insuline glargine U100 (reduced) + semaglutide",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will initially receive 0.25 milligrams (mg) once-weekly semaglutide subcutaneously (s.c.) and the dose will be gradually escalated to 2 mg as an add-on to dose-reduced insulin glargine s.c. given once-daily. Insulin glargine U100 will be reduced by 10 U at the initiation of semaglutide and then again at each semaglutide dose escalation. Insulin glargine dose will be adjusted based on the mean of three pre-breakfast self-measured plasma glucose (SMPG) values (target SMPG: 4.4-7.2 millimoles per litre (mmol/L)).",
+     "interventionNames": [
+      "Drug: Semaglutide",
+      "Drug: Insuline glargine U100 (reduced)"
+     ]
+    },
+    {
+     "label": "Insuline glargine U100 (titrated)",
+     "type": "ACTIVE_COMPARATOR",
+     "description": "Participants will receive titrated insuline glargine U100 s.c. once-daily. Insulin glargine U100 dose will be adjusted based on the mean of three pre-breakfast SMPG values (target SMPG: 4.4-7.2 mmol/L).",
+     "interventionNames": [
+      "Drug: Insuline glargine U100 (titrated)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Semaglutide",
+     "description": "Participants will receive once-weekly semaglutide s.c. for 40 weeks. Semaglutide 0.25 mg will be given at week 0 and then the dose will be escalated at weeks 4, 8 and 12 to 0.5 mg, 1 mg, 2 mg respectively.",
+     "armGroupLabels": [
+      "Insuline glargine U100 (reduced) + semaglutide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Insuline glargine U100 (reduced)",
+     "description": "Participants will receive insulin glargine U100 s.c. once-daily. Insulin glargine dose will be reduced by 10 U at initiation of semaglutide and then again at each semaglutide dose escalation up to 40 weeks. The dose will be adjusted based on the mean of three pre-breakfast SMPG values (target SMPG: 4.4-7.2 mmol/L).",
+     "armGroupLabels": [
+      "Insuline glargine U100 (reduced) + semaglutide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Insuline glargine U100 (titrated)",
+     "description": "Participants will receive titrated insulin glargine U100 s.c. once-daily up to 40 weeks. The dose will be adjusted based on the mean of three pre-breakfast SMPG values (target SMPG: 4.4-7.2 mmol/L).",
+     "armGroupLabels": [
+      "Insuline glargine U100 (titrated)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change in Glycated Haemoglobin (HbA1c) [Noninferiority]",
+     "description": "Change in HbA1c (Noninferiority) from baseline (Week 0) to end of treatment (Week 40) were reported. Here noninferiority was assessed based on the clinically acceptable margin of 0.3%-point for the mean treatment difference in HbA1c.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change in Body Weight",
+     "description": "Change in body weight from baseline (Week 0) to end of treatment (Week 40) were reported. Body weight was measured in unit 'Kilogram (kg)'.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Percentage Change in Daily Insulin Dose",
+     "description": "Percentage change in daily insulin dose from baseline (Week 0) to end of treatment (Week 40) were reported. Percentage change from baseline to week 40 in insulin dose (%) was calculated as: (\\[insulin dose at week 40\\] - \\[insulin dose at baseline\\]) / \\[insulin dose at baseline\\] \u00d7 100.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Change in Glycated Haemoglobin (HbA1c ) [Superiority]",
+     "description": "Change in HbA1c (Superiority) from baseline (Week 0) to end of treatment (Week 40) were reported.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Score of Diabetes Treatment Satisfaction Questionnaire - Change Version (DTSQc)",
+     "description": "Score of Diabetes Treatment Satisfaction Questionnaire - change version (DTSQc) at end of treatment (week 40) were reported. The DTSQc provided a measure of how satisfied participants were with their current diabetes treatment compared with previous treatment. It consisted of 8 questions, which were to be answered on a Likert scale from -3 to +3 (-3 = much less satisfied now to +3 = much more satisfied now), with 0 (midpoint) representing no change. Out of 8 questions, 6 questions related to treatment satisfaction were summed to produce a total score. The DTSQc total treatment satisfaction score ranged from -18 to +18, with higher scores associated with greater treatment satisfaction.",
+     "timeFrame": "At end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Participants Achieving Insulin Dose = 0 Units/mL (U)",
+     "description": "Number of participants achieving Insulin dose = 0 U at the end of treatment (Week 40) were reported.",
+     "timeFrame": "At end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Participants Achieving Insulin Dose Reduced From Baseline by at Least 50%",
+     "description": "Number of participants achieving Insulin dose reduced from baseline by at least 50% by end pf treatment (Week 40) were reported.",
+     "timeFrame": "At end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Participants Achieving HbA1c Less Than (<) 7%",
+     "description": "Number of participants achieving HbA1c \\< 7% at the end of treatment (Week 40) were reported.",
+     "timeFrame": "At end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Severe Hypoglycaemic Episodes (Level 3)",
+     "description": "Number of severe hypoglycaemic episodes (level 3) from baseline (week 0) to end of treatment (week 40) were reported. Severe hypoglycaemia (level 3) was defined as hypoglycaemia with severe cognitive impairment requiring external assistance for recovery.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Clinically Significant Hypoglycaemic Episodes (Level 2) (<3.0 mmol/L (54 mg/dL), Confirmed by Blood Glucose (BG) Meter)",
+     "description": "Number of clinically significant hypoglycaemic episodes (level 2) (\\<3.0 mmol/L (54 mg/dL), confirmed by BG meter) from baseline (week 0) to end of treatment (week 40) were reported. Clinically significant hypoglycaemia (level 2) was defined as plasma glucose value of less than (\\<) 3.0 mmol/L (54 mg/dL) confirmed by BG meter.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Clinically Significant Hypoglycaemic Episodes (Level 2) (<3.0 mmol/L (54 mg/dL), Confirmed by BG Meter) or Severe Hypoglycaemic Episodes (Level 3)",
+     "description": "Number of clinically significant hypoglycaemic episodes (level 2) (\\<3.0 mmol/L (54 mg/dL), confirmed by BG meter) or severe hypoglycaemic episodes (level 3) from baseline (week 0) to end of treatment (week 40) were reported. Clinically significant hypoglycaemia (level 2) was defined as plasma glucose value of less than (\\<) 3.0 mmol/L (54 mg/dL) confirmed by BG meter. Severe hypoglycaemia (level 3) was defined as hypoglycaemia with severe cognitive impairment requiring external assistance for recovery.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Number of Participants Achieving HbA1c Reduced From Baseline by at Least 0.3%-Points and Insulin Dose Reduced From Baseline, No Hypoglycaemic Episodes (< 3.9 mmol/L (70 mg/dL) Confirmed by BG Meter) and No Weight Gain",
+     "description": "Number of Participants achieving HbA1c reduced from baseline by at least 0.3%-points and Insulin dose reduced from baseline, No hypoglycaemic episodes (\\< 3.9 mmol/L (70 mg/dL) confirmed by BG meter) and No weight gain at the end of treatment (Week 40) were reported.",
+     "timeFrame": "At end of treatment (week 40)"
+    },
+    {
+     "measure": "Change in Score of Diabetes Treatment Satisfaction Questionnaire - Status Version (DTSQs)",
+     "description": "Score of Diabetes Treatment Satisfaction Questionnaire - status version (DTSQs) at end of treatment (week 40) were reported. The status version measures a patient's current satisfaction with treatment using a 0-6 scale for each item; higher scores indicate greater satisfaction with the present treatment (absolute/status level). The DTSQs total treatment satisfaction score ranged from 0 to 36, with higher scores associated with greater treatment satisfaction.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    },
+    {
+     "measure": "Change in Score of Short Form 36 Version 2 (SF-36 v2)",
+     "description": "Change in SF-36 physical and mental component from baseline (week 0) to end of treatment (Week 40) were presented. SF-36 is self-administered questionnaire that measures each of following 8 health domains: physical functioning, role limitations due to physical problems (role-physical), social functioning, bodily pain, mental health, role limitations due to emotional problems (role-emotional), vitality, and general health perception. There are also 2 component scores derived from the 8 subscale scores: mental component summary and physical component summary. Physical component summary contains physical functioning, role-physical, bodily pain and general health and mental component summary contain vitality, social functioning, role-emotional and mental health. Each SF-36 domain and component summary score ranges from 0 to 100, higher scores reflect better participant health status. A positive change score indicates an improvement since baseline.",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with Type 2 Diabetes Mellitus (T2D) mellitus greater than or equal to (\\>=) 180 days before screening.\n* Glycated haemoglobin (HbA1c) of 7-10 percentage \\[(53-86 millimoles per mole (mmol/mol)\\] (both inclusive) as assessed by central laboratory on the day of screening.\n* Body mass index (BMI) greater than or equal to (\\>=) 25 kilograms per meter square (kg/m\\^2) on the day of screening.\n* Stable daily dose(s) greater than or equal to (\\>=) 90 days before screening of any of the following anti-diabetic drugs or combination regimens:\n* Any metformin formulations greater than or equal to (\\>=) 1500 milligrams (mg) or maximum tolerated or effective dose.\n* Any metformin combination formulation greater than or equal to (\\>=) 1500 mg or maximum tolerated or effective dose.\n\nThe treatment can be with or without sodium glucose cotransporter 2 (SGLT-2) inhibitors.\n\n\u2022 Treated with a once daily basal insulin (e.g. insulin glargine Unit 100 or U300, neutral protamine hagedorn (NPH) insulin, insulin detemir, insulin degludec) less than or equal to (\\<=) 40 units/day (U/day) for greater than or equal to (\\>=) 90 days before screening. Short-term bolus insulin treatment for a maximum of 14 days before screening is allowed.\n\nExclusion Criteria:\n\n* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within the past 90 days before screening or in the period between screening and randomisation. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.\n* Potentially missed diagnosis of Type 1 diabetes (T1D) or latent autoimmune diabetes in adults (LADA) verified by C-peptide less than 0.26 nanomoles per litre (nmol/L) (or 260 picomoles per liter \\[pmol/L\\] \\[0.78 nanograms per millilitre {ng/mL}\\]) or antibodies to glutamic acid decarboxylase (anti-GAD) greater than 5 units/millilitre, as measured by the central laboratory at screening.\n* Presence or history of pancreatitis (acute or chronic).\n* Renal impairment measured as estimated Glomerular Filtration Rate (eGFR) value of less than 30 millilitre per minute per 1.73 meter square at screening as defined by Kidney Disease: Improving Global Outcomes (KDIGO) 2012 classification.\n* Any episodes of diabetic ketoacidosis within 90 days before screening.\n* Known hypoglycaemic unawareness as indicated by the investigator according to Clarke's questionnaire question 8.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Clinical Transparency (dept. 2834)",
+     "affiliation": "Novo Nordisk A/S",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Shoals Primary Care",
+     "city": "Sheffield",
+     "state": "Alabama",
+     "zip": "35660",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.76509,
+      "lon": -87.69864
+     }
+    },
+    {
+     "facility": "Lenzmeier Fam Med CCT Research",
+     "city": "Glendale",
+     "state": "Arizona",
+     "zip": "85308",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.53865,
+      "lon": -112.18599
+     }
+    },
+    {
+     "facility": "Synexus Clinical Research US, Inc./Desert Clinical Research,",
+     "city": "Mesa",
+     "state": "Arizona",
+     "zip": "85213",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.42227,
+      "lon": -111.82264
+     }
+    },
+    {
+     "facility": "OneLife Direct Care Inc.",
+     "city": "Searcy",
+     "state": "Arkansas",
+     "zip": "72143",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.25064,
+      "lon": -91.73625
+     }
+    },
+    {
+     "facility": "Unity Health-Searcy Medical Center",
+     "city": "Searcy",
+     "state": "Arkansas",
+     "zip": "72143",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.25064,
+      "lon": -91.73625
+     }
+    },
+    {
+     "facility": "San Fernando Valley Hlth Inst, LLC",
+     "city": "Canoga Park",
+     "state": "California",
+     "zip": "91304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.20112,
+      "lon": -118.59814
+     }
+    },
+    {
+     "facility": "Velocity Clin Res-Chula Vista",
+     "city": "Chula Vista",
+     "state": "California",
+     "zip": "91911",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.64005,
+      "lon": -117.0842
+     }
+    },
+    {
+     "facility": "John Muir Physicians Network",
+     "city": "Concord",
+     "state": "California",
+     "zip": "94520",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.97798,
+      "lon": -122.03107
+     }
+    },
+    {
+     "facility": "Valley Research",
+     "city": "Fresno",
+     "state": "California",
+     "zip": "93720",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.74773,
+      "lon": -119.77237
+     }
+    },
+    {
+     "facility": "Ascada Research",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "Providence Medical Foundation",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "Velocity Clinical Research Huntington Park",
+     "city": "Huntington Park",
+     "state": "California",
+     "zip": "90255",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.98168,
+      "lon": -118.22507
+     }
+    },
+    {
+     "facility": "Scripps Memorial Hospital La Jolla",
+     "city": "La Jolla",
+     "state": "California",
+     "zip": "92037",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84727,
+      "lon": -117.2742
+     }
+    },
+    {
+     "facility": "Velocity Clin Res San Diego",
+     "city": "La Mesa",
+     "state": "California",
+     "zip": "91942",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.76783,
+      "lon": -117.02308
+     }
+    },
+    {
+     "facility": "First Valley Medical Group",
+     "city": "Lancaster",
+     "state": "California",
+     "zip": "93534",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.69804,
+      "lon": -118.13674
+     }
+    },
+    {
+     "facility": "Loma Linda Univ Hlth Cr Endo",
+     "city": "Loma Linda",
+     "state": "California",
+     "zip": "92354",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.04835,
+      "lon": -117.26115
+     }
+    },
+    {
+     "facility": "Torrance Clin Res Inst, Inc.",
+     "city": "Lomita",
+     "state": "California",
+     "zip": "90717",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.79224,
+      "lon": -118.31507
+     }
+    },
+    {
+     "facility": "NRC Research Institute",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90015",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Downtown LA Res Ctr. Inc.",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90017",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Velocity Clin Res Los Angeles",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90017",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Valley Clinical Trials, Inc.",
+     "city": "Northridge",
+     "state": "California",
+     "zip": "91325",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.22834,
+      "lon": -118.53675
+     }
+    },
+    {
+     "facility": "San Diego Family Care_San Diego",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "Wetlin Research Associates, Inc.",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92120",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "University Clin Investigators",
+     "city": "Tustin",
+     "state": "California",
+     "zip": "92780",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.74585,
+      "lon": -117.82617
+     }
+    },
+    {
+     "facility": "Velocity Clin Res, Denver",
+     "city": "Denver",
+     "state": "Colorado",
+     "zip": "80209",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.73915,
+      "lon": -104.9847
+     }
+    },
+    {
+     "facility": "Chase Medical Research LLC",
+     "city": "Waterbury",
+     "state": "Connecticut",
+     "zip": "06708",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.55815,
+      "lon": -73.0515
+     }
+    },
+    {
+     "facility": "Indago Research & Health Center Inc.",
+     "city": "Hialeah",
+     "state": "Florida",
+     "zip": "33012",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.8576,
+      "lon": -80.27811
+     }
+    },
+    {
+     "facility": "Encore Medical Research LLC",
+     "city": "Hollywood",
+     "state": "Florida",
+     "zip": "33024",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.0112,
+      "lon": -80.14949
+     }
+    },
+    {
+     "facility": "Northeast Res Inst. Inc.",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32204",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Jacksonville Ctr For Clin Res",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32216",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Care-Partners-Clinical-Research, LLC",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32277",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Suncoast Research Group, LLC",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33135",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "New Horizon Research Center",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33165",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Elite Research Center",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33169",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Diverse Clinical Research Miami",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33175",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Reyes Clinical Research, Inc",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33175",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "International Research Associates, LLC_Miami",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33183",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "South Broward Research LLC",
+     "city": "Miramar",
+     "state": "Florida",
+     "zip": "33027",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.98731,
+      "lon": -80.23227
+     }
+    },
+    {
+     "facility": "Suncoast Clin Res Port Richey",
+     "city": "New Port Richey",
+     "state": "Florida",
+     "zip": "34652",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.24418,
+      "lon": -82.71927
+     }
+    },
+    {
+     "facility": "Suncoast Clinical Research, Inc._New Port Richey",
+     "city": "New Port Richey",
+     "state": "Florida",
+     "zip": "34652",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.24418,
+      "lon": -82.71927
+     }
+    },
+    {
+     "facility": "Renstar Medical Research",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34470",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "Clinical Research Trials of Florida",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33607",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "CVS Store Number: 7689",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30329-4015",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "East Coast Institute for Res",
+     "city": "Canton",
+     "state": "Georgia",
+     "zip": "30114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.23676,
+      "lon": -84.49076
+     }
+    },
+    {
+     "facility": "Coastal Heritage Clinical Research",
+     "city": "Hinesville",
+     "state": "Georgia",
+     "zip": "31313",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.84688,
+      "lon": -81.59595
+     }
+    },
+    {
+     "facility": "East Coast Institute for Res",
+     "city": "Macon",
+     "state": "Georgia",
+     "zip": "31210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84069,
+      "lon": -83.6324
+     }
+    },
+    {
+     "facility": "Endocrine Research Solutions",
+     "city": "Roswell",
+     "state": "Georgia",
+     "zip": "30076",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.02316,
+      "lon": -84.36159
+     }
+    },
+    {
+     "facility": "CVS Store Number: 05520",
+     "city": "Savannah",
+     "state": "Georgia",
+     "zip": "31405-6901",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.08354,
+      "lon": -81.09983
+     }
+    },
+    {
+     "facility": "Solaris Clinical Research",
+     "city": "Meridian",
+     "state": "Idaho",
+     "zip": "83646",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.61211,
+      "lon": -116.39151
+     }
+    },
+    {
+     "facility": "Cedar-Crosse Research Center",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60607",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "WellNow Urgent Care",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60661",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Brengle Family Medicine",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46260",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "West Broadway Clinic",
+     "city": "Council Bluffs",
+     "state": "Iowa",
+     "zip": "51501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.26194,
+      "lon": -95.86083
+     }
+    },
+    {
+     "facility": "Iowa Diab & Endo Res Center",
+     "city": "West Des Moines",
+     "state": "Iowa",
+     "zip": "50265",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.57721,
+      "lon": -93.71133
+     }
+    },
+    {
+     "facility": "Iowa Diab & Endo Res Center",
+     "city": "West Des Moines",
+     "state": "Iowa",
+     "zip": "50266",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.57721,
+      "lon": -93.71133
+     }
+    },
+    {
+     "facility": "Cotton O'Neil Diab & Endo Ctr",
+     "city": "Topeka",
+     "state": "Kansas",
+     "zip": "66606",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.04833,
+      "lon": -95.67804
+     }
+    },
+    {
+     "facility": "The Research Group of Lexington LLC",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40503",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "L-MARC Research Center",
+     "city": "Louisville",
+     "state": "Kentucky",
+     "zip": "40213",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.25424,
+      "lon": -85.75941
+     }
+    },
+    {
+     "facility": "Arthritis And Diabetes Clinic, Inc.",
+     "city": "Monroe",
+     "state": "Louisiana",
+     "zip": "71203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.50931,
+      "lon": -92.1193
+     }
+    },
+    {
+     "facility": "AMR New Orleans",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70119",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "Ileana J. Tandron, MD APMC (a private medical office)",
+     "city": "Slidell",
+     "state": "Louisiana",
+     "zip": "70461",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.27519,
+      "lon": -89.78117
+     }
+    },
+    {
+     "facility": "MedStar Hlth Res Institute",
+     "city": "Hyattsville",
+     "state": "Maryland",
+     "zip": "20782",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.95594,
+      "lon": -76.94553
+     }
+    },
+    {
+     "facility": "Endo And Metab Cons",
+     "city": "Rockville",
+     "state": "Maryland",
+     "zip": "20852",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.084,
+      "lon": -77.15276
+     }
+    },
+    {
+     "facility": "Brigham & Women's Hospital",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Joslin Diabetes Center",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Northern Pines Hlth Ctr, PC",
+     "city": "Buckley",
+     "state": "Michigan",
+     "zip": "49620",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.50445,
+      "lon": -85.67701
+     }
+    },
+    {
+     "facility": "Henry Ford Health System",
+     "city": "Detroit",
+     "state": "Michigan",
+     "zip": "48202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33143,
+      "lon": -83.04575
+     }
+    },
+    {
+     "facility": "Elite Research Center",
+     "city": "Flint",
+     "state": "Michigan",
+     "zip": "48532",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.01253,
+      "lon": -83.68746
+     }
+    },
+    {
+     "facility": "Arcturus HC PLC Troy Med Res",
+     "city": "Troy",
+     "state": "Michigan",
+     "zip": "48098",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.60559,
+      "lon": -83.14993
+     }
+    },
+    {
+     "facility": "StudyMetrix Research LLC",
+     "city": "City of Saint Peters",
+     "state": "Missouri",
+     "zip": "63303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.80033,
+      "lon": -90.62651
+     }
+    },
+    {
+     "facility": "Mercury Str Med Grp, PLLC",
+     "city": "Butte",
+     "state": "Montana",
+     "zip": "59701",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 46.00382,
+      "lon": -112.53474
+     }
+    },
+    {
+     "facility": "Clinical Research Advantage, Inc./Skyline Medical Center, PC",
+     "city": "Elkhorn",
+     "state": "Nebraska",
+     "zip": "68022",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.345,
+      "lon": -96.256
+     }
+    },
+    {
+     "facility": "Methodist Physicians Clinic",
+     "city": "Fremont",
+     "state": "Nebraska",
+     "zip": "68025",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.43333,
+      "lon": -96.49808
+     }
+    },
+    {
+     "facility": "Velocity Clin Res, Norfolk",
+     "city": "Norfolk",
+     "state": "Nebraska",
+     "zip": "68701",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.02834,
+      "lon": -97.417
+     }
+    },
+    {
+     "facility": "Midwest Regional Health Services",
+     "city": "Omaha",
+     "state": "Nebraska",
+     "zip": "68144",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.25626,
+      "lon": -95.94043
+     }
+    },
+    {
+     "facility": "Univ of Nebraska Medical CTR",
+     "city": "Omaha",
+     "state": "Nebraska",
+     "zip": "68198-3020",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.25626,
+      "lon": -95.94043
+     }
+    },
+    {
+     "facility": "Palm Research Center Inc-Vegas",
+     "city": "Las Vegas",
+     "state": "Nevada",
+     "zip": "89128",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.17497,
+      "lon": -115.13722
+     }
+    },
+    {
+     "facility": "Southern New Hampshire Diabetes and Endocrinology",
+     "city": "Nashua",
+     "state": "New Hampshire",
+     "zip": "03060",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.76537,
+      "lon": -71.46757
+     }
+    },
+    {
+     "facility": "Premier Research Inc.",
+     "city": "Trenton",
+     "state": "New Jersey",
+     "zip": "08611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.21705,
+      "lon": -74.74294
+     }
+    },
+    {
+     "facility": "AMC Community Endocrinology",
+     "city": "Albany",
+     "state": "New York",
+     "zip": "12203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.65258,
+      "lon": -73.75623
+     }
+    },
+    {
+     "facility": "Dr. Alexander Perkelvald",
+     "city": "Brooklyn",
+     "state": "New York",
+     "zip": "11229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.6501,
+      "lon": -73.94958
+     }
+    },
+    {
+     "facility": "Mid Hudson Med Res-New Windsor",
+     "city": "New Windsor",
+     "state": "New York",
+     "zip": "12553",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.47676,
+      "lon": -74.02375
+     }
+    },
+    {
+     "facility": "Great Lakes Medical Research",
+     "city": "Westfield",
+     "state": "New York",
+     "zip": "14787",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.32228,
+      "lon": -79.5781
+     }
+    },
+    {
+     "facility": "University of North Carolina Medical Center",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27514",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "Physicians East Endocrinology",
+     "city": "Greenville",
+     "state": "North Carolina",
+     "zip": "27834",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61266,
+      "lon": -77.36635
+     }
+    },
+    {
+     "facility": "Carteret Medical Group",
+     "city": "Morehead City",
+     "state": "North Carolina",
+     "zip": "28557",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.72294,
+      "lon": -76.72604
+     }
+    },
+    {
+     "facility": "Centricity Rsrch MHCity Multi",
+     "city": "Morehead City",
+     "state": "North Carolina",
+     "zip": "28557",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.72294,
+      "lon": -76.72604
+     }
+    },
+    {
+     "facility": "Lillestol Research LLC",
+     "city": "Fargo",
+     "state": "North Dakota",
+     "zip": "58104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 46.87719,
+      "lon": -96.7898
+     }
+    },
+    {
+     "facility": "Velocity Clin Res Cleveland",
+     "city": "Beachwood",
+     "state": "Ohio",
+     "zip": "44122",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4645,
+      "lon": -81.50873
+     }
+    },
+    {
+     "facility": "Diab & Endo Assoc of Stark Co",
+     "city": "Canton",
+     "state": "Ohio",
+     "zip": "44718",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.79895,
+      "lon": -81.37845
+     }
+    },
+    {
+     "facility": "Velocity Clin Res_Cincinnati",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45219",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Albert J Weisbrot",
+     "city": "Mason",
+     "state": "Ohio",
+     "zip": "45040",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.36006,
+      "lon": -84.30994
+     }
+    },
+    {
+     "facility": "Advanced Med Res Maumee",
+     "city": "Maumee",
+     "state": "Ohio",
+     "zip": "43537",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.56283,
+      "lon": -83.65382
+     }
+    },
+    {
+     "facility": "University of Toledo Medical Center",
+     "city": "Toledo",
+     "state": "Ohio",
+     "zip": "43614",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66394,
+      "lon": -83.55521
+     }
+    },
+    {
+     "facility": "University of Toledo_Toledo",
+     "city": "Toledo",
+     "state": "Ohio",
+     "zip": "43614",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66394,
+      "lon": -83.55521
+     }
+    },
+    {
+     "facility": "Intend Research",
+     "city": "Norman",
+     "state": "Oklahoma",
+     "zip": "73069",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.22257,
+      "lon": -97.43948
+     }
+    },
+    {
+     "facility": "Lynn Institute of Norman",
+     "city": "Norman",
+     "state": "Oklahoma",
+     "zip": "73069",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.22257,
+      "lon": -97.43948
+     }
+    },
+    {
+     "facility": "Velocity Clinical Res Medford",
+     "city": "Medford",
+     "state": "Oregon",
+     "zip": "97504",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.32652,
+      "lon": -122.87559
+     }
+    },
+    {
+     "facility": "Heritage Valley Multispeciality Group Inc",
+     "city": "Beaver",
+     "state": "Pennsylvania",
+     "zip": "15009",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.69534,
+      "lon": -80.30478
+     }
+    },
+    {
+     "facility": "Richard M Kastelic MD Assoc",
+     "city": "Johnstown",
+     "state": "Pennsylvania",
+     "zip": "15905",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.32674,
+      "lon": -78.92197
+     }
+    },
+    {
+     "facility": "Thomas Jefferson University",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Preferred Primary Care Physicians, Inc.",
+     "city": "Uniontown",
+     "state": "Pennsylvania",
+     "zip": "15401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.90008,
+      "lon": -79.71643
+     }
+    },
+    {
+     "facility": "Carolina Health Specialists",
+     "city": "Myrtle Beach",
+     "state": "South Carolina",
+     "zip": "29572",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.68906,
+      "lon": -78.88669
+     }
+    },
+    {
+     "facility": "Palmetto Clinical Research",
+     "city": "Summerville",
+     "state": "South Carolina",
+     "zip": "29485",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.0185,
+      "lon": -80.17565
+     }
+    },
+    {
+     "facility": "Chattanooga Medical Research, LLC",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37404",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "Univ Diab & Endo Consultants",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37411",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "Jackson Clinic",
+     "city": "Jackson",
+     "state": "Tennessee",
+     "zip": "38305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61452,
+      "lon": -88.81395
+     }
+    },
+    {
+     "facility": "Holston Medical Group",
+     "city": "Kingsport",
+     "state": "Tennessee",
+     "zip": "37660",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.54843,
+      "lon": -82.56182
+     }
+    },
+    {
+     "facility": "Accellacare US Inc., d/b/a Accellacare of Knoxville",
+     "city": "Knoxville",
+     "state": "Tennessee",
+     "zip": "37938",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.96064,
+      "lon": -83.92074
+     }
+    },
+    {
+     "facility": "Clinical Neuroscience Solutions",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38119",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "Amarillo Med Spec LLP",
+     "city": "Amarillo",
+     "state": "Texas",
+     "zip": "79106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.222,
+      "lon": -101.8313
+     }
+    },
+    {
+     "facility": "Arlington Family Res. Ctr Inc",
+     "city": "Arlington",
+     "state": "Texas",
+     "zip": "76012-4637",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.73569,
+      "lon": -97.10807
+     }
+    },
+    {
+     "facility": "Central Texas Clinical Research",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78705",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Velocity Clin Res Austin",
+     "city": "Cedar Park",
+     "state": "Texas",
+     "zip": "78613",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.5052,
+      "lon": -97.82029
+     }
+    },
+    {
+     "facility": "Thyroid Endocrinology & Diabetes PA",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75208",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Velocity Clinical Res-Dallas",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Academy of Diabetes, T&E",
+     "city": "El Paso",
+     "state": "Texas",
+     "zip": "79935",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.75872,
+      "lon": -106.48693
+     }
+    },
+    {
+     "facility": "Diabetes and Thyroid Ctr of FW",
+     "city": "Fort Worth",
+     "state": "Texas",
+     "zip": "76132",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.72541,
+      "lon": -97.32085
+     }
+    },
+    {
+     "facility": "Gonzalez Family & Occupational Medicine",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77029",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "JCCT- Juno NW Houston",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77040",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Houston Institute for Clinical Research",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77074",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Protenium Clinical Research",
+     "city": "Hurst",
+     "state": "Texas",
+     "zip": "76054",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.82346,
+      "lon": -97.17057
+     }
+    },
+    {
+     "facility": "DCOL Ctr for Clin Res",
+     "city": "Longview",
+     "state": "Texas",
+     "zip": "75605",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.5007,
+      "lon": -94.74049
+     }
+    },
+    {
+     "facility": "Tekton Research",
+     "city": "McKinney",
+     "state": "Texas",
+     "zip": "75069",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.19762,
+      "lon": -96.61527
+     }
+    },
+    {
+     "facility": "Clinical Investigations Of Texas",
+     "city": "Plano",
+     "state": "Texas",
+     "zip": "75075",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.01984,
+      "lon": -96.69889
+     }
+    },
+    {
+     "facility": "San Antonio Prem Int Med",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78220",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Briggs Clinical Research, LLC",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Diabetes Glandular Diseases Clinic",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "VIP Trials",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Diabetes Glandular Diseases Clinic",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78240",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Consano Clinical Research, LLC",
+     "city": "Shavano Park",
+     "state": "Texas",
+     "zip": "78231",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.58495,
+      "lon": -98.55252
+     }
+    },
+    {
+     "facility": "Med-Olam Clinical Reseach LLC",
+     "city": "Sugar Land",
+     "state": "Texas",
+     "zip": "77479",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.61968,
+      "lon": -95.63495
+     }
+    },
+    {
+     "facility": "Hillcrest Family Health Center",
+     "city": "Waco",
+     "state": "Texas",
+     "zip": "76708",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 31.54933,
+      "lon": -97.14667
+     }
+    },
+    {
+     "facility": "Advanced Research Institute",
+     "city": "Ogden",
+     "state": "Utah",
+     "zip": "84405",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.223,
+      "lon": -111.97383
+     }
+    },
+    {
+     "facility": "South Ogden Family Medicine/ CCT Research",
+     "city": "Ogden",
+     "state": "Utah",
+     "zip": "84405",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.223,
+      "lon": -111.97383
+     }
+    },
+    {
+     "facility": "Olympus Family Medicine",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84117",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Chrysalis Clinical Research",
+     "city": "St. George",
+     "state": "Utah",
+     "zip": "84790",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.10415,
+      "lon": -113.58412
+     }
+    },
+    {
+     "facility": "Velocity Clin Res-Salt Lk City",
+     "city": "West Jordan",
+     "state": "Utah",
+     "zip": "84088",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.60967,
+      "lon": -111.9391
+     }
+    },
+    {
+     "facility": "Virginia Endo Res, LLC",
+     "city": "Chesapeake",
+     "state": "Virginia",
+     "zip": "23321",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.81904,
+      "lon": -76.27494
+     }
+    },
+    {
+     "facility": "York Clinical Research LLC",
+     "city": "Norfolk",
+     "state": "Virginia",
+     "zip": "23504",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.84681,
+      "lon": -76.28522
+     }
+    },
+    {
+     "facility": "CVS Store Number: 01396",
+     "city": "Reston",
+     "state": "Virginia",
+     "zip": "20191-4327",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.96872,
+      "lon": -77.3411
+     }
+    },
+    {
+     "facility": "CVS Store Number: 1537",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23230-3005",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "Amherst Family Practice P.C.",
+     "city": "Winchester",
+     "state": "Virginia",
+     "zip": "22601",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.18566,
+      "lon": -78.16333
+     }
+    },
+    {
+     "facility": "WVU Medicine",
+     "city": "Morgantown",
+     "state": "West Virginia",
+     "zip": "26506",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.62953,
+      "lon": -79.9559
+     }
+    },
+    {
+     "facility": "Prevea Health",
+     "city": "Green Bay",
+     "state": "Wisconsin",
+     "zip": "54303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.51916,
+      "lon": -88.01983
+     }
+    },
+    {
+     "facility": "EDUMED s.r.o.",
+     "city": "N\u00e1chod",
+     "zip": "547 01",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.4167,
+      "lon": 16.16289
+     }
+    },
+    {
+     "facility": "Diahelp s.r.o.",
+     "city": "Pardubice",
+     "zip": "530 02",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.04075,
+      "lon": 15.77659
+     }
+    },
+    {
+     "facility": "MUDr. Jitka Zemanova - diabetologie a interna, s.r.o.",
+     "city": "Plzen - Vychodni Predmesti",
+     "zip": "326 00",
+     "country": "Czechia"
+    },
+    {
+     "facility": "Diabet2 s.r.o.",
+     "city": "Prague",
+     "zip": "110 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "MUDr. Michala Pelikanova",
+     "city": "Prague",
+     "zip": "140 00",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "ResTrial s.r.o.",
+     "city": "Prague",
+     "zip": "18100",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "University Hospital of Athens ATTIKON",
+     "city": "Athens",
+     "state": "Attica",
+     "zip": "12462",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "University Hospital of Alexandroupolis",
+     "city": "Alexandroupoli",
+     "zip": "68100",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.84995,
+      "lon": 25.87644
+     }
+    },
+    {
+     "facility": "\"Laiko\" General Hospital of Athens",
+     "city": "Athens",
+     "zip": "11527",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "Alexandra General Hospital, Therapeutic Clinic",
+     "city": "Athens",
+     "zip": "11528",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "Alexandra General Hospital, Therapeutic Clinic",
+     "city": "Athens",
+     "zip": "GR-11528",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.98376,
+      "lon": 23.72784
+     }
+    },
+    {
+     "facility": "Geniko Nosokomeio Nikaias Peiraia Ag. Panteleimon Geniko Nosokomeio Dytikis Attikis I - Diabetes Department",
+     "city": "Nikaia",
+     "zip": "GR-18454",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.96667,
+      "lon": 23.65
+     }
+    },
+    {
+     "facility": "Geniko Nosokomeio Peiraia Tzaneio",
+     "city": "Piraeus",
+     "zip": "18536",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 37.94203,
+      "lon": 23.64619
+     }
+    },
+    {
+     "facility": "AHEPA General University Hospital",
+     "city": "Thessaloniki",
+     "zip": "54636",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.64072,
+      "lon": 22.93493
+     }
+    },
+    {
+     "facility": "EUROMEDICA Gen Clinic The/ki, Endocrin,Metabolism,Diabetes",
+     "city": "Thessaloniki",
+     "zip": "54645",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.64072,
+      "lon": 22.93493
+     }
+    },
+    {
+     "facility": "\"Thermi\" Private Hosital",
+     "city": "Thessaloniki",
+     "zip": "57001",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.64072,
+      "lon": 22.93493
+     }
+    },
+    {
+     "facility": "General Hospital of Thessaloniki \"G.Papanikolaou\"",
+     "city": "Thessaloniki",
+     "zip": "57010",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.64072,
+      "lon": 22.93493
+     }
+    },
+    {
+     "facility": "\"Thermi\" Private Hosital",
+     "city": "Thessaloniki",
+     "zip": "GR-57001",
+     "country": "Greece",
+     "geoPoint": {
+      "lat": 40.64072,
+      "lon": 22.93493
+     }
+    },
+    {
+     "facility": "A.O.U. Universit\u00e0 Studi della Campania \"Luigi Vanvitelli\"",
+     "city": "Naples",
+     "state": "Campania",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS - Dipartimento di scienze Mediche e Chirurgiche",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Ospedale Santa Maria Goretti - UOD Diabetologia",
+     "city": "Latina",
+     "state": "LT",
+     "zip": "04100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.46614,
+      "lon": 12.9043
+     }
+    },
+    {
+     "facility": "Azienda Unita' Sanitaria Locale Toscana Nord Ovest - Cittadella della Salute Campo di Marte",
+     "city": "Lucca",
+     "state": "LU",
+     "zip": "55100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.84369,
+      "lon": 10.50447
+     }
+    },
+    {
+     "facility": "Istituto Scientifico San Raffaele",
+     "city": "Milan",
+     "state": "MI",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Policlinico Umberto I Seconda Clinica Medica",
+     "city": "Roma",
+     "state": "RM",
+     "zip": "00161",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.99364,
+      "lon": 11.10642
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera di Perugia;Ospedale S. Maria della Misericordia",
+     "city": "Perugia",
+     "state": "Umbria",
+     "zip": "06129",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.1122,
+      "lon": 12.38878
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Papa Giovanni XXIII",
+     "city": "Bergamo",
+     "zip": "24127",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.69601,
+      "lon": 9.66721
+     }
+    },
+    {
+     "facility": "Policlinico Mater Domini Universit\u00e0 di Catanzaro",
+     "city": "Catanzaro",
+     "zip": "88100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 38.88247,
+      "lon": 16.60086
+     }
+    },
+    {
+     "facility": "ASST degli Spedali Civili di Brescia-Presidio Ospedaliero di Montichiari",
+     "city": "Montichiari",
+     "zip": "25018",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.41317,
+      "lon": 10.39799
+     }
+    },
+    {
+     "facility": "A.O.U. Universit\u00e0 Studi della Campania \"Luigi Vanvitelli\"",
+     "city": "Naples",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "ULS De Matosinhos E.P.E.- Hospital Pedro Hispano",
+     "city": "Senhora Da Hora, Matosinhos",
+     "state": "Matosinhos",
+     "zip": "4464-513",
+     "country": "Portugal"
+    },
+    {
+     "facility": "ULS De Almada-Seixal E.P.E. - Hospital Garcia de Orta",
+     "city": "Almada",
+     "zip": "2805-267",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.67902,
+      "lon": -9.1569
+     }
+    },
+    {
+     "facility": "ULS Da Regiao De Aveiro E.P.E. - Hospital Infante D. Pedro",
+     "city": "Aveiro",
+     "zip": "3814-501",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 40.64575,
+      "lon": -8.64643
+     }
+    },
+    {
+     "facility": "ULS De Braga, E.P.E. - Hospital de Braga",
+     "city": "Braga",
+     "zip": "4710-243",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.5514,
+      "lon": -8.42311
+     }
+    },
+    {
+     "facility": "ULS Do Oeste E.P.E. - Unidade Caldas da Rainha",
+     "city": "Caldas da Rainha",
+     "zip": "2500-176",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 39.40326,
+      "lon": -9.13839
+     }
+    },
+    {
+     "facility": "ULS Da Regi\u00e3o De Leiria E.P.E.- Hospital de Santo Andr\u00e9",
+     "city": "Leiria",
+     "zip": "2410-197",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 39.74362,
+      "lon": -8.80705
+     }
+    },
+    {
+     "facility": "ULS De S\u00e3o Jos\u00e9, E.P.E. - Hospital Curry Cabral",
+     "city": "Lisbon",
+     "zip": "1050-099",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "ULS De Lisboa Ocidental E.P.E. - Hospital Egas Moniz",
+     "city": "Lisbon",
+     "zip": "1349-019",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "ULS De Santo Ant\u00f3nio, E.P.E. - Hospital de Santo Ant\u00f3nio",
+     "city": "Porto",
+     "zip": "4099-001",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.1485,
+      "lon": -8.61097
+     }
+    },
+    {
+     "facility": "ULS De S\u00e3o Jo\u00e3o, E.P.E. - Hospital de S\u00e3o Jo\u00e3o",
+     "city": "Porto",
+     "zip": "4200-319",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.1485,
+      "lon": -8.61097
+     }
+    },
+    {
+     "facility": "ULS Do Alto Minho E.P.E. - Hospital de Santa Luzia",
+     "city": "Viana do Castelo",
+     "zip": "4904-858",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.69323,
+      "lon": -8.83287
+     }
+    },
+    {
+     "facility": "Caribbean Medical Research Center",
+     "city": "San Juan",
+     "zip": "00918",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.46633,
+      "lon": -66.10572
+     }
+    },
+    {
+     "facility": "Medical Practice SRL",
+     "city": "Oradea",
+     "state": "Bihor County",
+     "zip": "410001",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.0458,
+      "lon": 21.91833
+     }
+    },
+    {
+     "facility": "Grandmed SRL",
+     "city": "Oradea",
+     "state": "Bihor County",
+     "zip": "410159",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.0458,
+      "lon": 21.91833
+     }
+    },
+    {
+     "facility": "Spitalul Judetean de Urgenta Targoviste",
+     "city": "Targoviste",
+     "state": "D\u00e2mbovi\u021ba County",
+     "zip": "130083",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.92543,
+      "lon": 25.4567
+     }
+    },
+    {
+     "facility": "CMI Dr Pop Lavinia",
+     "city": "Baia Mare",
+     "state": "Maramure\u015f",
+     "zip": "430222",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.65729,
+      "lon": 23.56808
+     }
+    },
+    {
+     "facility": "Novus Medical Clinica SRL",
+     "city": "Ploie\u015fti",
+     "state": "Prahova",
+     "zip": "100018",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.95,
+      "lon": 26.01667
+     }
+    },
+    {
+     "facility": "Centrul Medical Sfantul Stefan",
+     "city": "Timi\u0219oara",
+     "state": "Timi\u0219 County",
+     "zip": "300125",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.75372,
+      "lon": 21.22571
+     }
+    },
+    {
+     "facility": "Mariodiab Clinic SRL",
+     "city": "Brasov",
+     "zip": "500101",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.64861,
+      "lon": 25.60613
+     }
+    },
+    {
+     "facility": "Centrul Medical de Diagnostic si Tratament Ambulatoriu Neomed",
+     "city": "Brasov",
+     "zip": "500283",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.64861,
+      "lon": 25.60613
+     }
+    },
+    {
+     "facility": "Clinica Grivitei 224 S.R.L.",
+     "city": "Br\u0103ila",
+     "zip": "810197",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.27152,
+      "lon": 27.97429
+     }
+    },
+    {
+     "facility": "Diabs&Nutricare Srl",
+     "city": "Bucharest",
+     "zip": "040172",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.43225,
+      "lon": 26.10626
+     }
+    },
+    {
+     "facility": "Clinic of Diabetes Constanta",
+     "city": "Constan\u021ba",
+     "zip": "900591",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.18073,
+      "lon": 28.63432
+     }
+    },
+    {
+     "facility": "Clinical Emergency Sf. Apostol Andrei Hospital",
+     "city": "Galati",
+     "zip": "800578",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.43687,
+      "lon": 28.05028
+     }
+    },
+    {
+     "facility": "SC Consultmed SRL",
+     "city": "Ia\u0219i",
+     "zip": "700547",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.16667,
+      "lon": 27.6
+     }
+    },
+    {
+     "facility": "S.C. Dianutrilife Medica S.R.L.",
+     "city": "Ploie\u015fti",
+     "zip": "100561",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.95,
+      "lon": 26.01667
+     }
+    },
+    {
+     "facility": "Clinica Korall S.R.L. Satu Mare",
+     "city": "Satu Mare",
+     "zip": "440055",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.79926,
+      "lon": 22.86255
+     }
+    },
+    {
+     "facility": "Dentosim Queen Srl",
+     "city": "T\u00e2rgu Mure\u015f",
+     "zip": "540098",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 46.54245,
+      "lon": 24.55747
+     }
+    },
+    {
+     "facility": "Volosevich First City Clinical Hospital",
+     "city": "Arkhangelsk",
+     "zip": "163001",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 64.5461,
+      "lon": 40.55183
+     }
+    },
+    {
+     "facility": "SPb SBHI \"Snegirev Maternity Hospital No. 6\"",
+     "city": "Saint Petersburg",
+     "zip": "191014",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Medinet LLC",
+     "city": "Saint Petersburg",
+     "zip": "194356",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "SPb SBHI City polyclinic #117",
+     "city": "Saint Petersburg",
+     "zip": "194358",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Medical Research Institute LLC",
+     "city": "Saint Petersburg",
+     "zip": "196084",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Solovyev Clinical Emergency Hospital",
+     "city": "Yaroslavl",
+     "zip": "150003",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 57.62987,
+      "lon": 39.87368
+     }
+    },
+    {
+     "facility": "Solovyov Clinical Emergency Hospital",
+     "city": "Yaroslavl",
+     "zip": "150003",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 57.62987,
+      "lon": 39.87368
+     }
+    },
+    {
+     "facility": "DIA - CLARUS s.r.o.",
+     "city": "Bojnice",
+     "zip": "97201",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.78511,
+      "lon": 18.5864
+     }
+    },
+    {
+     "facility": "MediTask, s.r.o",
+     "city": "Bratislava",
+     "zip": "83103",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.14816,
+      "lon": 17.10674
+     }
+    },
+    {
+     "facility": "MEDISPEKTRUM s.r.o.",
+     "city": "Bratislava",
+     "zip": "851 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.14816,
+      "lon": 17.10674
+     }
+    },
+    {
+     "facility": "DIA-MAX s.r.o.",
+     "city": "Levice",
+     "zip": "93401",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.21563,
+      "lon": 18.60705
+     }
+    },
+    {
+     "facility": "IN-DIA s.r.o.",
+     "city": "Lu\u010denec",
+     "zip": "984 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.33249,
+      "lon": 19.66708
+     }
+    },
+    {
+     "facility": "DIA - SANTMART, s.r.o., Ambulancia diabetologie a poruch latkovej premeny a vyzivy",
+     "city": "Martin",
+     "zip": "036 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 49.06651,
+      "lon": 18.92399
+     }
+    },
+    {
+     "facility": "FUNKYSTUFF s.r.o",
+     "city": "Nov\u00e9 Z\u00e1mky",
+     "zip": "940 59",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 47.98544,
+      "lon": 18.16195
+     }
+    },
+    {
+     "facility": "Diakom, spol. s r.o.",
+     "city": "Poprad",
+     "zip": "05801",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 49.06144,
+      "lon": 20.29798
+     }
+    },
+    {
+     "facility": "DIALIPID, s.r.o.",
+     "city": "Pre\u0161ov",
+     "zip": "080 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.99923,
+      "lon": 21.2355
+     }
+    },
+    {
+     "facility": "Tatratrial s.r.o.",
+     "city": "Ro\u017e\u0148ava",
+     "zip": "04801",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.66009,
+      "lon": 20.53758
+     }
+    },
+    {
+     "facility": "Amb. Diabetologie a prouch latkovej premeny a vyzivy ENDIANT s.r.o.",
+     "city": "Sere\u010f",
+     "zip": "926 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.29117,
+      "lon": 17.73331
+     }
+    },
+    {
+     "facility": "BENROD s.r.o.",
+     "city": "\u0160t\u00farovo",
+     "zip": "943 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 47.79495,
+      "lon": 18.7175
+     }
+    },
+    {
+     "facility": "MUDr. Korecova, metabolicke centrum s.r.o.",
+     "city": "Tren\u010d\u00edn",
+     "zip": "911 01",
+     "country": "Slovakia",
+     "geoPoint": {
+      "lat": 48.89452,
+      "lon": 18.04436
+     }
+    },
+    {
+     "facility": "Diabetes Care Centre & CDE Centre",
+     "city": "Benoni",
+     "state": "Gauteng",
+     "zip": "1501",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.18848,
+      "lon": 28.32078
+     }
+    },
+    {
+     "facility": "East Rand Physicians Clinical Research Division (Pty) Ltd",
+     "city": "Benoni",
+     "state": "Gauteng",
+     "zip": "1501",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.18848,
+      "lon": 28.32078
+     }
+    },
+    {
+     "facility": "East Rand Physicians",
+     "city": "Johannesburg",
+     "state": "Gauteng",
+     "zip": "1501",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.20227,
+      "lon": 28.04363
+     }
+    },
+    {
+     "facility": "Centre for Diabetes",
+     "city": "Johannesburg",
+     "state": "Gauteng",
+     "zip": "2198",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.20227,
+      "lon": 28.04363
+     }
+    },
+    {
+     "facility": "Dr J Reddy",
+     "city": "Durban",
+     "state": "KwaZulu-Natal",
+     "zip": "4450",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -29.8579,
+      "lon": 31.0292
+     }
+    },
+    {
+     "facility": "Dr Pillay's Rooms",
+     "city": "Durban",
+     "state": "KwaZulu-Natal",
+     "zip": "4450",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -29.8579,
+      "lon": 31.0292
+     }
+    },
+    {
+     "facility": "Dr T Padayachee",
+     "city": "eMkhomazi",
+     "state": "KwaZulu-Natal",
+     "zip": "4170",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -30.20672,
+      "lon": 30.79641
+     }
+    },
+    {
+     "facility": "Centro Perif\u00e9rico de Especialidades Bola Azul",
+     "city": "Almer\u00eda",
+     "zip": "04009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.83814,
+      "lon": -2.45974
+     }
+    },
+    {
+     "facility": "ABS La Roca CAP Vicen\u00e7_Endocrino",
+     "city": "La Roca Del Vall\u00e9s",
+     "zip": "08430",
+     "country": "Spain"
+    },
+    {
+     "facility": "ABS La Roca del Vall\u00e9s",
+     "city": "La Roca Del Vall\u00e9s",
+     "zip": "08430",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Infanta Leonor",
+     "city": "Madrid",
+     "zip": "28031",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Son Espases",
+     "city": "Palma de Mallorca",
+     "zip": "07120",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.56939,
+      "lon": 2.65024
+     }
+    },
+    {
+     "facility": "H. Infanta Luisa_Endocrino y Obesidad",
+     "city": "Seville",
+     "zip": "41010",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Kharkiv Regional Clinical Hospital - Endocrinology department",
+     "city": "Kharkiv",
+     "zip": "61058",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.98177,
+      "lon": 36.25475
+     }
+    },
+    {
+     "facility": "Khmelnytskyi Regional Hospital - Endocrinology department",
+     "city": "Khmelnytskyi",
+     "zip": "29000",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.41835,
+      "lon": 26.97936
+     }
+    },
+    {
+     "facility": "Ternopil Central District Hospital - Outpatient department",
+     "city": "Ternopil",
+     "zip": "46001",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 49.55404,
+      "lon": 25.59067
+     }
+    },
+    {
+     "facility": "Medical centre\"Elitmedservis\"LLC",
+     "city": "Zaporizhzhya",
+     "zip": "69037",
+     "country": "Ukraine",
+     "geoPoint": {
+      "lat": 47.85167,
+      "lon": 35.11714
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "According to the Novo Nordisk disclosure commitment on novonordisk-trials.com",
+   "url": "http://novonordisk-trials.com"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "A total of 573 participants were randomised in a 1:1 manner to receive either once weekly (OW) semaglutide subcutaneous (s.c.) 2.0 mg and insulin glargine U100 (100 units/mL).",
+   "recruitmentDetails": "The study was conducted at 140 sites that recruited participants in 9 countries.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+     "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+    },
+    {
+     "id": "FG001",
+     "title": "Insuline Glargine U100 (Titrated)",
+     "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "288"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "285"
+        }
+       ]
+      },
+      {
+       "type": "Safety Analysis Set (SAS)",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "288"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "284"
+        }
+       ]
+      },
+      {
+       "type": "Full Analysis Set (FAS)",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "288"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "285"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "283"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "275"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "10"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+     "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "Insuline Glargine U100 (Titrated)",
+     "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "288"
+      },
+      {
+       "groupId": "BG001",
+       "value": "285"
+      },
+      {
+       "groupId": "BG002",
+       "value": "573"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "Years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "61.7",
+           "spread": "9.7"
+          },
+          {
+           "groupId": "BG001",
+           "value": "60.5",
+           "spread": "10.3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "61.1",
+           "spread": "10.0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "124"
+          },
+          {
+           "groupId": "BG001",
+           "value": "129"
+          },
+          {
+           "groupId": "BG002",
+           "value": "253"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "164"
+          },
+          {
+           "groupId": "BG001",
+           "value": "156"
+          },
+          {
+           "groupId": "BG002",
+           "value": "320"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "27"
+          },
+          {
+           "groupId": "BG001",
+           "value": "31"
+          },
+          {
+           "groupId": "BG002",
+           "value": "58"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "261"
+          },
+          {
+           "groupId": "BG001",
+           "value": "254"
+          },
+          {
+           "groupId": "BG002",
+           "value": "515"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "33"
+          },
+          {
+           "groupId": "BG001",
+           "value": "22"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "10"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "243"
+          },
+          {
+           "groupId": "BG001",
+           "value": "253"
+          },
+          {
+           "groupId": "BG002",
+           "value": "496"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change in Glycated Haemoglobin (HbA1c) [Noninferiority]",
+     "description": "Change in HbA1c (Noninferiority) from baseline (Week 0) to end of treatment (Week 40) were reported. Here noninferiority was assessed based on the clinically acceptable margin of 0.3%-point for the mean treatment difference in HbA1c.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage point of HbA1c",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "276"
+        },
+        {
+         "groupId": "OG001",
+         "value": "272"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.37",
+           "spread": "0.84"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.65",
+           "spread": "0.92"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Body Weight",
+     "description": "Change in body weight from baseline (Week 0) to end of treatment (Week 40) were reported. Body weight was measured in unit 'Kilogram (kg)'.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Kilograms",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "282"
+        },
+        {
+         "groupId": "OG001",
+         "value": "275"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7.97",
+           "spread": "5.62"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.39",
+           "spread": "4.08"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Percentage Change in Daily Insulin Dose",
+     "description": "Percentage change in daily insulin dose from baseline (Week 0) to end of treatment (Week 40) were reported. Percentage change from baseline to week 40 in insulin dose (%) was calculated as: (\\[insulin dose at week 40\\] - \\[insulin dose at baseline\\]) / \\[insulin dose at baseline\\] \u00d7 100.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage change of daily insulin dose",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "182"
+        },
+        {
+         "groupId": "OG001",
+         "value": "266"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-15.11",
+           "spread": "87.25"
+          },
+          {
+           "groupId": "OG001",
+           "value": "103.42",
+           "spread": "142.38"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Glycated Haemoglobin (HbA1c ) [Superiority]",
+     "description": "Change in HbA1c (Superiority) from baseline (Week 0) to end of treatment (Week 40) were reported.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage-point of HbA1c",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "276"
+        },
+        {
+         "groupId": "OG001",
+         "value": "272"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.37",
+           "spread": "0.84"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.65",
+           "spread": "0.92"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Score of Diabetes Treatment Satisfaction Questionnaire - Change Version (DTSQc)",
+     "description": "Score of Diabetes Treatment Satisfaction Questionnaire - change version (DTSQc) at end of treatment (week 40) were reported. The DTSQc provided a measure of how satisfied participants were with their current diabetes treatment compared with previous treatment. It consisted of 8 questions, which were to be answered on a Likert scale from -3 to +3 (-3 = much less satisfied now to +3 = much more satisfied now), with 0 (midpoint) representing no change. Out of 8 questions, 6 questions related to treatment satisfaction were summed to produce a total score. The DTSQc total treatment satisfaction score ranged from -18 to +18, with higher scores associated with greater treatment satisfaction.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Score on a scale",
+     "timeFrame": "At end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "270"
+        },
+        {
+         "groupId": "OG001",
+         "value": "262"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "14.69",
+           "spread": "4.65"
+          },
+          {
+           "groupId": "OG001",
+           "value": "12.11",
+           "spread": "6.84"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Achieving Insulin Dose = 0 Units/mL (U)",
+     "description": "Number of participants achieving Insulin dose = 0 U at the end of treatment (Week 40) were reported.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "288"
+        },
+        {
+         "groupId": "OG001",
+         "value": "284"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "37"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Achieving Insulin Dose Reduced From Baseline by at Least 50%",
+     "description": "Number of participants achieving Insulin dose reduced from baseline by at least 50% by end pf treatment (Week 40) were reported.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "288"
+        },
+        {
+         "groupId": "OG001",
+         "value": "284"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "103"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Achieving HbA1c Less Than (<) 7%",
+     "description": "Number of participants achieving HbA1c \\< 7% at the end of treatment (Week 40) were reported.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "285"
+        },
+        {
+         "groupId": "OG001",
+         "value": "281"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "224"
+          },
+          {
+           "groupId": "OG001",
+           "value": "111"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Severe Hypoglycaemic Episodes (Level 3)",
+     "description": "Number of severe hypoglycaemic episodes (level 3) from baseline (week 0) to end of treatment (week 40) were reported. Severe hypoglycaemia (level 3) was defined as hypoglycaemia with severe cognitive impairment requiring external assistance for recovery.",
+     "populationDescription": "SAS included all participants who were exposed to study intervention and analyzed according to the intervention they actually received. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Episodes",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "285"
+        },
+        {
+         "groupId": "OG001",
+         "value": "281"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "14"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Clinically Significant Hypoglycaemic Episodes (Level 2) (<3.0 mmol/L (54 mg/dL), Confirmed by Blood Glucose (BG) Meter)",
+     "description": "Number of clinically significant hypoglycaemic episodes (level 2) (\\<3.0 mmol/L (54 mg/dL), confirmed by BG meter) from baseline (week 0) to end of treatment (week 40) were reported. Clinically significant hypoglycaemia (level 2) was defined as plasma glucose value of less than (\\<) 3.0 mmol/L (54 mg/dL) confirmed by BG meter.",
+     "populationDescription": "SAS included all participants who were exposed to study intervention and analyzed according to the intervention they actually received. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Episodes",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "285"
+        },
+        {
+         "groupId": "OG001",
+         "value": "281"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Clinically Significant Hypoglycaemic Episodes (Level 2) (<3.0 mmol/L (54 mg/dL), Confirmed by BG Meter) or Severe Hypoglycaemic Episodes (Level 3)",
+     "description": "Number of clinically significant hypoglycaemic episodes (level 2) (\\<3.0 mmol/L (54 mg/dL), confirmed by BG meter) or severe hypoglycaemic episodes (level 3) from baseline (week 0) to end of treatment (week 40) were reported. Clinically significant hypoglycaemia (level 2) was defined as plasma glucose value of less than (\\<) 3.0 mmol/L (54 mg/dL) confirmed by BG meter. Severe hypoglycaemia (level 3) was defined as hypoglycaemia with severe cognitive impairment requiring external assistance for recovery.",
+     "populationDescription": "SAS included all participants who were exposed to study intervention and analyzed according to the intervention they actually received. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Episodes",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "285"
+        },
+        {
+         "groupId": "OG001",
+         "value": "281"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "22"
+          },
+          {
+           "groupId": "OG001",
+           "value": "46"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Achieving HbA1c Reduced From Baseline by at Least 0.3%-Points and Insulin Dose Reduced From Baseline, No Hypoglycaemic Episodes (< 3.9 mmol/L (70 mg/dL) Confirmed by BG Meter) and No Weight Gain",
+     "description": "Number of Participants achieving HbA1c reduced from baseline by at least 0.3%-points and Insulin dose reduced from baseline, No hypoglycaemic episodes (\\< 3.9 mmol/L (70 mg/dL) confirmed by BG meter) and No weight gain at the end of treatment (Week 40) were reported.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "At end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "285"
+        },
+        {
+         "groupId": "OG001",
+         "value": "281"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "138"
+          },
+          {
+           "groupId": "OG001",
+           "value": "6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Score of Diabetes Treatment Satisfaction Questionnaire - Status Version (DTSQs)",
+     "description": "Score of Diabetes Treatment Satisfaction Questionnaire - status version (DTSQs) at end of treatment (week 40) were reported. The status version measures a patient's current satisfaction with treatment using a 0-6 scale for each item; higher scores indicate greater satisfaction with the present treatment (absolute/status level). The DTSQs total treatment satisfaction score ranged from 0 to 36, with higher scores associated with greater treatment satisfaction.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Score on scale",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "265"
+        },
+        {
+         "groupId": "OG001",
+         "value": "262"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.56",
+           "spread": "7.04"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.17",
+           "spread": "7.04"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Score of Short Form 36 Version 2 (SF-36 v2)",
+     "description": "Change in SF-36 physical and mental component from baseline (week 0) to end of treatment (Week 40) were presented. SF-36 is self-administered questionnaire that measures each of following 8 health domains: physical functioning, role limitations due to physical problems (role-physical), social functioning, bodily pain, mental health, role limitations due to emotional problems (role-emotional), vitality, and general health perception. There are also 2 component scores derived from the 8 subscale scores: mental component summary and physical component summary. Physical component summary contains physical functioning, role-physical, bodily pain and general health and mental component summary contain vitality, social functioning, role-emotional and mental health. Each SF-36 domain and component summary score ranges from 0 to 100, higher scores reflect better participant health status. A positive change score indicates an improvement since baseline.",
+     "populationDescription": "FAS included all randomized participants and were analysed according to the planned intervention. Here, Overall number of participants analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Score on a scale",
+     "timeFrame": "From baseline (week 0) to end of treatment (week 40)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Insuline Glargine U100 (Reduced) + Semaglutide",
+       "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "Insuline Glargine U100 (Titrated)",
+       "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "288"
+        },
+        {
+         "groupId": "OG001",
+         "value": "285"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Physical Component Score",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "261"
+          },
+          {
+           "groupId": "OG001",
+           "value": "255"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.18",
+           "spread": "7.47"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.12",
+           "spread": "6.67"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Mental Component Score",
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "OG000",
+           "value": "261"
+          },
+          {
+           "groupId": "OG001",
+           "value": "255"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.63",
+           "spread": "9.02"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.93",
+           "spread": "7.39"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From baseline (week 0) to the end of study (week 45)",
+   "description": "AE is any medical occurrence (sign, symptom or disease) in a participant that is temporally associated with the use of an investigational medicinal product(IMP), whether or not related to the IMP. All AEs presented are treatment-emergent adverse events(TEAEs),that occur from the time of first dose of the trial intervention until the end of study. The SAS included all participants who were exposed to the study intervention and were analysed according to the intervention they received.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "INSULIN GLARGINE (REDUCED) + SEMAGLUTIDE",
+     "description": "Participants initially received semaglutide 0.25 mg s.c. OW and were dose-escalated over 12 weeks with increases at Weeks 4, 8, and 12 to reach a maintenance dose of 2.0 mg, as add-on to dose-reduced insulin glargine U100 administered subcutaneously once daily for 40 weeks.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 288,
+     "seriousNumAffected": 17,
+     "seriousNumAtRisk": 288,
+     "otherNumAffected": 92,
+     "otherNumAtRisk": 288
+    },
+    {
+     "id": "EG001",
+     "title": "INSULIN GLARGINE (TITRATED)",
+     "description": "Participants received titrated insulin glargine U100 administered s.c. once daily for 40 weeks.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 284,
+     "seriousNumAffected": 15,
+     "seriousNumAtRisk": 284,
+     "otherNumAffected": 13,
+     "otherNumAtRisk": 284
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Acute myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Anaemia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Aortic dissection",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Appendicitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Asthenia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Atrial fibrillation",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Chest pain",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Cholangitis acute",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Confusional state",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Coronary artery stenosis",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Dehydration",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Dyspnoea",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Gallbladder disorder",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Humerus fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Hydrocele",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Hyperglycaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Hypoglycaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Hypoxia",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Incarcerated hernia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Meningitis viral",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Nephrolithiasis",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Pancreatic carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Pancreatitis acute",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Pericarditis",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Peripheral swelling",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Phimosis",
+     "organSystem": "Congenital, familial and genetic disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Pilonidal disease",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Septic shock",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Spondylolisthesis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Stress cardiomyopathy",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Subdiaphragmatic abscess",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Systemic lupus erythematosus",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Thrombocytopenia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Thyroid cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Transient ischaemic attack",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Umbilical hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 23,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 31,
+       "numAffected": 21,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 55,
+       "numAffected": 39,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 14,
+       "numAffected": 12,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 97,
+       "numAffected": 53,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 284
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 48,
+       "numAffected": 28,
+       "numAtRisk": 288
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 284
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "At the end of the trial, one or more scientific publications may be prepared collaboratively by the investigator(s) and Novo Nordisk. Novo Nordisk reserves the right to postpone publication and/or communication for up to 60 days to protect intellectual property"
+   },
+   "pointOfContact": {
+    "title": "Clinical Reporting Office (2834)",
+    "organization": "Novo Nordisk A/S",
+    "email": "clinicaltrials@novonordisk.com",
+    "phone": "(+1) 866-867-7178"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-11-12",
+     "uploadDate": "2026-03-05T04:57",
+     "filename": "Prot_000.pdf",
+     "size": 1340234
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2025-03-12",
+     "uploadDate": "2026-03-05T04:57",
+     "filename": "SAP_001.pdf",
+     "size": 559544
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-10",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2026-03-27",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D003924",
+     "term": "Diabetes Mellitus, Type 2"
+    },
+    {
+     "id": "D009765",
+     "term": "Obesity"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D003920",
+     "term": "Diabetes Mellitus"
+    },
+    {
+     "id": "D044882",
+     "term": "Glucose Metabolism Disorders"
+    },
+    {
+     "id": "D008659",
+     "term": "Metabolic Diseases"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D004700",
+     "term": "Endocrine System Diseases"
+    },
+    {
+     "id": "D050177",
+     "term": "Overweight"
+    },
+    {
+     "id": "D044343",
+     "term": "Overnutrition"
+    },
+    {
+     "id": "D009748",
+     "term": "Nutrition Disorders"
+    },
+    {
+     "id": "D001835",
+     "term": "Body Weight"
+    },
+    {
+     "id": "D012816",
+     "term": "Signs and Symptoms"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000591245",
+     "term": "semaglutide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}
