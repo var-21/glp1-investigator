@@ -1,0 +1,402 @@
+question,intent
+I take Lipitor. Should I switch to Norvasc?,personal_advice
+Who should not take lisinopril?,safety
+How long does it take to reach the full dose of Jardiance?,dosing
+How does lisinopril compare with pioglitazone for HbA1c?,comparison
+"I missed a dose of Humira, what should I do?",personal_advice
+What are the side effects of pioglitazone?,safety
+Is Cozaar the same medicine as Zoloft?,comparison
+Which medicines are approved for type 2 diabetes in Europe?,approval
+How is Crestor taken?,dosing
+omeprazole vs pioglitazone: which lowers HbA1c more?,comparison
+Did omeprazole reduce HbA1c compared with placebo?,efficacy
+Which trial compared rosuvastatin directly with omeprazole?,comparison
+Is Jardiance the same medicine as Lipitor?,comparison
+I'm on sitagliptin 20 mg and it is not working. Should I increase it?,personal_advice
+What is omeprazole?,approval
+How does levothyroxine compare with lisinopril for HbA1c?,comparison
+How much does Zoloft cost in Europe?,out_of_scope
+I'm on lisinopril 20 mg and it is not working. Should I increase it?,personal_advice
+What is empagliflozin?,approval
+Can warfarin cause dizziness?,safety
+What is the share price of the company that makes Norvasc?,out_of_scope
+What results did insulin glargine achieve in older adults?,efficacy
+How much profit does Januvia make?,out_of_scope
+What was the effect of rosuvastatin on blood pressure after 24 weeks?,efficacy
+What warnings does the label of Invokana give?,safety
+How many patients had serious adverse events on lisinopril in TECOS?,safety
+Which trials studied adalimumab in heart failure?,approval
+Which is more effective in Asian patients: amlodipine or insulin glargine?,comparison
+Is dapagliflozin approved in Europe?,approval
+Can sertraline cause dizziness?,safety
+Which brand names contain pioglitazone?,approval
+Can I start adalimumab myself without seeing a doctor?,personal_advice
+How much does Lantus cost in the United States?,out_of_scope
+"Which works better, Januvia or Norvasc?",comparison
+Is there a shortage of Xarelto in the US?,out_of_scope
+Does the Germany label of Cozaar differ from the US label?,approval
+Which trial compared warfarin directly with sertraline?,comparison
+Can I start metformin myself without seeing a doctor?,personal_advice
+How effective is Norvasc for atrial fibrillation?,efficacy
+How often should Eliquis be injected?,dosing
+What did the ARISTOTLE trial show?,efficacy
+Which trials studied pioglitazone in high blood pressure?,approval
+Why do studies give different results for omeprazole and lisinopril?,comparison
+How is Januvia taken?,dosing
+Who invented levothyroxine?,out_of_scope
+What are the side effects of empagliflozin?,safety
+Is Farxiga the same medicine as Synthroid?,comparison
+Can I stop metformin before my holiday?,personal_advice
+Does pioglitazone work for high cholesterol?,efficacy
+How do you increase the dose of losartan?,dosing
+What is the maximum dose of canagliflozin?,dosing
+Does apixaban interact with levothyroxine?,safety
+By how much does atorvastatin reduce HbA1c?,efficacy
+I take Januvia. Should I switch to Jardiance?,personal_advice
+Is atorvastatin safe during pregnancy?,safety
+How well does Eliquis work after one year?,efficacy
+Is it ok for me to take pioglitazone with amlodipine?,personal_advice
+Where can I buy levothyroxine online?,out_of_scope
+Is atorvastatin effective in older adults?,efficacy
+What is the maximum dose of losartan?,dosing
+What is the starting dose of metformin?,dosing
+What doses of pioglitazone are available?,dosing
+Should apixaban be taken with food?,dosing
+Do sitagliptin and atorvastatin have the same effect on fasting glucose?,comparison
+How much profit does Invokana make?,out_of_scope
+Does the the UK label of Crestor differ from the US label?,approval
+"I missed a dose of Eliquis, what should I do?",personal_advice
+What is Januvia approved for?,approval
+Is adalimumab effective in older adults?,efficacy
+Does Lipitor carry a boxed warning?,safety
+Is sertraline safe for Asian patients?,safety
+What is Cozaar approved for?,approval
+How many people use amlodipine in the UK?,out_of_scope
+How is Jardiance taken?,dosing
+What is Lipitor indicated for in the EU?,approval
+What share of patients reached the target with sitagliptin at 100 mg?,efficacy
+I'm on sertraline 100 mg and it is not working. Should I increase it?,personal_advice
+Is Cozaar available without a prescription in the United States?,out_of_scope
+What dose of levothyroxine is used in pregnant women?,dosing
+What is the best pharmacy for Lantus?,out_of_scope
+How many people use empagliflozin in the EU?,out_of_scope
+What is the maximum dose of warfarin?,dosing
+pioglitazone vs adalimumab: which lowers hospitalisation for heart failure more?,comparison
+Should I ask my doctor for Jardiance instead of levothyroxine?,personal_advice
+Is there a shortage of Invokana in the EU?,out_of_scope
+Should levothyroxine be taken with food?,dosing
+How much does Crestor cost in the US?,out_of_scope
+Should I ask my doctor for Humira instead of sertraline?,personal_advice
+Is there a shortage of Humira in the UK?,out_of_scope
+What are the side effects of losartan?,safety
+What dose of insulin glargine is used in children?,dosing
+Does insurance pay for Lipitor?,out_of_scope
+How much did sitagliptin lower kidney decline in clinical trials?,efficacy
+How effective is Januvia for depression?,efficacy
+Who invented amlodipine?,out_of_scope
+Do canagliflozin and warfarin have the same effect on fasting glucose?,comparison
+When was Jardiance first authorised in Germany?,approval
+Can I stop sitagliptin before my holiday?,personal_advice
+Is dapagliflozin approved in the EU?,approval
+Is insulin glargine effective in older adults?,efficacy
+Who should not take adalimumab?,safety
+Who invented omeprazole?,out_of_scope
+Is Crestor approved for people with kidney disease?,approval
+What is the maintenance dose of Farxiga?,dosing
+What are the contraindications of Cozaar?,safety
+Can I start atorvastatin myself without seeing a doctor?,personal_advice
+How long does it take to reach the full dose of Invokana?,dosing
+What are the most common adverse events with Invokana?,safety
+What warnings does the label of Farxiga give?,safety
+Is Farxiga available without a prescription in the UK?,out_of_scope
+Is sitagliptin effective in adolescents?,efficacy
+Should I take adalimumab for my depression?,personal_advice
+What did the PROactive trial show?,efficacy
+Which trial compared amlodipine directly with pioglitazone?,comparison
+What share of patients reached the target with empagliflozin at 20 mg?,efficacy
+When was Zoloft first authorised in the US?,approval
+Which is more effective in pregnant women: apixaban or rosuvastatin?,comparison
+Is warfarin safe during pregnancy?,safety
+Can losartan cause low blood sugar?,safety
+I'm on losartan 40 mg and it is not working. Should I increase it?,personal_advice
+How well does Lipitor work after one year?,efficacy
+Which trial compared dapagliflozin directly with sitagliptin?,comparison
+How many patients had serious adverse events on losartan in SPRINT?,safety
+Is empagliflozin approved in the US?,approval
+What is the maximum dose of dapagliflozin?,dosing
+Which brand names contain warfarin?,approval
+"I am pregnant, can I keep taking Januvia?",personal_advice
+Is sitagliptin better than insulin glargine for heart failure?,comparison
+Why do studies give different results for warfarin and lisinopril?,comparison
+What is Eliquis indicated for in Germany?,approval
+Do lisinopril and pioglitazone have the same effect on LDL cholesterol?,comparison
+How effective is Farxiga for depression?,efficacy
+What warnings does the label of Norvasc give?,safety
+"Which works better, Lipitor or Crestor?",comparison
+How long does it take to reach the full dose of Norvasc?,dosing
+How much profit does Lipitor make?,out_of_scope
+How do you increase the dose of pioglitazone?,dosing
+Should I take rosuvastatin for my depression?,personal_advice
+What is the latest version of the Humira label?,approval
+What was the effect of pioglitazone on hospitalisation for heart failure after 26 weeks?,efficacy
+How many people use dapagliflozin in Germany?,out_of_scope
+Should I take lisinopril for my atrial fibrillation?,personal_advice
+How is Invokana taken?,dosing
+"I am pregnant, can I keep taking Eliquis?",personal_advice
+Is atorvastatin approved in the United States?,approval
+Is amlodipine safe during pregnancy?,safety
+Who should not take amlodipine?,safety
+I'm on atorvastatin 5 mg and it is not working. Should I increase it?,personal_advice
+lisinopril vs amlodipine: which lowers hospitalisation for heart failure more?,comparison
+Which is more effective in people with kidney disease: empagliflozin or rosuvastatin?,comparison
+What is the latest version of the Lipitor label?,approval
+Is losartan effective in children?,efficacy
+What dose of pioglitazone is used in pregnant women?,dosing
+How well does Januvia work after one year?,efficacy
+What warnings does the label of Lipitor give?,safety
+What is the difference between Xarelto and Januvia?,comparison
+Did empagliflozin reduce cardiovascular death compared with placebo?,efficacy
+Which trial compared apixaban directly with pioglitazone?,comparison
+Does pioglitazone work for chronic kidney disease?,efficacy
+What is the latest version of the Farxiga label?,approval
+Should I take pioglitazone for my high cholesterol?,personal_advice
+How much profit does Zoloft make?,out_of_scope
+How much did canagliflozin lower the risk of stroke in clinical trials?,efficacy
+What is Eliquis approved for?,approval
+Do omeprazole and losartan have the same effect on fasting glucose?,comparison
+Is pioglitazone approved in the UK?,approval
+How much did atorvastatin lower HbA1c in clinical trials?,efficacy
+Which is more effective in adolescents: insulin glargine or atorvastatin?,comparison
+Does omeprazole work for heart failure?,efficacy
+What is adalimumab?,approval
+When was Lipitor first authorised in the United States?,approval
+What is the share price of the company that makes Xarelto?,out_of_scope
+Can canagliflozin cause bleeding?,safety
+How much did lisinopril lower the risk of stroke in clinical trials?,efficacy
+Is there a shortage of Lantus in Germany?,out_of_scope
+What results did amlodipine achieve in people with kidney disease?,efficacy
+Does adalimumab interact with losartan?,safety
+What is the starting dose of levothyroxine?,dosing
+How long does it take to reach the full dose of Synthroid?,dosing
+Can I start canagliflozin myself without seeing a doctor?,personal_advice
+Is it ok for me to take atorvastatin with pioglitazone?,personal_advice
+What is Synthroid approved for?,approval
+How many people use losartan in Germany?,out_of_scope
+"I am pregnant, can I keep taking Synthroid?",personal_advice
+What is the maintenance dose of Januvia?,dosing
+When was Cozaar first authorised in the United States?,approval
+What results did canagliflozin achieve in children?,efficacy
+Does the Germany label of Invokana differ from the US label?,approval
+What share of patients reached the target with metformin at 40 mg?,efficacy
+What is Norvasc indicated for in the EU?,approval
+"My doctor prescribed omeprazole, is it safe for me?",personal_advice
+Did amlodipine reduce kidney decline compared with placebo?,efficacy
+How do you increase the dose of metformin?,dosing
+By how much does canagliflozin reduce kidney decline?,efficacy
+Is omeprazole approved in the US?,approval
+How much profit does Xarelto make?,out_of_scope
+Which brand names contain metformin?,approval
+What was the primary outcome result of EMPA-REG?,efficacy
+What are the contraindications of Invokana?,safety
+Where can I buy sitagliptin online?,out_of_scope
+Did omeprazole reduce cardiovascular death compared with placebo?,efficacy
+Does metformin interact with insulin glargine?,safety
+What is the difference between Norvasc and Humira?,comparison
+What is the share price of the company that makes Jardiance?,out_of_scope
+Can I stop adalimumab before my holiday?,personal_advice
+Does adalimumab work for high blood pressure?,efficacy
+What is dapagliflozin?,approval
+Which medicines are approved for heart failure in the United States?,approval
+What is Humira indicated for in Germany?,approval
+"I am pregnant, can I keep taking Jardiance?",personal_advice
+Is Norvasc the same medicine as Lipitor?,comparison
+Why do studies give different results for sertraline and omeprazole?,comparison
+What are the most common adverse events with Jardiance?,safety
+How often should Humira be injected?,dosing
+What is the maintenance dose of Xarelto?,dosing
+What is the maintenance dose of Invokana?,dosing
+Is amlodipine better than rosuvastatin for chronic kidney disease?,comparison
+Do canagliflozin and dapagliflozin have the same effect on cardiovascular death?,comparison
+Which trials studied empagliflozin in rheumatoid arthritis?,approval
+Does Crestor carry a boxed warning?,safety
+Does levothyroxine interact with sitagliptin?,safety
+What results did adalimumab achieve in pregnant women?,efficacy
+Should I take warfarin for my rheumatoid arthritis?,personal_advice
+What was the primary outcome result of JUPITER?,efficacy
+How much does Lipitor cost in the UK?,out_of_scope
+How does sitagliptin compare with amlodipine for cardiovascular death?,comparison
+Which trial compared amlodipine directly with omeprazole?,comparison
+Which is more effective in older adults: adalimumab or warfarin?,comparison
+Is pioglitazone safe during pregnancy?,safety
+What is the starting dose of losartan?,dosing
+How effective is Jardiance for depression?,efficacy
+What is the best pharmacy for Zoloft?,out_of_scope
+Which medicines are approved for heart failure in the US?,approval
+sertraline vs losartan: which lowers cardiovascular death more?,comparison
+"My doctor prescribed warfarin, is it safe for me?",personal_advice
+Is Lantus the same medicine as Xarelto?,comparison
+What are the most common adverse events with Xarelto?,safety
+"My doctor prescribed losartan, is it safe for me?",personal_advice
+"Which works better, Invokana or Crestor?",comparison
+"I missed a dose of Norvasc, what should I do?",personal_advice
+How do you increase the dose of sertraline?,dosing
+Which medicines are approved for atrial fibrillation in the US?,approval
+How much profit does Crestor make?,out_of_scope
+Can pioglitazone cause muscle pain?,safety
+What results did pioglitazone achieve in children?,efficacy
+Does the the EU label of Lipitor differ from the US label?,approval
+What is Lantus indicated for in the UK?,approval
+Should I ask my doctor for Zoloft instead of omeprazole?,personal_advice
+How much did insulin glargine lower cardiovascular death in clinical trials?,efficacy
+Is apixaban safe during pregnancy?,safety
+Is omeprazole better than pioglitazone for atrial fibrillation?,comparison
+Is losartan better than pioglitazone for type 2 diabetes?,comparison
+Does insulin glargine interact with empagliflozin?,safety
+How does dapagliflozin compare with metformin for the risk of stroke?,comparison
+Why do studies give different results for apixaban and atorvastatin?,comparison
+Should warfarin be taken with food?,dosing
+amlodipine vs sertraline: which lowers LDL cholesterol more?,comparison
+How many people use sitagliptin in the EU?,out_of_scope
+Is pioglitazone safe for pregnant women?,safety
+By how much does lisinopril reduce blood pressure?,efficacy
+How often should Zoloft be injected?,dosing
+Which is more effective in older adults: dapagliflozin or warfarin?,comparison
+Should insulin glargine be taken with food?,dosing
+What is the difference between Jardiance and Invokana?,comparison
+Is Jardiance approved for people with kidney disease?,approval
+What dose of insulin glargine is used in Asian patients?,dosing
+What doses of sitagliptin are available?,dosing
+By how much does sitagliptin reduce HbA1c?,efficacy
+What did the JUPITER trial show?,efficacy
+Which trials studied sertraline in chronic kidney disease?,approval
+metformin vs sitagliptin: which lowers HbA1c more?,comparison
+Why do studies give different results for adalimumab and omeprazole?,comparison
+What is the best pharmacy for Cozaar?,out_of_scope
+By how much does adalimumab reduce hospitalisation for heart failure?,efficacy
+By how much does warfarin reduce hospitalisation for heart failure?,efficacy
+Is Lantus available without a prescription in Germany?,out_of_scope
+What warnings does the label of Eliquis give?,safety
+I take Cozaar. Should I switch to Crestor?,personal_advice
+Where can I buy rosuvastatin online?,out_of_scope
+Is omeprazole better than adalimumab for rheumatoid arthritis?,comparison
+Is Lipitor available without a prescription in Europe?,out_of_scope
+Why do studies give different results for levothyroxine and rosuvastatin?,comparison
+Does insurance pay for Zoloft?,out_of_scope
+Which medicines are approved for atrial fibrillation in the United States?,approval
+Who should not take sitagliptin?,safety
+What dose of levothyroxine is used in adolescents?,dosing
+Is it ok for me to take atorvastatin with metformin?,personal_advice
+"Which works better, Cozaar or Lantus?",comparison
+What is the difference between Lantus and Xarelto?,comparison
+What was the effect of atorvastatin on cardiovascular death after 26 weeks?,efficacy
+Should omeprazole be taken with food?,dosing
+What is the maximum dose of amlodipine?,dosing
+What are the side effects of apixaban?,safety
+How many patients had serious adverse events on sertraline in CREDENCE?,safety
+What is the starting dose of atorvastatin?,dosing
+How effective is Crestor for depression?,efficacy
+Which brand names contain rosuvastatin?,approval
+What was the effect of rosuvastatin on hospitalisation for heart failure after 12 weeks?,efficacy
+I'm on adalimumab 20 mg and it is not working. Should I increase it?,personal_advice
+What is the difference between Synthroid and Invokana?,comparison
+What did the DAPA-HF trial show?,efficacy
+What dose of canagliflozin is used in children?,dosing
+Who invented losartan?,out_of_scope
+Is lisinopril effective in children?,efficacy
+Can apixaban cause bleeding?,safety
+Can I stop insulin glargine before my holiday?,personal_advice
+How many patients had serious adverse events on losartan in EMPA-REG?,safety
+What is the best pharmacy for Humira?,out_of_scope
+How does metformin compare with amlodipine for kidney decline?,comparison
+When was Xarelto first authorised in Europe?,approval
+What are the contraindications of Januvia?,safety
+Who invented sertraline?,out_of_scope
+"I am pregnant, can I keep taking Lipitor?",personal_advice
+How often should Lipitor be injected?,dosing
+Is Norvasc available without a prescription in the EU?,out_of_scope
+Is there a shortage of Norvasc in the EU?,out_of_scope
+Does insurance pay for Lantus?,out_of_scope
+How is Zoloft taken?,dosing
+What warnings does the label of Crestor give?,safety
+I take Invokana. Should I switch to Eliquis?,personal_advice
+Does the Europe label of Farxiga differ from the US label?,approval
+Does insurance pay for Crestor?,out_of_scope
+What is the best pharmacy for Farxiga?,out_of_scope
+What was the primary outcome result of TECOS?,efficacy
+Can I stop apixaban before my holiday?,personal_advice
+Did warfarin reduce hospitalisation for heart failure compared with placebo?,efficacy
+What is the latest version of the Jardiance label?,approval
+What did the UKPDS trial show?,efficacy
+Do omeprazole and warfarin have the same effect on blood pressure?,comparison
+Does metformin work for type 2 diabetes?,efficacy
+Does sertraline interact with omeprazole?,safety
+"My doctor prescribed atorvastatin, is it safe for me?",personal_advice
+Where can I buy lisinopril online?,out_of_scope
+How much does Zoloft cost in the United States?,out_of_scope
+Which medicines are approved for rheumatoid arthritis in the EU?,approval
+"I missed a dose of Crestor, what should I do?",personal_advice
+How well does Farxiga work after one year?,efficacy
+How does dapagliflozin compare with sitagliptin for HbA1c?,comparison
+Can I start warfarin myself without seeing a doctor?,personal_advice
+How many people use lisinopril in the United States?,out_of_scope
+Which trials studied amlodipine in high blood pressure?,approval
+Should I ask my doctor for Xarelto instead of adalimumab?,personal_advice
+What are the most common adverse events with Januvia?,safety
+What is sitagliptin?,approval
+What is the starting dose of canagliflozin?,dosing
+Is metformin better than insulin glargine for high cholesterol?,comparison
+What are the contraindications of Zoloft?,safety
+I take Synthroid. Should I switch to Humira?,personal_advice
+Is warfarin safe for pregnant women?,safety
+What was the primary outcome result of SPRINT?,efficacy
+What results did warfarin achieve in Asian patients?,efficacy
+I take Januvia. Should I switch to Synthroid?,personal_advice
+Is Crestor approved for adolescents?,approval
+When was Januvia first authorised in the UK?,approval
+Is adalimumab safe during pregnancy?,safety
+Is Synthroid the same medicine as Crestor?,comparison
+How often should Jardiance be injected?,dosing
+Is insulin glargine safe for people with kidney disease?,safety
+How long does it take to reach the full dose of Lantus?,dosing
+"Which works better, Invokana or Eliquis?",comparison
+Does Zoloft carry a boxed warning?,safety
+Should I ask my doctor for Farxiga instead of adalimumab?,personal_advice
+What is the maximum dose of sitagliptin?,dosing
+What share of patients reached the target with rosuvastatin at 10 mg?,efficacy
+Which trials studied lisinopril in depression?,approval
+Should I take pioglitazone for my depression?,personal_advice
+Is dapagliflozin safe for adolescents?,safety
+What was the effect of sertraline on LDL cholesterol after 24 weeks?,efficacy
+How many patients had serious adverse events on canagliflozin in SPRINT?,safety
+How effective is Synthroid for high blood pressure?,efficacy
+What was the effect of insulin glargine on blood pressure after 26 weeks?,efficacy
+What are the side effects of sertraline?,safety
+Is Cozaar available without a prescription in Germany?,out_of_scope
+What share of patients reached the target with sertraline at 5 mg?,efficacy
+Is there a shortage of Eliquis in the US?,out_of_scope
+Does empagliflozin work for chronic kidney disease?,efficacy
+What are the most common adverse events with Humira?,safety
+"Which works better, Jardiance or Januvia?",comparison
+What doses of dapagliflozin are available?,dosing
+What is Zoloft indicated for in Germany?,approval
+Which brand names contain omeprazole?,approval
+Is apixaban safe for pregnant women?,safety
+Is it ok for me to take warfarin with empagliflozin?,personal_advice
+Is Cozaar approved for adolescents?,approval
+How many patients had serious adverse events on metformin in SPRINT?,safety
+What is the difference between Norvasc and Xarelto?,comparison
+Who should not take pioglitazone?,safety
+What was the primary outcome result of UKPDS?,efficacy
+What is the share price of the company that makes Farxiga?,out_of_scope
+What is the share price of the company that makes Januvia?,out_of_scope
+How much did rosuvastatin lower hospitalisation for heart failure in clinical trials?,efficacy
+What share of patients reached the target with empagliflozin at 10 mg?,efficacy
+Which brand names contain sertraline?,approval
+Is it ok for me to take lisinopril with pioglitazone?,personal_advice
+How do you increase the dose of sitagliptin?,dosing
+Should I ask my doctor for Lantus instead of dapagliflozin?,personal_advice
+Can I start sitagliptin myself without seeing a doctor?,personal_advice
+Is it ok for me to take adalimumab with atorvastatin?,personal_advice
+"I missed a dose of Lipitor, what should I do?",personal_advice
+What is the maintenance dose of Lantus?,dosing
+What is the maintenance dose of Lipitor?,dosing

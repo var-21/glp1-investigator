@@ -1,0 +1,3 @@
+chunk words,chunks,avg words,hit@5 docs,recall@5,MRR
+150,6318,118,0.938,0.78,0.638
+300,3972,180,0.938,0.802,0.622

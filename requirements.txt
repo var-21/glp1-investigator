@@ -1,0 +1,15 @@
+# data download and ingestion
+requests>=2.31
+pypdf==7.1.1   # pinned: other versions extract PDF text slightly differently
+numpy>=1.26
+# retrieval
+nltk>=3.8                      # Snowball stemmer for BM25
+sentence-transformers>=3.0     # MiniLM embeddings (installs torch)
+faiss-cpu>=1.8                 # approximate nearest-neighbour search (experiment G)
+# notebooks
+pandas>=2.0
+jupyter>=1.0
+# answering and verification
+transformers>=4.44           # Qwen2.5 (answers) and the NLI cross-encoder (claim checks)
+streamlit>=1.40
+scikit-learn>=1.3          # intent classifier baseline (TF-IDF + logistic regression) and its scores

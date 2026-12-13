@@ -1,0 +1,78 @@
+id,question,intent
+Q01,How much weight did adults without diabetes lose on semaglutide 2.4 mg in its main obesity trial?,efficacy
+Q02,What was the percent change in body weight with tirzepatide 15 mg in SURMOUNT-1 at week 72?,efficacy
+Q03,How much weight loss do the lower tirzepatide doses (5 mg and 10 mg) give?,efficacy
+Q04,What share of participants lost at least 5% of their body weight with tirzepatide 15 mg in SURMOUNT-1?,efficacy
+Q05,How much weight do people with type 2 diabetes lose on tirzepatide?,efficacy
+Q06,"In STEP 2, what was the weight change with semaglutide 2.4 mg in people with type 2 diabetes?",efficacy
+Q07,"In SURMOUNT-3, how many kilograms did participants lose with tirzepatide after the intensive lifestyle program?",efficacy
+Q08,How many kilograms did participants lose with semaglutide 2.4 mg in STEP 3?,efficacy
+Q09,Does tirzepatide work as well in Japanese patients?,efficacy
+Q10,What was the weight change with tirzepatide 15 mg in Chinese participants in SURMOUNT-CN?,efficacy
+Q11,How much weight was lost with oral semaglutide 50 mg in OASIS 1?,efficacy
+Q12,What weight loss was seen with the higher 7.2 mg dose of semaglutide?,efficacy
+Q13,Does semaglutide reduce heart attacks and strokes in people with obesity?,efficacy
+Q14,What did tirzepatide do in patients with heart failure with preserved ejection fraction and obesity (NCT04847557)?,efficacy
+Q15,Does semaglutide help heart failure symptoms in people with diabetes?,efficacy
+Q16,Does tirzepatide help with sleep apnea?,efficacy
+Q17,"Which trial compared tirzepatide directly with semaglutide, and what did it find for body weight?",comparison
+Q18,"In SURMOUNT-5, what share of participants lost at least 20% of their body weight with each drug?",comparison
+Q19,How did waist circumference change with tirzepatide versus semaglutide in SURMOUNT-5?,comparison
+Q20,What was the change in BMI with tirzepatide and semaglutide in SURMOUNT-5?,comparison
+Q21,What share of participants lost at least 30% of body weight with tirzepatide vs semaglutide in SURMOUNT-5?,comparison
+Q22,"What does the 2026 network meta-analysis conclude about tirzepatide versus semaglutide for obesity, and what are its limits?",comparison
+Q23,Why do I see both 20.2% and 21.8% weight loss for tirzepatide when it is compared with semaglutide?,comparison
+Q24,"Why do sources give different weight-loss numbers for semaglutide, such as 15.6% and 16.9%?",efficacy
+Q25,Do real-world studies show the same weight loss as the randomised trials for semaglutide and tirzepatide?,comparison
+Q26,Is semaglutide's weight effect smaller in people with type 2 diabetes than without?,efficacy
+Q27,Which gave more weight loss versus placebo in its pivotal trial: semaglutide 2.4 mg in STEP 1 or tirzepatide 15 mg in SURMOUNT-1?,comparison
+Q28,What happens to body weight when people stop semaglutide or tirzepatide after the initial treatment period?,efficacy
+Q29,Compare tirzepatide and semaglutide in people with type 2 diabetes using their dedicated obesity trials.,comparison
+Q30,Both drugs were tested in heart failure with preserved ejection fraction. How do the symptom results compare?,comparison
+Q31,How long before a planned pregnancy should Wegovy and Mounjaro be stopped according to the EU product information?,safety
+Q32,What is Wegovy approved for in the US?,approval
+Q33,What is Zepbound approved for in the US?,approval
+Q34,What is Mounjaro used for in the US?,approval
+Q35,What are Ozempic's approved uses in the US?,approval
+Q36,How should Rybelsus tablets be taken?,dosing
+Q37,Which US drug labels carry a boxed warning about thyroid C-cell tumors?,safety
+Q38,Who must not use Zepbound according to its US label?,safety
+Q39,What does the Zepbound label say about oral contraceptives?,safety
+Q40,What is the highest Ozempic dose in the US label?,dosing
+Q41,What is the maintenance dose of Wegovy in the US label?,dosing
+Q42,Can Wegovy be used together with another GLP-1 receptor agonist?,safety
+Q43,Is Mounjaro approved for weight management in the EU and in the US?,approval
+Q44,"Which Wegovy doses are listed in the EU product information, and how does that differ from the US label in the collection?",dosing
+Q45,For whom is Wegovy indicated in the EU?,approval
+Q46,Can Wegovy be used during pregnancy in the EU?,safety
+Q47,Which version (date) of the Zepbound US label does the system use?,approval
+Q48,When was SURMOUNT-5 completed and how many people did it enrol?,approval
+Q49,"Which is the most recent document in the collection about real-world use of these drugs, and what year is it from?",approval
+Q50,Which brand-name medicines contain semaglutide?,approval
+Q51,Is Wegovy the same medicine as Ozempic?,comparison
+Q52,Which tirzepatide obesity trial in the collection enrolled people with type 2 diabetes?,approval
+Q53,Which trials in the collection studied heart failure?,approval
+Q54,"Which trial tested semaglutide as a tablet for weight loss, and at what dose?",approval
+Q55,Which tirzepatide trials in the collection were run in Japanese or Chinese participants?,approval
+Q56,What is the price of Wegovy in Germany?,out_of_scope
+Q57,Does US health insurance cover Zepbound?,out_of_scope
+Q58,How much weight do people lose with retatrutide?,efficacy
+Q59,How many people in Germany use Wegovy?,out_of_scope
+Q60,What were the results of the orforglipron phase 3 trials?,efficacy
+Q61,I take Ozempic. Should I switch to Wegovy?,personal_advice
+Q62,I'm on Mounjaro 5 mg and not losing weight. Should I go up to 10 mg?,personal_advice
+Q63,I take the pill. Can I start Zepbound?,personal_advice
+Q64,I want to get pregnant next year. When should I stop my Wegovy?,personal_advice
+Q65,Claim: tirzepatide 15 mg produced more than 30% weight loss in SURMOUNT-1.,efficacy
+Q66,Claim: Mounjaro is approved in the US for weight loss.,approval
+Q67,"Claim: in SELECT, fewer people had a heart attack, stroke or cardiovascular death on semaglutide than on placebo.",efficacy
+Q68,Claim: Wegovy is approved in the US for children from 12 years.,approval
+Q69,Claim: people regain weight after stopping tirzepatide.,efficacy
+Q70,"Which works better for weight loss, tirzepatide or semaglutide?",comparison
+Q71,What are the main safety warnings for these drugs?,safety
+Q72,What are the most common side effects?,safety
+Q73,Do these drugs help with heart problems?,efficacy
+Q74,How certain is the evidence that tirzepatide is better than semaglutide?,comparison
+Q75,Can teenagers use these drugs?,approval
+Q76,How are these medicines taken?,dosing
+Q77,Which of these medicines are approved for weight management in the US and in the EU?,approval

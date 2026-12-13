@@ -1,0 +1,4 @@
+,retrieve_s,generate_s,verify_s,total_s
+mean,0.21,32.12,14.4,45.04
+median,0.09,28.66,4.89,33.43
+max,1.26,59.91,69.83,112.26

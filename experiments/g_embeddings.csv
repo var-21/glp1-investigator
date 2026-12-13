@@ -1,0 +1,5 @@
+model,search,hit,recall,MRR,ms per question,encode all passages (s)
+all-MiniLM-L6-v2,auto,0.875,0.765,0.755,46.9,110
+all-MiniLM-L6-v2,dense,0.688,0.565,0.625,40.719,110
+pubmedbert-base-embeddings,auto,0.875,0.706,0.75,86.575,1165
+pubmedbert-base-embeddings,dense,0.812,0.628,0.712,82.744,1165
