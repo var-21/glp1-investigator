@@ -9,7 +9,7 @@ Topic: semaglutide (Ozempic, Wegovy, Rybelsus) and tirzepatide (Mounjaro, Zepbou
 
 | Read this | File |
 | --- | --- |
-| Technical report (15 pages) | [`report/GLP1_Investigator_Technical_Report.pdf`](report/GLP1_Investigator_Technical_Report.pdf) |
+| Technical report (16 pages) | [`report/GLP1_Investigator_Technical_Report.pdf`](report/GLP1_Investigator_Technical_Report.pdf) |
 | AI usage log | [`report/AI_Usage_Log_NLP_WS2026.pdf`](report/AI_Usage_Log_NLP_WS2026.pdf) |
 | Try it | `streamlit run app/app.py` (setup below) |
 
