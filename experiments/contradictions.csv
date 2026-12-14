@@ -1,0 +1,9 @@
+id,split,expects,found,conflict kinds found,gaps,inferences,facts,explanation
+Q24,dev,conflict: scope,True,"scope, unexplained",-,0,2,"scope: different outcome measures: ""Page 133"" vs ""Result: Change in Body Weight (%)"" | no difference in time point, dose, population, region or analysis found: possibly a real contradiction"
+Q23,test,conflict: scope,True,"dose, scope",nothing confirmed about semaglutide; nothing confirmed about tirzepatide,0,1,"dose: 15 mg vs 15 mg, 2.4 mg; scope: maximum tolerated dose, primary outcome vs maximum tolerated dose, secondary outcome"
+Q25,test,conflict: scope,False,contradicted by source,-,1,2,a cited passage contradicts it (0.99)
+Q26,test,conflict: population,False,-,nothing confirmed about semaglutide,0,1,
+Q27,test,conflict: different studies,False,-,nothing confirmed about semaglutide; nothing confirmed about tirzepatide; nothing confirmed from STEP 1; nothing confirmed from SURMOUNT 1; no confirmed answer at all,0,0,
+Q29,test,conflict: different studies,False,-,-,0,1,
+Q43,dev,gap: US,False,-,-,0,1,
+Q44,test,conflict: region,False,-,nothing confirmed about Wegovy; nothing confirmed about the EU; nothing confirmed about the US; no confirmed answer at all,0,0,

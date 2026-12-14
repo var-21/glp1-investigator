@@ -35,11 +35,18 @@ SEARCHES = {
     "Both combined (hybrid)": ("hybrid", "Word search and meaning search, rankings merged."),
 }
 RETRIEVER_NAMES = {"bm25": "word search", "dense": "meaning search", "graph": "relation graph"}
+# WHY these: each was answered in the final test run with confirmed sentences, and together they
+# show the main abilities: a trial result in plain words, limits of a study, comparing two labels,
+# results with their placebo comparison, routing a plain question to the right trial, a US label,
+# the checker removing invented sentences (dosage question), and a refusal (not in the documents).
 EXAMPLES = [
-    "How much weight did people lose with tirzepatide 15 mg in SURMOUNT-1?",
-    "Which trial compared tirzepatide directly with semaglutide, and what did it find?",
-    "Which drug labels carry a boxed warning about thyroid C-cell tumors?",
-    "Is Mounjaro approved for weight management in the EU and in the US?",
+    "Does tirzepatide help with sleep apnea?",
+    "What does the 2026 network meta-analysis conclude about tirzepatide versus semaglutide for obesity, and what are its limits?",
+    "Can teenagers use these drugs?",
+    "Does semaglutide help heart failure symptoms in people with diabetes?",
+    "How much weight do people with type 2 diabetes lose on tirzepatide?",
+    "What is Zepbound approved for in the US?",
+    "At what dosage did tirzepatide outperform placebo?",
     "What is the price of Wegovy in Germany?",
 ]
 UPLOADS = os.path.join(ROOT, "data", "uploads")
@@ -237,9 +244,10 @@ ask_tab, compare_tab, collection_tab, add_tab, how_tab = st.tabs(
 
 with ask_tab:
     st.markdown("**Try an example:**")
-    cols = st.columns(len(EXAMPLES))
-    for col, ex in zip(cols, EXAMPLES):
-        col.button(ex[:45] + "...", on_click=use_example, args=(ex,), help=ex, width="stretch")
+    cols = st.columns(4)                         # two rows of four, so the questions stay readable
+    for i, ex in enumerate(EXAMPLES):
+        short = ex if len(ex) <= 60 else ex[:57] + "..."
+        cols[i % 4].button(short, on_click=use_example, args=(ex,), help=ex, width="stretch", key=f"example_{i}")
 
     question = st.text_area("Your question", key="question", height=80,
                             placeholder="e.g. What are the side effects of Zepbound?")

@@ -1,3 +1,3 @@
 search,hit,recall,MRR,ms per question
-exact,0.562,0.433,0.443,11.191
-approx,0.562,0.433,0.443,11.353
+exact,0.562,0.433,0.443,10.76
+approx,0.562,0.433,0.443,10.734

@@ -1,16 +1,66 @@
 # GLP-1 Investigator
 
-An intelligent multi-document investigation system for evidence on GLP-1 weight-loss drugs:
-semaglutide (Ozempic, Wegovy, Rybelsus) and tirzepatide (Mounjaro, Zepbound).
-NLP Examination WS2026, SRH University Heidelberg. Author: Vardhan Nukala.
+**Can a small local language model answer questions about GLP-1 drugs without inventing facts?**
+
+NLP Examination WS2026, SRH University Heidelberg, Prof. Swati Chandna. Author: Megha Sri Sai Vardhan Nukala.
+Topic: semaglutide (Ozempic, Wegovy, Rybelsus) and tirzepatide (Mounjaro, Zepbound).
 
 > Research and course project only. Not medical advice.
 
-The system answers questions **only from 42 official documents**, cites every sentence, checks
-every sentence with a separate model before showing it, explains why sources differ, and refuses
-when the evidence is missing.
+| Read this | File |
+| --- | --- |
+| Technical report (15 pages) | [`report/GLP1_Investigator_Technical_Report.pdf`](report/GLP1_Investigator_Technical_Report.pdf) |
+| AI usage log | [`report/AI_Usage_Log_NLP_WS2026.pdf`](report/AI_Usage_Log_NLP_WS2026.pdf) |
+| Try it | `streamlit run app/app.py` (setup below) |
 
-## Results (60 held-out test questions)
+## The project in one minute
+
+A plain chatbot answers drug questions from memory and can make up numbers. This system answers
+**only from 42 official documents** (17 clinical trials, 5 US FDA labels, 8 EU EMA documents,
+12 open-access articles). It:
+
+1. finds the right passages with three search methods and a router,
+2. lets a small local model (Qwen2.5 3B) write an answer where every sentence cites a passage,
+3. **checks every sentence with a separate model** (NLI) plus number, name and region rules,
+   and removes sentences the sources do not support,
+4. searches once more or **refuses** when less than half of the answer is supported,
+5. shows where sources agree, differ or say nothing (facts, conflicts, gaps),
+6. does not give personal medical advice (rule + fine-tuned DistilBERT).
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph once["Prepared once"]
+    D["42 documents<br/>JSON, XML, PDF"] --> C["Load, 150-word chunks,<br/>near-duplicates (MinHash + LSH)"]
+    C --> M["Metadata, entities, relations,<br/>document type"]
+    M --> I[("3 indexes:<br/>BM25, MiniLM, entity graph")]
+  end
+  subgraph ask["For every question"]
+    Q["Question"] --> P["Personal-advice check<br/>rule + DistilBERT"]
+    P --> S["Router + multi-step search<br/>fusion (RRF), top 5 passages"]
+    S --> L["Qwen2.5 3B writes<br/>a cited answer"]
+    L --> V["Check every sentence<br/>NLI + number, name, region rules"]
+    V -->|"half or more supported"| O["Answer with sources<br/>+ evidence analysis"]
+    V -->|"less than half"| R["Search once more,<br/>else refuse"]
+  end
+  I --> S
+```
+
+## Models used
+
+| Job | Model | Trained by me? |
+| --- | --- | --- |
+| Write the answer | Qwen2.5 3B Instruct, 4-bit, local with Ollama, temperature 0 | No, used as-is |
+| Meaning search | sentence-transformers/all-MiniLM-L6-v2 | No, used as-is |
+| Check each sentence | cross-encoder/nli-deberta-v3-small (NLI) | No, used as-is |
+| Personal-advice intent | distilbert-base-uncased, fine-tuned on 401 template questions about 18 other drugs (baseline: TF-IDF + logistic regression) | **Yes, fine-tuned** |
+| Document type | TF-IDF + logistic regression | Yes, trained |
+| Word search, duplicates | BM25 and MinHash + LSH | Written from scratch |
+
+Everything runs on a laptop CPU. No API key and no GPU are needed.
+
+## Final results (60 held-out test questions)
 
 | | Full system (search + answer + checking) | Same language model alone |
 | --- | --- | --- |
@@ -24,31 +74,18 @@ when the evidence is missing.
 | --- | --- | --- | --- | --- |
 | Test | **0.891 / 0.814** | 0.891 / 0.802 | 0.818 / 0.728 | 0.800 / 0.710 |
 
+What the numbers say:
+
+- Grounding the model in the documents raises correct answers from 47% to 72% and found numbers from 9% to 36%.
+- The router is the best search method; meaning search alone misses trial names and doses.
+- The checker is strict: it blocks wrong sentences but also removes some correct ones
+  (answers before checking scored 0.800, after checking 0.717). Exact numbers remain the main weakness.
+- Document-type classifier: 42 of 42 correct (leave-one-document-out, notebook 07).
+  Evidence analysis: 2 of 8 expected differences found (notebook 08).
+
 The test set was run twice (four answer styles, then one); both runs are kept in `experiments/`.
-Details, the checker ablation and the failure analysis are in the technical report.
-
-## How it works
-
-```
-Prepared once:      42 documents (JSON, XML, PDF) -> load + 150-word chunks -> duplicates (MinHash + LSH)
-                    -> metadata, entities, relations, document type -> 3 indexes (BM25, MiniLM, entity graph)
-
-For every question: question -> personal-advice check -> router + multi-step search (top 5, RRF)
-                    -> Qwen2.5 3B writes a cited answer -> every sentence checked (NLI + number, name, region rules)
-                    -> at least half confirmed? show confirmed sentences + evidence analysis
-                       otherwise search again once, then refuse
-```
-
-| Brief requirement | Where |
-| --- | --- |
-| A. Ingestion: 3 formats, classification, near-duplicates, entities + relations, metadata, adding documents | `src/ingest/`, `scripts/build_corpus.py`, notebooks 01, 07 |
-| B. 3 retrievers (BM25 from scratch, MiniLM, entity graph), router, temporal and relationship queries | `src/retrieval/`, notebook 02 |
-| C. Transformer tasks + fine-tuning (DistilBERT intent classifier vs TF-IDF baseline) | `src/nlu/intent.py`, notebook 05 |
-| D. Multi-step retrieval | `Retriever.search_multi_step` in `src/retrieval/retriever.py` |
-| E. Conflicts, facts, inferences, gaps | `src/reasoning/evidence_analysis.py`, notebook 08 |
-| F. Self-verification without self-grading (NLI + rules, re-retrieve or refuse) | `src/verify/verifier.py`, `src/pipeline.py`, notebook 03 |
-| G. Resource experiments (top-k, chunk size, exact vs approximate, embedding model, model size, latency) | notebook 06, `experiments/g_*.csv` |
-| Evaluation: 77 verified questions (17 dev, 60 test), baselines, ablation | `eval/questions.csv`, `src/evaluation.py`, notebook 04 |
+Two known bugs were found after the final run and left in, so the code matches the tested system
+(report, section 10).
 
 ## Setup (Windows, Anaconda Prompt)
 
@@ -134,11 +171,12 @@ notebooks/      00-08
 eval/           questions.csv (77 verified questions), intent_labels.csv
 experiments/    all result tables (dev runs 1-3, test runs 1-2, ablation, experiments G)
 data/           raw/ processed/ intent/ sources.csv inventory.csv
+report/         technical report and AI usage log (PDF)
 ```
 
 ## Use of AI tools
 
-Claude (Anthropic) was used as a coding and writing assistant. Design decisions, the question set
-and its verification against the sources were done by the author; every AI suggestion was run,
-tested and reviewed before it was kept. The full log (instruction, AI contribution, decision,
-verification) is submitted with the report.
+Claude (Anthropic) was used as a coding and writing assistant. It proposed much of the design and wrote
+most of the code. I chose the topic, set the constraints, checked every expected answer in the question
+set against the sources, ran every notebook and experiment on my laptop, and decided what to keep.
+The full log (instruction, AI contribution, decision, verification) is in `report/AI_Usage_Log_NLP_WS2026.pdf`.
